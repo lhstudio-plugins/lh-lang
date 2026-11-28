@@ -437,3 +437,5 @@ canvas.confetti { position: fixed; inset: 0; z-index: 60; pointer-events: none; 
 
 /* the whole sentence in Hebrew letters under the word chips, to read it in one go */
 .trfull { direction: rtl; text-align: center; font-size: 22px; font-weight: 700; margin-top: 10px; line-height: 1.5; }
+.tgfull { text-align: center; font-size: 24px; font-weight: 800; margin-top: 12px; line-height: 1.4; }
+.tgfull + .trfull { margin-top: 4px; }
