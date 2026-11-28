@@ -58,7 +58,7 @@
   // a level is usable in a language once its data file is there
   // (the 2026-10-31 big expansion, ids wz_/mz_/sz_, does not count: a language without it keeps its level open)
   function levelReady(code, lvl) { return lvl === 1 || LH.CONCEPTS.every(r => C[r[0]].lvl !== lvl || /^(wz|mz|sz|wv|mv|sv)_/.test(r[0]) || /_f$/.test(r[0]) || (L(code).items[r[0]] && L(code).items[r[0]].t)); }
-  const LEVELS = { 1: { he: 'מתחיל', d: 'רק לומדים: רואים, שומעים וחוזרים. בלי מבחנים', e: '🌱' }, 2: { he: 'בינוני', d: 'מתרגלים את מה שלמדת: איך אומרים? עונים בקול או בוחרים. ועוד מילים עם תמונה', e: '🖼️' }, 3: { he: 'מתקדם', d: 'הכל: משפטים מלאים, בניית משפטים, כתיבה ודו-שיח', e: '🎓' } };
+  const LEVELS = { 1: { he: 'מתחיל', d: 'שומעים ורואים את המילה, ובוחרים מה היא אומרת. בלי "איך אומרים?"', e: '🌱' }, 2: { he: 'בינוני', d: 'מתרגלים את מה שלמדת: איך אומרים? עונים בקול או בוחרים. ועוד מילים עם תמונה', e: '🖼️' }, 3: { he: 'מתקדם', d: 'הכל: משפטים מלאים, בניית משפטים, כתיבה ודו-שיח', e: '🎓' } };
   const levelOf = code => (LH.S.level && LH.S.level[code]) || 0;
   // beginner = learning only (see, hear, say after the voice), no tests; intermediate = practise what was learned
   // ("how do you say...?", say it or tap it); advanced = everything (sentences, building, writing, dialogue)
@@ -336,16 +336,16 @@
       ${miss.length ? `<button class="resume" data-on="miss" style="border-color:var(--bad)">${P('📌', 'rp')}<div class="grow"><div class="t">מילים שטעית בהן: ${miss.length}</div>
         <div class="d">${miss.slice(0, 4).map(id => esc(missLabel(code, id))).join(' · ')}${miss.length > 4 ? ' ...' : ''}</div></div><span class="pill">תרגל ←</span></button>` : ''}
       <div class="sec">${P('🌱')} מתחיל</div>
-      ${lvl('🔤', l.color + '33', 'אותיות', `${l.letters.length} אותיות · צליל · דוגמה${learnMode(code) ? '' : ' · תרגול'}`, `${lt}/${l.letters.length}`, 'letters')}
-      ${lvl('📝', '#4f8cff33', 'מילים וביטויים', learnMode(code) ? 'רואים, שומעים וחוזרים אחריו. בלי מבחנים' : 'תרגול: איך אומרים? ' + G('תגיד', 'תגידי') + ' או ' + G('תבחר', 'תבחרי'), `${ez}/${tot}`, 'easy')}
+      ${lvl('🔤', l.color + '33', 'אותיות', `${l.letters.length} אותיות · צליל · דוגמה`, `${lt}/${l.letters.length}`, 'letters')}
+      ${lvl('📝', '#4f8cff33', 'מילים וביטויים', learnMode(code) ? 'שומעים, מבינים, ובוחרים מה המילה אומרת' : 'תרגול: איך אומרים? ' + G('תגיד', 'תגידי') + ' או ' + G('תבחר', 'תבחרי'), `${ez}/${tot}`, 'easy')}
       <div class="sec">${P('🖼️')} בינוני</div>
       ${lvl('🖼️', '#ff8a3d33', 'תמונה, מילה ומשפט קצר', open(2) ? (levelReady(code, 2) ? 'רואים תמונה, בוחרים או אומרים את המילה' : 'התוכן בהכנה') : lockNote(2), open(2) ? `${d2}/${n2}` : '🔒', open(2) ? 'mid' : 'locked2', !open(2))}
       <div class="sec">${P('🎓')} מתקדם</div>
       ${lvl('💬', '#ffc94d33', 'משפטים מלאים', open(3) ? (levelReady(code, 3) ? 'מבינים משפט, בונים אותו ממילים, ואומרים' : 'התוכן בהכנה') : lockNote(3), open(3) ? `${d3}/${n3}` : '🔒', open(3) ? 'adv' : 'locked3', !open(3))}
       <div class="sec">${P('🎙️')} לכל הרמות</div>
       ${lvl('🎯', '#3ddc8433', 'דייק אותי', `${G('אומר', 'אומרת')} כל מילה, ושומע בדיוק איך אומרים ב${esc(l.name)}`, P('🎤'), 'coach')}
-      ${open(2) ? lvl('🎙️', '#ff5d7333', 'דו-שיח מודרך', 'שומעים משפט ועונים בקול', `${dlgDone(code)}/${LH.DIALOGS.length}`, 'dlg') : lvl('🎙️', '#ff5d7333', 'דו-שיח מודרך', lockNote(2), '🔒', 'locked2', true)}
-      ${code === 'en' ? (open(3) ? lvl('✍️', '#4f8cff33', 'כתיבה באנגלית', 'שומעים מילה, כותבים במקלדת, ולומדים למה כותבים ככה', `${spellDone()}`, 'spell') : lvl('✍️', '#4f8cff33', 'כתיבה באנגלית', lockNote(3), '🔒', 'locked3', true)) : ''}
+      ${lvl('🎙️', '#ff5d7333', 'דו-שיח מודרך', 'שומעים משפט ועונים בקול', `${dlgDone(code)}/${LH.DIALOGS.length}`, 'dlg')}
+      ${code === 'en' ? lvl('✍️', '#4f8cff33', 'כתיבה באנגלית', 'שומעים מילה, כותבים במקלדת, ולומדים למה כותבים ככה', `${spellDone()}`, 'spell') : ''}
       <button class="btn b1" style="background:${l.color};margin-top:6px" data-on="cont">▶ המשך ללמוד</button>
     </div>${nav('home')}`, Object.assign({
       back: LH.back, letters: () => go(screenLetters, code), easy: () => go(screenEasy, code, 1), dlg: () => go(screenDialogs, code), coach: () => go(screenCoach, code),
@@ -420,7 +420,6 @@
     let fresh = true;
     if (!idx.length) { idx = shuffle(l.letters.map((x, i) => i)).slice(0, 6); fresh = false; }
     const steps = [];
-    if (learnMode(code)) return runLesson({ code, title: 'אותיות', steps: idx.map(i => ({ t: 'lintro', i })), again: { k: 'letters' } });
     if (fresh) idx.forEach(i => steps.push({ t: 'lintro', i }));
     const qs = [];
     idx.forEach(i => { qs.push({ t: 'lhear', i }); qs.push({ t: 'lsound', i }); });
@@ -446,7 +445,7 @@
       : [['🎓 משפטים מלאים', cats]];
     render(`<div class="scr">
       <div class="top"><button class="ib" data-on="back">→</button><div class="ttl">${title} · ${esc(l.name)}</div><div class="pill">${easyDone(code, all)}/${all.length}</div></div>
-      ${lv === 1 ? `<div class="note">${learnMode(code) ? P('👂') + ' ברמת מתחיל רק לומדים: ' + G('בחר', 'בחרי') + ' נושא, ' + G('תראה', 'תראי') + ' ' + G('ותשמע', 'ותשמעי') + ' כל מילה, ' + G('ותגיד', 'ותגידי') + ' אחריו. בלי מבחנים.' : P('🎯') + ' תרגול של מה שלמדת: "איך אומרים?", ' + G('ואתה עונה', 'ואת עונה') + ' בקול או ' + G('בוחר', 'בוחרת') + ' את המילה הכתובה.'}</div>` : ''}
+      ${lv === 1 ? `<div class="note">${learnMode(code) ? P('👂') + ' ברמת מתחיל ' + G('שומע', 'שומעת') + ' ' + G('ורואה', 'ורואה') + ' את המילה, ' + G('ובוחר', 'ובוחרת') + ' מבין 4 מה היא אומרת. "איך אומרים?" יבוא ברמה הבינונית.' : P('🎯') + ' תרגול של מה שלמדת: "איך אומרים?", ' + G('ואתה עונה', 'ואת עונה') + ' בקול או ' + G('בוחר', 'בוחרת') + ' את המילה הכתובה.'}</div>` : ''}
       ${lv === 3 ? `<div class="note">${P('🧩')} ברמה הזו בונים משפטים: רואים את המשפט בעברית ומסדרים את המילים ב${esc(l.name)}, ואפשר גם להגיד אותו בקול.</div>` : ''}
       ${lv === 2 ? `<div class="note">${P('🖼️')} ברמה הזו רואים תמונה ובוחרים, או אומרים בקול, את המילה ב${esc(l.name)}.</div>` : ''}
       ${secs.map(s => `<div class="sec">${s[0]}</div><div class="cats">${s[1].map(card).join('')}</div>`).join('')}
@@ -456,12 +455,7 @@
   function startEasy(code, cat) {
     const lv = (CAT[cat] && CAT[cat].lvl) || 1;
     const ids = conceptIds(null, cat, null, code);
-    if (learnMode(code)) {
-      // beginner: the next new items of the topic, one by one (all learned: go over a random few again)
-      const fresh = shuffle(ids.filter(id => !LH.learned(itemKey(code, id))));
-      const pickIds = fresh.length ? fresh.slice(0, LEARN_N) : shuffle(ids).slice(0, LEARN_N);
-      return runLesson({ code, title: CAT[cat].he, steps: pickIds.map(id => ({ t: 'learn', id })), again: { k: 'easy', cat } });
-    }
+    const lm = learnMode(code);
     // a random mix every time: new items in random order, plus a few already learned ones to review
     // (the weakest first), so the lesson never opens with the same questions
     const n = lv === 3 ? 6 : 7;
@@ -469,7 +463,7 @@
     const weak = id => { const r = LH.S.srs[itemKey(code, id)] || {}; return (r.b || 0) - (r.bad || 0) * 0.5 + Math.random(); };
     const known = ids.filter(id => LH.learned(itemKey(code, id))).sort((a, b) => weak(a) - weak(b));
     // beginner topics at intermediate/advanced: practise what was learned (new words only once a topic has fewer than 4 learned)
-    const newIds = lv === 1 && known.length >= 4 ? [] : fresh.slice(0, known.length ? n - 2 : n);
+    const newIds = lv === 1 && !lm && known.length >= 4 ? [] : fresh.slice(0, known.length ? n - 2 : n);
     const pickIds = shuffle(newIds.concat(known.slice(0, n - newIds.length)));
     const steps = [];
     shuffle(newIds).forEach(id => steps.push({ t: 'intro', id }));
@@ -479,6 +473,8 @@
       if (lv === 3) { qs.push({ t: 'build', id }); qs.push({ t: Math.random() < 0.5 ? 'listen' : 'read', id }); return; }
       // picture-only question just for words whose picture is unmistakable (a fridge has no picture of its own)
       if (lv === 2) { qs.push({ t: id[0] === 'w' && !PIC_UNCLEAR.has(id) && (!/^wz_/.test(id) || C[id].pic) ? 'img' : 'pick', id }); qs.push({ t: Math.random() < 0.5 ? 'listen' : 'read', id }); return; }
+      // beginner: only "here is the word (heard / written), which of the 4 is it?" - never "how do you say X?"
+      if (lm) { qs.push({ t: 'listen', id }, { t: 'read', id }); return; }
       qs.push({ t: 'pick', id });
       // English words: sometimes the second question is writing the word
       if (code === 'en' && id[0] === 'w' && levelOf(code) >= 3 && Math.random() < 0.4) { qs.push({ t: 'spell', id }); return; }
@@ -508,7 +504,7 @@
     keys.forEach(k => {
       if (k.indexOf('L:') === 0) { const i = +k.slice(2); qs.push({ t: 'lhear', i }, { t: 'lsound', i }); return; }
       if (!C[k]) return;
-      qs.push({ t: 'listen', id: k }, { t: 'pick', id: k });
+      qs.push({ t: 'listen', id: k }, { t: learnMode(code) ? 'read' : 'pick', id: k });
     });
     runLesson({ code, title: 'תרגול הטעויות', steps: spread(qs), again: { k: 'miss' } });
   }
@@ -1276,14 +1272,14 @@
     const lm = learnMode(code);
     const steps = keys.map(k => {
       const rest = k.slice(code.length + 1);
-      // beginner: going over means seeing and hearing again, not a test
-      if (lm) return rest.indexOf('L:') === 0 ? { t: 'lintro', i: +rest.slice(2) } : C[rest] ? { t: 'learn', id: rest } : null;
+      // beginner: only "which of the 4 is it?" questions, never "how do you say X?"
+      if (lm && rest.indexOf('L:') !== 0) return C[rest] ? { t: pick(['listen', 'read']), id: rest } : null;
       if (rest.indexOf('L:') === 0) return { t: Math.random() < 0.5 ? 'lhear' : 'lsound', i: +rest.slice(2) };
       const it = item(code, rest);
       const types = ['listen', 'pick', 'read'].concat(it.sit ? ['sit'] : []);
       return { t: pick(types), id: rest };
     });
-    runLesson({ code, title: 'חזרה', steps: lm ? steps.filter(Boolean) : spread(steps), again: { k: 'review' } });
+    runLesson({ code, title: 'חזרה', steps: spread(steps.filter(Boolean)), again: { k: 'review' } });
   }
 
   // ---------- DICTIONARY (type or speak: Hebrew or the language itself)
@@ -1871,20 +1867,15 @@
     let nItems = 0;
     const add = (k, kind) => {
       if (used[k] || nItems >= items) return; used[k] = 1;
-      if (lm) {
-        // beginner: today's new words to learn (and old ones to see again), no test
-        if (k.indexOf('L:') === 0) { steps.push({ t: 'lintro', i: +k.slice(2) }); nItems++; return; }
-        if (C[k]) { steps.push({ t: 'learn', id: k }); nItems++; }
-        return;
-      }
       if (k.indexOf('L:') !== 0 && !C[k]) return;
       nItems++;
       if (k.indexOf('L:') === 0) { const i = +k.slice(2); steps.push({ t: 'lhear', i }, { t: 'lsound', i }); return; }
-      if (kind === 'new') steps.push({ t: 'intro', id: k }, { t: 'pick', id: k });
-      else steps.push({ t: 'listen', id: k }, { t: pick(['pick', 'read'].concat(item(code, k).sit ? ['sit'] : [])), id: k });
+      // beginner: only "which of the 4 is it?" questions, never "how do you say X?"
+      if (kind === 'new') steps.push({ t: 'intro', id: k }, { t: lm ? 'read' : 'pick', id: k });
+      else steps.push({ t: 'listen', id: k }, { t: lm ? 'read' : pick(['pick', 'read'].concat(item(code, k).sit ? ['sit'] : [])), id: k });
     };
-    if (!lm) LH.missList(code).slice(0, Math.ceil(items * 0.6)).forEach(k => add(k));
-    shuffle(dueKeys(code)).slice(0, lm ? Math.ceil(items * 0.3) : 999).forEach(k => add(k.slice(code.length + 1)));
+    LH.missList(code).slice(0, Math.ceil(items * 0.6)).forEach(k => add(k));
+    shuffle(dueKeys(code)).forEach(k => add(k.slice(code.length + 1)));
     // new material from the learner's level (beginner if that level's content is not there yet)
     let lv = levelOf(code) || 1;
     if (!levelReady(code, lv)) lv = 1;
@@ -1894,7 +1885,7 @@
     fresh.filter(id => fav.has(C[id].cat)).concat(fresh.filter(id => !fav.has(C[id].cat))).forEach(id => add(id, 'new'));
     if (!steps.length) shuffle(conceptIds(null, null, lv, code)).forEach(id => add(id));
     const intro = steps.filter(s => s.t === 'intro'), rest = steps.filter(s => s.t !== 'intro');
-    runLesson({ code, title: more ? 'שיעור יומי · סיבוב נוסף' : 'השיעור היומי', steps: lm ? steps : intro.concat(spread(rest)), again: { k: 'daily' } });
+    runLesson({ code, title: more ? 'שיעור יומי · סיבוב נוסף' : 'השיעור היומי', steps: intro.concat(spread(rest)), again: { k: 'daily' } });
   }
 
   // ---------- SPEED GAME (a countdown on every question)
