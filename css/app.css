@@ -434,3 +434,6 @@ canvas.confetti { position: fixed; inset: 0; z-index: 60; pointer-events: none; 
 /* iPhone installed app: keep the bottom bar and the dock above the home line (0 everywhere else) */
 .nav { height: calc(var(--nav) + env(safe-area-inset-bottom, 0px)); padding-bottom: env(safe-area-inset-bottom, 0px); }
 .dock { padding-bottom: calc(22px + env(safe-area-inset-bottom, 0px)); }
+
+/* the whole sentence in Hebrew letters under the word chips, to read it in one go */
+.trfull { direction: rtl; text-align: center; font-size: 22px; font-weight: 700; margin-top: 10px; line-height: 1.5; }

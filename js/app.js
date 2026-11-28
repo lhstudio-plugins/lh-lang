@@ -1160,7 +1160,8 @@
     return `<div class="reveal">
       <div class="rpic" style="background:radial-gradient(circle,${l.color}33,transparent 70%)">${P(it.e || '✨', 'rp2')}</div>
       <div class="lb">ככה זה כתוב ונשמע</div>
-      ${trw && words.length > 1 ? `<div class="cws ${l.dir === 'rtl' ? 'rtl' : 'ltr'}" id="rwords">${words.map((w, i) => `<button class="cw" data-on="pword" data-arg="${esc(w.replace(/^[¡¿"'«(]+|[!?.,،؟;:"'»)]+$/g, ''))}"><b style="color:${l.color}">${esc(w)}</b><small>${esc(trw[i])}</small></button>`).join('')}</div>`
+      ${trw && words.length > 1 ? `<div class="cws ${l.dir === 'rtl' ? 'rtl' : 'ltr'}" id="rwords">${words.map((w, i) => `<button class="cw" data-on="pword" data-arg="${esc(w.replace(/^[¡¿"'«(]+|[!?.,،؟;:"'»)]+$/g, ''))}"><b style="color:${l.color}">${esc(w)}</b><small>${esc(trw[i])}</small></button>`).join('')}</div>
+          <div class="tr trfull">${esc(it.tr)}</div>`
         : `<div class="tg" style="color:${l.color}">${tx(code, it.t)}</div><div class="tr">${esc(it.tr)}</div>`}
       <div class="he">= ${esc(it.he)}</div>
       ${genderPair(code, it)}
