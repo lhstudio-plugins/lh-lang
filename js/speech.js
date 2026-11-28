@@ -11,8 +11,10 @@
   // every word was lost ("O" came out as only its end). A practically silent tone keeps the output awake while
   // the app is open and visible (started on the first tap, because browsers allow audio only after one).
   var keep = null;
+  // iPhone / iPad: Web Audio and speech share one audio session there, and the keep-awake tone cut words short
+  var IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   function keepAwake() {
-    if (A) return;
+    if (A || IOS) return;
     try {
       if (!keep) {
         var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
@@ -35,7 +37,15 @@
   // Edge's natural voices do not report gender: known male names (the rest are female)
   var MALE = /\b(Andrew|Brian|Guy|Christopher|Eric|Roger|Steffan|Ryan|Thomas|Liam|William|Connor|Mitchell|Prabhat|Sam|James|Wayne|Luke|Abeo|Elimu|Chilemba|David|Mark|Álvaro|Alvaro|Henri|Rémy|Remy|Gerard|Fabrice|Jean|Antoine|Thierry|Ahmet|Asaf|Jorge|Tomas|Lorenzo|Gonzalo|Dmitry|Dmitri)\b|אברי|אסף|تيم|رامي|ليث|شاكر|حامد|حمدان|علي|باسل|فهد|أحمد|جمال|عبدالله|معاذ|هادي|صالح|إسماعيل/;
   function genderOf(name) { return MALE.test(name || '') ? 'm' : 'f'; }
-  function score(v) { var n = v.name || ''; return (/natural/i.test(n) ? 8 : 0) + (/online/i.test(n) ? 2 : 0) + (/multiling/i.test(n) ? -1 : 0); }
+  // Apple devices also list joke and robot voices (Bubbles, Zarvox, Grandma...): they garble the words, never use them.
+  // Their good voices are marked premium / enhanced in voiceURI; the plain ones are the clear system defaults.
+  var JOKE = /\b(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley|Fred|Junior|Ralph|Kathy|Princess|Deranged|Hysterical|Pipe Organ)\b/i;
+  var GOOD_APPLE = /\b(Samantha|Ava|Allison|Susan|Zoe|Evan|Nathan|Tom|Aaron|Nicky|Joelle|Noelle|M[oó]nica|Paulina|Jorge|Thomas|Am[eé]lie|Audrey|Luciana|Felipe|Joana|Maged|Majed|Tarik|Laila|Milena|Yuri|Katya|Yelda|Cem|Carmit)\b/i;
+  function score(v) {
+    var n = v.name || '', u = v.voiceURI || '';
+    return (/natural/i.test(n) ? 8 : 0) + (/online/i.test(n) ? 2 : 0) + (/multiling/i.test(n) ? -1 : 0)
+      + (/premium/i.test(u) ? 7 : /enhanced/i.test(u) ? 5 : 0) + (/siri/i.test(n + u) ? 4 : 0) + (IOS && GOOD_APPLE.test(n) ? 3 : 0);
+  }
   function short(name) { return String(name).replace(/^Microsoft\s+/, '').replace(/\s+Online.*$/, '').replace(/\s+-\s+.*$/, ''); }
 
   // all browser voices for the language list, best first; locale order of the list is kept
@@ -46,7 +56,7 @@
       var want = norm(tag);
       voices.forEach(function (v) {
         var vl = norm(v.lang);
-        if ((vl === want || (want.length === 2 && vl.indexOf(want + '-') === 0)) && out.indexOf(v) < 0) { v._rank = rank; out.push(v); }
+        if ((vl === want || (want.length === 2 && vl.indexOf(want + '-') === 0)) && out.indexOf(v) < 0 && !JOKE.test(v.name || '')) { v._rank = rank; out.push(v); }
       });
     });
     out.sort(function (a, b) { return (a._rank - b._rank) || (score(b) - score(a)); });
