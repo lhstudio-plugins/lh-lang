@@ -123,7 +123,16 @@
 <script>
 // installed web app (iPhone / Android from a link): keep the files for offline use. Not in the Android app or the PC copy.
 if ('serviceWorker' in navigator && location.protocol === 'https:' && !window.LHAndroid && location.hostname !== 'appassets.androidplatform.net')
-  navigator.serviceWorker.register('sw.js').catch(function () {});
+  (function () {
+    // a new version took over (published fix): reload once so the screen shows it right away
+    var had = !!navigator.serviceWorker.controller, done = false;
+    navigator.serviceWorker.addEventListener('controllerchange', function () { if (had && !done) { done = true; location.reload(); } });
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(function (r) { r.update(); }).catch(function () {});
+    // coming back to the open app (iPhone keeps it in the background): look for a new version
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden) navigator.serviceWorker.getRegistration().then(function (r) { if (r) r.update(); });
+    });
+  })();
 </script>
 </body>
 </html>
