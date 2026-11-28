@@ -1286,24 +1286,30 @@
     const chips = codes().map(c => `<button class="chip ${c === dictLang ? 'on' : ''}" data-on="lang" data-arg="${c}">${esc(L(c).name)}</button>`).join('');
     render(`<div class="scr"><div class="top"><div class="ttl">${P('📚')} מילון</div></div>
       <div class="chips">${chips}</div>
-      <div class="srow"><input class="search" id="q" placeholder="מילה או משפט בעברית (Enter לתרגום)" value="${esc(dictQ)}">
+      <div class="srow"><input class="search" id="q" placeholder="מילה או משפט בעברית" value="${esc(dictQ)}" enterkeyhint="search">
+        <button class="micb trbtn" data-on="tr" title="תרגום מהאינטרנט">${P('🌍')}<small>תרגם</small></button>
         ${mic ? `<button class="micb" id="mhe" data-on="vhe" title="חיפוש קולי בעברית">${P('🎤')}<small>עברית</small></button><button class="micb" id="mtg" data-on="vtg">${P('🎤')}<small>${esc(l.name)}</small></button>` : ''}</div>
       <div class="heard" id="dheard"></div>
       <div id="alllangs"></div>
       <div class="list" id="list"></div></div>${nav('dict')}`,
       Object.assign({
         lang: c => { dictLang = c; swap(screenDict); },
-        vhe: () => voiceSearch('he'), vtg: () => voiceSearch(dictLang)
+        vhe: () => voiceSearch('he'), vtg: () => voiceSearch(dictLang),
+        // 🌍: the typed sentence -> exactly in the dictionary: show it; otherwise translate it online
+        tr: () => { const s = heNorm(document.getElementById('q').value); if (!s) return toast('כתוב מילה או משפט בעברית'); go2(s); }
       }, NAV));
     const q = document.getElementById('q');
     q.addEventListener('input', () => { dictQ = q.value; fillDict(); });
-    // Enter on a Hebrew sentence that the dictionary does not have: translate it online
+    function go2(s) {
+      q.blur();
+      const hit = fillDict([s], null);
+      if (hit && heNorm(plainHe(C[hit].he)) === s) showAllLangs(hit, true); else translateOnline(s);
+    }
+    // Enter (iPhone: "search" on the keyboard) does the same as 🌍
     q.addEventListener('keydown', e => {
       if (e.key !== 'Enter') return;
       const s = heNorm(q.value);
-      if (!s) return;
-      const hit = fillDict([s], null);
-      if (hit && heNorm(plainHe(C[hit].he)) === s) showAllLangs(hit, true); else translateOnline(s);
+      if (s) go2(s);
     });
     fillDict();
   }
