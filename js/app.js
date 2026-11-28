@@ -1168,7 +1168,6 @@
       <div id="pronres"></div>
       ${say ? `<div class="card"><div class="ptitle">${P('🗣️')} למה אומרים ככה</div>${say}</div>` : ''}
       ${write ? `<div class="card"><div class="ptitle">${P('✍️')} למה כותבים ככה</div>${write}</div>` : ''}
-      ${card ? (full ? card : `<div class="row2"><button data-on="moreinfo">${P('📖')} מתי אומרים את זה</button></div><div id="moreinfo" style="display:none">${card}</div>`) : ''}
     </div>`;
   }
   // a phrase that changes for a woman: show the man's and the woman's form side by side (everyone learns both)
@@ -1231,15 +1230,9 @@
     return sayItem(code, it).then(() => {
       if (!live() || (!force && !prefs().readCard)) return;
       const c = it.card, parts = [];
-      // automatically: how to SAY it (and, in English, why it is written so), not the old "when to say it" card
-      if (!force) {
-        const hs = t => heParts(t, code);
-        const tip = pronTips(code, it)[0];
-        if (tip) parts.push(...hs(tip));
-        const sp = code === 'en' ? spellRules(spellNorm(it.t))[0] : null;
-        if (sp) parts.push(...hs(sp));
-        return parts.length ? LH.wait(250).then(() => LH.sayAll(parts)) : null;
-      }
+      // automatically only the words themselves: the "why we say / write it like this" tips stay on screen, silent
+      // (each has its own 🔊), the user asked for no spoken explanation after an answer
+      if (!force) return null;
       if (c) {
         parts.push(...heParts(c.when, code));
         if (c.not) parts.push(...heParts(c.not, code));
