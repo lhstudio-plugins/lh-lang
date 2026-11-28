@@ -119,6 +119,9 @@
     if (!text) return Promise.resolve('empty');
     langs = Array.isArray(langs) ? langs : [langs];
     rate = rate || 1;
+    // iPhone voices speak the course languages too fast to follow: normal there = what "slow" is elsewhere
+    // (the 🐢 button then goes slower still). Hebrew explanations keep their speed.
+    if (IOS && vkey !== 'he') rate = Math.max(0.4, rate * 0.6);
     // Arabic voices read spoken Arabic as formal Arabic, with case endings: "بكرا" came out "bukran", "تمام" "tamamun".
     // Spoken Arabic has none, so every word ends in a sukun (unless it ends in a long vowel or already has a mark)
     // (a final ة with a sukun is read as "t", so it becomes ه, the way it sounds at the end of a word: "bukra")
