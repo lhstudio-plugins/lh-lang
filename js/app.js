@@ -57,7 +57,7 @@
   }
   // a level is usable in a language once its data file is there
   // (the 2026-10-31 big expansion, ids wz_/mz_/sz_, does not count: a language without it keeps its level open)
-  function levelReady(code, lvl) { return lvl === 1 || LH.CONCEPTS.every(r => C[r[0]].lvl !== lvl || /^(wz|mz|sz|wv|mv|sv)_/.test(r[0]) || /_f$/.test(r[0]) || (L(code).items[r[0]] && L(code).items[r[0]].t)); }
+  function levelReady(code, lvl) { return lvl === 1 || LH.CONCEPTS.every(r => C[r[0]].lvl !== lvl || /^(wz|mz|sz|wv|mv|sv|ws)_/.test(r[0]) || /_f$/.test(r[0]) || (L(code).items[r[0]] && L(code).items[r[0]].t)); }
   const LEVELS = { 1: { he: 'מתחיל', d: 'שומעים ורואים את המילה, ובוחרים מה היא אומרת. בלי "איך אומרים?"', e: '🌱' }, 2: { he: 'בינוני', d: 'מתרגלים את מה שלמדת: איך אומרים? עונים בקול או בוחרים. ועוד מילים עם תמונה', e: '🖼️' }, 3: { he: 'מתקדם', d: 'הכל: משפטים מלאים, בניית משפטים, כתיבה ודו-שיח', e: '🎓' } };
   const levelOf = code => (LH.S.level && LH.S.level[code]) || 0;
   // beginner = learning only (see, hear, say after the voice), no tests; intermediate = practise what was learned
