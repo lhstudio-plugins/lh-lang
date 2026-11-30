@@ -426,6 +426,10 @@ canvas.confetti { position: fixed; inset: 0; z-index: 60; pointer-events: none; 
 .coach .tips { margin-top: 14px; }
 
 /* listen step: the word written under the speaker; reveal: pronunciation box */
+.glrow { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 6px 0 4px; }
+.glrow.rtl { direction: rtl; } .glrow.ltr { direction: ltr; }
+.glrow .cw b { font-size: 19px; }
+.glrow .cw small { font-size: 15px; color: var(--ink); font-weight: 700; }
 .qws { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 14px 0 6px; }
 .qws.rtl { direction: rtl; } .qws.ltr { direction: ltr; }
 .qws .cw small { font-size: 11px; opacity: .6; }

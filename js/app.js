@@ -1180,12 +1180,22 @@
           <div class="tr trfull">${esc(it.tr)}</div>`
         : `<div class="tg" style="color:${l.color}">${tx(code, it.t)}</div><div class="tr">${esc(it.tr)}</div>`}
       <div class="he">= ${esc(it.he)}</div>
+      ${glossHtml(code, it)}
       ${genderPair(code, it)}
       <div class="row2"><button data-on="again">🔊 שוב</button><button data-on="slow">🐢 לאט</button>${LH.canListen() ? `<button data-on="sayit2">${P('🎤')} ${G('אמור', 'אמרי')} את זה</button>` : ''}</div>
       <div id="pronres"></div>
       ${say ? `<div class="card"><div class="ptitle">${P('🗣️')} למה אומרים ככה</div>${say}</div>` : ''}
       ${write ? `<div class="card"><div class="ptitle">${P('✍️')} למה כותבים ככה</div>${write}</div>` : ''}
     </div>`;
+  }
+  // word by word (data/<code>_gloss.js): every word, or words that only make sense together ("Wake up"), with its
+  // Hebrew meaning in this sentence. Tap = hear that part slowly.
+  function glossHtml(code, it) {
+    const g = LH.GLOSS && LH.GLOSS[code] && LH.GLOSS[code][it.id];
+    if (!g || g.length < 2) return '';
+    const l = L(code);
+    return `<div class="lb" style="margin-top:12px">מילה במילה</div><div class="glrow ${l.dir === 'rtl' ? 'rtl' : 'ltr'}">${g.map(c =>
+      `<button class="cw gl" data-on="pword" data-arg="${esc(c[0].replace(/^[¡¿"'«(]+|[!?.,،؟;:"'»)]+$/g, ''))}"><b style="color:${l.color}">${esc(c[0].replace(/[,;:]+$/, ''))}</b><small>${esc(c[1])}</small></button>`).join('')}</div>`;
   }
   // a phrase that changes for a woman: show the man's and the woman's form side by side (everyone learns both)
   function genderPair(code, it) {
