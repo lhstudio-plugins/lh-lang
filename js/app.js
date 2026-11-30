@@ -641,9 +641,17 @@
 
     if (s.t === 'intro' || s.t === 'listen') {
       // the word is written under the speaker too, so the learner can try to read it (the transliteration stays hidden)
-      body = orb(s.t === 'intro' ? '✨ חדש! שומעים וקוראים' : 'שומעים וקוראים') + `<div class="tg lread" style="color:${l.color}">${tx(code, it.t)}</div><div class="qw">מה שמעת?</div><div class="opts">${all.map(heOpt).join('')}</div>`;
+      // a sentence: every word in its own box, tap = hear just that word slowly (only the word itself:
+      // no transliteration, no meaning, so the answer is still the learner's to find)
+      const qwords = String(it.t).split(/\s+/).filter(w => /[\p{L}\p{N}]/u.test(w));
+      const shown = qwords.length > 1
+        ? `<div class="qws ${l.dir === 'rtl' ? 'rtl' : 'ltr'}">${qwords.map(w => `<button class="cw" data-on="qword" data-arg="${esc(w.replace(/^[¡¿"'«(]+|[!?.,،؟;:"'»)]+$/g, ''))}"><b style="color:${l.color}">${esc(w)}</b><small>🔊</small></button>`).join('')}</div>
+          <div class="mut" style="text-align:center;font-size:13px;margin-bottom:6px">${G('לחץ', 'לחצי')} על מילה כדי לשמוע אותה לבד</div>`
+        : `<div class="tg lread" style="color:${l.color}">${tx(code, it.t)}</div>`;
+      body = orb(s.t === 'intro' ? '✨ חדש! שומעים וקוראים' : 'שומעים וקוראים') + `${shown}<div class="qw">מה שמעת?</div><div class="opts">${all.map(heOpt).join('')}</div>`;
       auto = () => talk(sayItem(code, it));
       H.replay = auto; H.slow = () => talk(sayItem(code, it, 0.6));
+      H.qword = w => { LH.hush(); sayT(code, w, 0.6); };
     } else if (s.t === 'pick') {
       body = `<div class="prompt big"><div class="e">${P(it.e, 'pp')}</div><div class="tx">איך אומרים: ${esc(plainHe(it.he).replace(/[?؟!]+$/, ''))}?</div><button class="sp" data-on="hehear">🔊</button></div>
         <div class="qw">${G('בחר', 'בחרי')} את התשובה</div><div class="opts one">${all.map(tgOpt).join('')}</div>${micBtn}`;
