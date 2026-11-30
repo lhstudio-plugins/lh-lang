@@ -17,6 +17,21 @@
     };
   }
 
+  // PC, once: progress handed over from the old file:// copy (see index.html); never overwrites progress already here
+  if (/^#import=/.test(location.hash)) {
+    try {
+      var imp = decodeURIComponent(location.hash.slice(8));
+      if (imp && !localStorage.getItem(KEY) && JSON.parse(imp)) localStorage.setItem(KEY, imp);
+    } catch (e) {}
+    try { history.replaceState(null, '', location.pathname); } catch (e) {}
+  }
+  // PC local address: tell LH.ps1 the window is still open, so its little server keeps running
+  if (location.protocol === 'http:' && location.hostname === 'localhost') {
+    var alive = function () { try { fetch('/__alive', { cache: 'no-store' }).catch(function () {}); } catch (e) {} };
+    setInterval(alive, 20000);
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) alive(); });
+  }
+
   var S;
   try { S = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { S = null; }
   if (!S) S = fresh();

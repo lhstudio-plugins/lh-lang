@@ -556,12 +556,17 @@
     const code = Q.code, l = L(code), s = Q.steps[Q.i];
     if (!s) return endScreen(Q);
     // remember the lesson so the app can continue it next time
-    LH.S.active = { code, title: Q.title, steps: Q.steps, i: Q.i, right: Q.right, wrong: Q.wrong, res: Q.res, retried: Q.retried, again: Q.again };
+    // hi = the furthest question reached; below it the learner went back to look again (rev: answers there do not count)
+    Q.hi = Math.max(Q.hi || 0, Q.i);
+    Q.rev = Q.i < Q.hi;
+    LH.S.active = { code, title: Q.title, steps: Q.steps, i: Q.i, hi: Q.hi, right: Q.right, wrong: Q.wrong, res: Q.res, retried: Q.retried, again: Q.again };
     LH.save();
-    const pct = Math.round(100 * Q.i / Q.steps.length);
-    const head = `<div class="top"><button class="ib" data-on="quit">✕</button><div class="prog"><i style="width:${pct}%;background:${l.color}"></i></div><div class="pill">${Q.i + 1}/${Q.steps.length}</div></div>
-      <div class="q">${esc(l.name)} · ${esc(Q.title)}</div>`;
-    const H = { quit: () => LH.back() };
+    const pct = Math.round(100 * Q.hi / Q.steps.length);
+    const head = `<div class="top"><button class="ib" data-on="quit">✕</button><button class="ib" data-on="prev" title="לשאלה הקודמת"${Q.i > 0 ? '' : ' disabled style="opacity:.3"'}>→</button><div class="prog"><i style="width:${pct}%;background:${l.color}"></i></div><div class="pill">${Q.i + 1}/${Q.steps.length}</div><button class="ib" data-on="fwd" title="לשאלה הבאה"${Q.rev ? '' : ' disabled style="opacity:.3"'}>←</button></div>
+      <div class="q">${esc(l.name)} · ${esc(Q.title)}${Q.rev ? ` · <span style="color:var(--gold)">חזרה לשאלה קודמת, לא נספר בציון</span>` : ''}</div>`;
+    const H = { quit: () => LH.back(),
+      prev: () => { if (Q.i > 0) { LH.hush(); Q.i--; swap(stepScreen, Q); } },
+      fwd: () => { if (Q.i < Q.hi) nextStep(Q); } };
     let body = '', opts = [], correct, auto, after;
 
     const orb = (label) => `<div class="say"><button class="orb" id="orb" data-on="replay" style="background:radial-gradient(circle,${l.color}ee 0%,${l.color} 50%,${l.color}88 100%);box-shadow:0 0 0 12px ${l.color}22,0 0 0 26px ${l.color}11">🔊</button>
@@ -948,8 +953,10 @@
       else b.classList.add('dim');
     });
     tone(ok);
-    if (key) LH.mark(key, ok);
-    if (ok) Q.right++; else Q.wrong++;
+    // a question the learner went back to: show right/wrong, but count nothing and add nothing
+    const rev = !!Q.rev;
+    if (key && !rev) LH.mark(key, ok);
+    if (!rev) { if (ok) Q.right++; else Q.wrong++; }
     const intro = s.t === 'intro' || s.t === 'lintro';
     const rk = s.id != null ? s.id : 'L:' + s.i;
     // "too fast" only for tapping an option (typing or building a sentence takes its own time)
@@ -958,11 +965,11 @@
     let grade = ok ? 'great' : 'weak';
     if (extra.said && ok && extra.said.grade === 'good') grade = 'good';
     if (ok && (extra.hints || extra.wrongs)) grade = 'good'; // right, but with hints or wrong tries
-    if (!intro) {
+    if (!intro && !rev) {
       const r = Q.res[rk] = Q.res[rk] || { ok: 0, bad: 0 };
       if (ok) { if (r.bad) grade = 'good'; r.ok++; } else { r.bad++; LH.missAdd(code, rk); }
     }
-    if (!ok && !intro) {
+    if (!ok && !intro && !rev) {
       // a wrong item comes back once more at the end of the lesson (once per item, not per question)
       if (!Q.retried[rk]) { Q.retried[rk] = 1; Q.steps.push(Object.assign({}, s)); }
       // and right now: 2 quick questions on related words from the same topic
@@ -1000,13 +1007,13 @@
       ${why ? `<div class="why">${why}</div>` : ''}
       <div class="lb">${G('תעבוד', 'תעבדי')} על ${it ? 'המילה הזו' : 'האות הזו'}:</div>
       <div class="w" style="color:${L(code).color}">${tx(code, it ? it.t : x.ch)}</div><div class="tl">${esc(it ? it.tr + ' — ' + it.he : x.name + ' · ' + x.sound)}</div>
-      ${it && !s.mini ? `<div class="tl" style="margin-top:6px">${P('🔁')} עכשיו 2 שאלות קצרות על מילים קשורות, ואז ממשיכים</div>` : ''}</div>
+      ${it && !s.mini && !rev ? `<div class="tl" style="margin-top:6px">${P('🔁')} עכשיו 2 שאלות קצרות על מילים קשורות, ואז ממשיכים</div>` : ''}</div>
       <button class="sp" data-on="slow">${P('🐢')}</button></div>` : '';
     // spelling answered right: still show why the word is written like this
     const sr = ok && s.t === 'spell' && it ? spellRules(spellTarget(it)) : [];
     const infoHtml = sr.length ? `<div class="fb good" style="border-color:var(--ok)"><div class="k">${P('✍️')}</div><div class="grow"><div class="lb">למה כותבים ככה:</div>${sr.map(r => `<div class="spl">${heMix(r)}</div>`).join('')}</div></div>` : '';
     document.getElementById('after').innerHTML = workHtml + infoHtml + after(ok);
-    if (s.t === 'spell') { LH.S.spell = LH.S.spell || {}; if (ok) LH.S.spell[s.id] = 1; LH.save(); }
+    if (s.t === 'spell' && !rev) { LH.S.spell = LH.S.spell || {}; if (ok) LH.S.spell[s.id] = 1; LH.save(); }
     bind(document.getElementById('after'), Object.assign(cardHandlers(code, it), it ? {} : { slow: () => { LH.hush(); sayT(code, x.say, 0.6); } }));
     const dock = document.getElementById('dock');
     const right = it ? C[it.id].he : '';
@@ -1017,7 +1024,7 @@
     if (ok && (extra.hints || extra.wrongs)) praise = 'נכון! ' + [extra.wrongs ? (extra.wrongs === 1 ? 'טעות אחת' : extra.wrongs + ' טעויות') : '', extra.hints ? (extra.hints === 1 ? 'רמז אחד' : extra.hints + ' רמזים') : ''].filter(Boolean).join(' ו') + ' בדרך. בפעם הבאה בלי!';
     const msg = intro ? (ok ? '✔ ' + praise : '✖ לא בדיוק' + (right ? ' — זה: ' + esc(right) : ''))
       : `<span class="gr ${grade}">${GRADE_TX[grade]}</span> ${ok ? praise : (tooFast ? 'מהר מדי' : right ? 'זה: ' + esc(right) : 'לא בדיוק')}`;
-    dock.innerHTML = `<div class="dock ${ok ? 'okd' : 'badd'}"><div class="msg">${msg}</div>${!ok && !intro ? '<div class="mut" style="margin:-4px 0 10px">המילה תחזור שוב בסוף השיעור</div>' : ''}<button class="btn" data-on="next">המשך</button></div>`;
+    dock.innerHTML = `<div class="dock ${ok ? 'okd' : 'badd'}"><div class="msg">${msg}</div>${!ok && !intro && !rev ? '<div class="mut" style="margin:-4px 0 10px">המילה תחזור שוב בסוף השיעור</div>' : ''}<button class="btn" data-on="next">המשך</button></div>`;
     bind(dock, { next: () => nextStep(Q) });
     const live = LH.live();
     let lead;

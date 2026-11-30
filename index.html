@@ -13,6 +13,17 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="LH">
 <link rel="stylesheet" href="css/app.css">
+<script>
+// PC, once: the old file:// copy hands its saved progress to the new local address (http://localhost), then goes there
+(function () {
+  var m = location.protocol === 'file:' && /^#moveto=(.+)$/.exec(location.hash);
+  if (!m) return;
+  var to = decodeURIComponent(m[1]), d = '';
+  try { d = localStorage.getItem('lh.v1') || ''; } catch (e) {}
+  location.replace(to + (d ? '#import=' + encodeURIComponent(d) : ''));
+  document.write('<plaintext style="display:none">');
+})();
+</script>
 </head>
 <body>
 <div id="app"></div>
