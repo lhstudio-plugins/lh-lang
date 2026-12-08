@@ -675,8 +675,9 @@
         <div class="bbank ${dir}" id="bbank">${bank.map((w, i) => `<button class="tile" data-i="${i}">${esc(w)}</button>`).join('')}</div>
         <button class="btn b1" id="bcheck" style="background:${l.color};margin-top:14px" disabled>בדוק</button>
         ${micBtn}<div class="opts" style="display:none"><button class="opt" data-arg="${s.id}"></button></div>`;
-      auto = () => sayHe(it.he);
-      H.hehear = () => sayHe(it.he, true);
+      // the speaker reads the sentence in the language being learned (the Hebrew stays written above)
+      auto = () => sayItem(code, it);
+      H.hehear = () => { LH.hush(); sayItem(code, it); };
       Q._build = { tiles, bank };
     } else if (s.t === 'spell') {
       // English: hear the word, then fill the letter boxes in any order from a bank of letters (with decoys)

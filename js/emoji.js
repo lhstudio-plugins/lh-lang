@@ -24,9 +24,12 @@
   LH.pic = function (s, cls) {
     var parts = LH.emojiParts(s);
     if (!parts.length) return '<span class="' + (cls || '') + '">' + esc(s || '') + '</span>';
-    return parts.map(function (e) {
+    var html = parts.map(function (e) {
       return '<img class="tw ' + (cls || '') + '" alt="' + esc(e) + '" src="img/tw/' + LH.twName(e) + '.svg" onerror="this.outerHTML=this.alt">';
     }).join('');
+    // several pictures (5️⃣0️⃣ = 50, flags...) are read left to right: on the Hebrew (right-to-left) screen they
+    // came out reversed ("05" for fifty), so they keep their own left-to-right order
+    return parts.length > 1 ? '<span dir="ltr" style="unicode-bidi:isolate;white-space:nowrap">' + html + '</span>' : html;
   };
 
   // pictures used by the screens themselves (not by the data files)
