@@ -30,7 +30,7 @@
   const PRAISE_F = ['מצוין!', 'יפה מאוד!', 'כל הכבוד!', 'בדיוק ככה!', 'מעולה!', 'אלופה!', 'נהדר, ככה אומרים!'];
   const PRAISE = new Proxy([], { get: (t, k) => (LH.S.prefs.me === 'f' ? PRAISE_F : PRAISE_M)[k] });
   const praiseHe = () => pick(LH.S.prefs.me === 'f' ? PRAISE_F : PRAISE_M);
-  const ICON = { en: 'EN', es: 'ES', ar: 'ع', tr: 'TR', fr: 'FR', pt: 'PT', ma: 'MA', ru: 'RU' };
+  const ICON = { en: 'EN', es: 'ES', ar: 'ع', tr: 'TR', fr: 'FR', pt: 'PT', ma: 'MA', ru: 'RU', it: 'IT' };
 
   // ---------- small helpers
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
@@ -44,7 +44,7 @@
     .replace(/[A-Za-zÀ-ÖØ-öø-ÿĞğİıŞşÇçÖöÜüЀ-ӿ'’][A-Za-zÀ-ÖØ-öø-ÿĞğİıŞşÇçÖöÜüЀ-ӿ0-9'’¡¿,.\-\s]*[A-Za-zÀ-ÖØ-öø-ÿĞğİıŞşÇçÖöÜüЀ-ӿ0-9!?.]|[A-Za-zÀ-ÿЀ-ӿ]/g, m => `<bdi dir="ltr">${m}</bdi>`)
     .replace(/[؀-ۿ][؀-ۿً-ٟ\s]*[؀-ۿ]|[؀-ۿ]/g, m => `<bdi dir="rtl">${m}</bdi>`);
   const P = (s, cls) => LH.pic(s, cls); // emoji -> bundled illustration
-  const FLAG = { en: '🇺🇸', es: '🇪🇸', ar: '', tr: '🇹🇷', fr: '🇫🇷', pt: '🇧🇷', ma: '🇲🇦', ru: '🇷🇺' };
+  const FLAG = { en: '🇺🇸', es: '🇪🇸', ar: '', tr: '🇹🇷', fr: '🇫🇷', pt: '🇧🇷', ma: '🇲🇦', ru: '🇷🇺', it: '🇮🇹' };
   const GRADE_TX = { great: 'מצוין', good: 'טוב', weak: 'טעון שיפור' };
 
   function item(code, id) { return Object.assign({}, C[id], L(code).items[id] || {}); }
@@ -57,7 +57,7 @@
   }
   // a level is usable in a language once its data file is there
   // (the 2026-10-31 big expansion, ids wz_/mz_/sz_, does not count: a language without it keeps its level open)
-  function levelReady(code, lvl) { return lvl === 1 || LH.CONCEPTS.every(r => C[r[0]].lvl !== lvl || /^(wz|mz|sz|wv|mv|sv|ws)_/.test(r[0]) || /_f$/.test(r[0]) || (L(code).items[r[0]] && L(code).items[r[0]].t)); }
+  function levelReady(code, lvl) { return lvl === 1 || LH.CONCEPTS.every(r => C[r[0]].lvl !== lvl || /^(wz|mz|sz|wv|mv|sv|ws|wn|sn)_|^p_n_/.test(r[0]) || /_f$/.test(r[0]) || (L(code).items[r[0]] && L(code).items[r[0]].t)); }
   const LEVELS = { 1: { he: 'מתחיל', d: 'שומעים ורואים את המילה, ובוחרים מה היא אומרת. בלי "איך אומרים?"', e: '🌱' }, 2: { he: 'בינוני', d: 'מתרגלים את מה שלמדת: איך אומרים? עונים בקול או בוחרים. ועוד מילים עם תמונה', e: '🖼️' }, 3: { he: 'מתקדם', d: 'הכל: משפטים מלאים, בניית משפטים, כתיבה ודו-שיח', e: '🎓' } };
   const levelOf = code => (LH.S.level && LH.S.level[code]) || 0;
   // beginner = learning only (see, hear, say after the voice), no tests; intermediate = practise what was learned
@@ -209,9 +209,9 @@
   function nav(on) {
     const due = codes().reduce((n, c) => n + dueKeys(c).length, 0);
     const b = (id, ic, label) => `<button data-on="nav" data-arg="${id}" class="${on === id ? 'on' : ''}"><b>${P(ic)}</b>${label}${id === 'review' && due ? `<span class="badge">${due}</span>` : ''}</button>`;
-    return `<div class="nav">${b('home', '🏠', 'בית')}${b('dict', '📚', 'מילון')}${b('review', '🔁', 'חזרה')}${b('talk', '🎧', 'מצב שיחה')}${b('set', '⚙️', 'הגדרות')}</div>`;
+    return `<div class="nav">${b('home', '🏠', 'בית')}${b('dict', '📚', 'מילון')}${b('review', '🔁', 'חזרה')}${b('games', '🎮', 'משחקונים')}${b('talk', '🎧', 'מצב שיחה')}</div>`;
   }
-  const NAV = { nav: id => home({ home: screenHome, dict: screenDict, review: screenReview, talk: screenTalk, set: screenSettings }[id]) };
+  const NAV = { nav: id => home({ home: screenHome, dict: screenDict, review: screenReview, games: screenGames, talk: screenTalk, set: screenSettings }[id]), gear: () => home(screenSettings) };
 
   // ---------- progress
   const letterKey = (code, i) => `${code}:L:${i}`;
@@ -245,7 +245,7 @@
     }).join('');
     if (!langs) langs = `<div class="note">לא נמצאו קבצי שפות.</div>`;
     render(`<div class="scr">
-      <div class="top"><div class="pill">🔥 ${LH.streak()} ימים</div><div style="font-weight:800;font-size:22px">LH</div><div class="pill">⭐ ${LH.S.stats.xp}</div></div>
+      <div class="top"><div class="pill">🔥 ${LH.streak()} ימים</div><div style="font-weight:800;font-size:22px">LH</div><div style="display:flex;gap:6px;align-items:center"><div class="pill">⭐ ${LH.S.stats.xp}</div><button class="ib" data-on="gear" title="הגדרות">${P('⚙️')}</button></div></div>
       <div class="hero"><div class="grow"><div class="hello">${hello} ${P('👋')}</div>
         <div class="big">איזו שפה לומדים היום?</div></div>
         <div class="heropics">${P('🌍', 'p1')}${P('💬', 'p2')}${P('🎧', 'p3')}</div></div>
@@ -257,17 +257,9 @@
       <div class="cats">
         <button class="cat game" data-on="medals" style="background:linear-gradient(160deg,#ffc94d40,var(--card) 65%)"><div class="e">${P('📊')}</div><div class="t">ההתקדמות שלי</div><div class="d">גרף שבועי · ${Object.keys(LH.S.medals || {}).length}/${MEDALS.length} מדליות</div></button>
       </div>
-      <div class="sec">${P('🎮')} משחקים</div>
-      <div class="cats">
-        <button class="cat game" data-on="speed" style="background:linear-gradient(160deg,#ff8a3d40,var(--card) 65%)"><div class="e">${P('⏱️')}</div><div class="t">משחק מהירות</div><div class="d">10 שניות לכל שאלה · שיא: ${bestAll()}</div></button>
-        <button class="cat game" data-on="battle" style="background:linear-gradient(160deg,#ff5d7340,var(--card) 65%)"><div class="e">${P('⚔️')}</div><div class="t">קרב חברים</div><div class="d">שניים על טלפון אחד · עד 10</div></button>
-        <button class="cat game wide" data-on="online" style="background:linear-gradient(160deg,#4f8cff40,var(--card) 65%)"><div class="e">${P('🌍')}</div><div class="t">אתגר חבר ברשת</div><div class="d">שולחים קוד בוואטסאפ ומשחקים כל אחד מהבית · רואים את הנקודות בזמן אמת</div></button>
-      </div>
     </div>${nav('home')}`, Object.assign({
-      online: () => go(screenOnline),
       lang: c => go(screenLang, c), resume: resumeLesson,
       daily: () => startDaily(), dailyLang: () => pickLang('באיזו שפה השיעור היומי?', c => { LH.S.lastLang = c; LH.save(); swap(screenHome); }),
-      speed: () => go(screenSpeedSetup), battle: () => go(screenBattleSetup),
       medals: () => go(screenMedals)
     }, NAV));
     if (!prefs().minutes) onboarding();
@@ -1364,7 +1356,7 @@
     });
   }
   // any Hebrew sentence -> the language, through the free MyMemory service (needs internet)
-  const MM = { en: 'en', es: 'es', ar: 'ar', tr: 'tr', fr: 'fr', pt: 'pt-BR', ma: 'ar', ru: 'ru' };
+  const MM = { en: 'en', es: 'es', ar: 'ar', tr: 'tr', fr: 'fr', pt: 'pt-BR', ma: 'ar', ru: 'ru', it: 'it' };
   function translateOnline(he) {
     const code = dictLang, l = L(code), box = document.getElementById('alllangs');
     if (!box || !he) return;
@@ -1915,6 +1907,30 @@
     runLesson({ code, title: more ? 'שיעור יומי · סיבוב נוסף' : 'השיעור היומי', steps: intro.concat(spread(rest)), again: { k: 'daily' } });
   }
 
+  // ---------- MINI-GAMES tab: one language picked at the top, every game plays in it
+  function gameLang() { const c = LH.S.gameLang; return c && L(c) ? c : dailyLang(); }
+  function setGameLang(c) { LH.S.gameLang = c; LH.save(); }
+  function screenGames() {
+    const gl = gameLang(), l = L(gl);
+    const best = (LH.S.best || {})[gl] || 0;
+    render(`<div class="scr">
+      <div class="top"><div style="width:40px"></div><div class="ttl">${P('🎮')} משחקונים</div><button class="ib" data-on="gear" title="הגדרות">${P('⚙️')}</button></div>
+      <div class="sec">באיזו שפה משחקים?</div>
+      <div class="chips">${codes().map(c => `<button class="chip ${c === gl ? 'on' : ''}" data-on="glang" data-arg="${c}"${c === gl ? ` style="background:${L(c).color};border-color:${L(c).color};color:#fff"` : ''}>${FLAG[c] ? P(FLAG[c]) + ' ' : ''}${esc(L(c).name)}</button>`).join('')}</div>
+      <div class="note">כל המשחקונים למטה יהיו ב${esc(l.name)}.</div>
+      <div class="cats">
+        <button class="cat game" data-on="speed" style="background:linear-gradient(160deg,#ff8a3d40,var(--card) 65%)"><div class="e">${P('⏱️')}</div><div class="t">משחק מהירות</div><div class="d">10 שניות לכל שאלה · שיא: ${best}</div></button>
+        <button class="cat game" data-on="battle" style="background:linear-gradient(160deg,#ff5d7340,var(--card) 65%)"><div class="e">${P('⚔️')}</div><div class="t">קרב חברים</div><div class="d">שניים על טלפון אחד · עד 10</div></button>
+        <button class="cat game wide" data-on="online" style="background:linear-gradient(160deg,#4f8cff40,var(--card) 65%)"><div class="e">${P('🌍')}</div><div class="t">אתגר חבר ברשת</div><div class="d">שולחים קוד בוואטסאפ ומשחקים כל אחד מהבית · רואים את הנקודות בזמן אמת</div></button>
+      </div>
+    </div>${nav('games')}`, Object.assign({
+      glang: c => { setGameLang(c); swap(screenGames); },
+      speed: () => { speedLang = gameLang(); go(screenSpeedSetup); },
+      battle: () => { battle.lang = gameLang(); go(screenBattleSetup); },
+      online: () => go(screenOnline)
+    }, NAV));
+  }
+
   // ---------- SPEED GAME (a countdown on every question)
   function bestAll() { const b = LH.S.best || {}; const v = Object.keys(b).map(k => b[k]); return v.length ? Math.max(...v) : 0; }
   function gamePool(code) {
@@ -1934,7 +1950,7 @@
       <div class="note">${P('🏆')} השיא שלך ב${esc(L(speedLang).name)}: <b>${b[speedLang] || 0}</b> נקודות · 15 שאלות · 3 ${P('❤️')}</div>
       <button class="btn b1" style="background:var(--gold);color:#2a1d00" data-on="go">▶ התחל!</button>
     </div>`, {
-      back: LH.back, lang: c => { speedLang = c; swap(screenSpeedSetup); }, secs: s => { speedSecs = +s; swap(screenSpeedSetup); },
+      back: LH.back, lang: c => { speedLang = c; setGameLang(c); swap(screenSpeedSetup); }, secs: s => { speedSecs = +s; swap(screenSpeedSetup); },
       go: () => { const pool = shuffle(gamePool(speedLang)); go(speedScreen, { code: speedLang, pool, i: 0, n: 15, score: 0, combo: 0, lives: 3, right: 0, wrongs: [] }); }
     });
   }
@@ -2036,7 +2052,7 @@
       <button class="btn" style="background:var(--bad);color:#fff;margin-top:8px" data-on="go">⚔️ מתחילים!</button>
     </div>`, {
       back: LH.back,
-      lang: c => { keepNames(); battle.lang = c; swap(screenBattleSetup); },
+      lang: c => { keepNames(); battle.lang = c; setGameLang(c); swap(screenBattleSetup); },
       to: n => { keepNames(); battle.to = +n; swap(screenBattleSetup); },
       go: () => { keepNames(); go(battleScreen, { code: battle.lang, pool: shuffle(gamePool(battle.lang)), i: 0, sc: [0, 0] }); }
     });
@@ -2179,7 +2195,7 @@
 
   function screenOnline() {
     const p = prefs();
-    let lang = dailyLang();
+    let lang = gameLang();
     const draw = () => render(`<div class="scr nonav">
       <div class="top"><button class="ib" data-on="back">→</button><div class="ttl">${P('🌍')} אתגר חבר ברשת</div><div style="width:40px"></div></div>
       <div class="gamehero" style="background:linear-gradient(135deg,#4f8cff55,#20c99722)">${P('🌍', 'gh1')}${P('⚔️', 'gh2')}<div class="t">משחקים יחד, כל אחד מהבית</div>
@@ -2192,7 +2208,7 @@
       <div class="mut" style="font-size:12.5px;margin-top:14px;text-align:center">${P('🔒')} נשלחים רק השם והנקודות, דרך שירות ההודעות החינמי ntfy.sh.</div>
     </div>`, {
       back: LH.back,
-      lang: c => { keep(); lang = c; draw(); },
+      lang: c => { keep(); lang = c; setGameLang(c); draw(); },
       host: () => { if (!keep()) return; onHost(lang); },
       join: () => { if (!keep()) return; const c = (document.getElementById('jcode').value || '').replace(/\D/g, ''); if (c.length !== 6) { toast('הקוד צריך להיות 6 ספרות'); return; } onJoin(c); }
     });

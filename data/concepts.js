@@ -315,6 +315,6 @@ LH.CONCEPTS = [
   ['w_word', 'מילה', '🔤', 'work'], ['w_language', 'שפה', '🗣️', 'work'],
 ];
 
-LH.LANG_ORDER = ['en', 'es', 'ar', 'tr', 'fr', 'pt', 'ma', 'ru'];
+LH.LANG_ORDER = ['en', 'es', 'ar', 'tr', 'fr', 'pt', 'ma', 'ru', 'it'];
 LH.langs = {};
 LH.addLang = function (code, data) { LH.langs[code] = data; };
