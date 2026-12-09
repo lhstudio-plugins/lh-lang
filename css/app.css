@@ -47,6 +47,13 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .note b { color: var(--ink); }
 .cats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .cats .wide { grid-column: 1 / -1; }
+.pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.pairs .pr { min-height: 74px; border-radius: 18px; background: var(--card); border: 2px solid #ffffff22; border-bottom-width: 5px; font-size: 19px; font-weight: 600; padding: 8px; color: var(--ink); transition: background .15s, opacity .3s, transform .1s; touch-action: manipulation; }
+.pairs .pr.ltr { direction: ltr; }
+.pairs .pr.sel { border-color: #4f8cff; background: #4f8cff2a; color: #9cc0ff; }
+.pairs .pr.ok { border-color: #20c997; background: #20c99722; color: #20c997; opacity: .45; pointer-events: none; }
+.pairs .pr.bad { border-color: var(--bad); background: #ff5d7333; animation: prshake .35s; }
+@keyframes prshake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
 #langs .lang { -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
 .lang.drag { position: relative; z-index: 5; transform: scale(1.03); box-shadow: 0 10px 28px #0008; transition: none; }
 .langs-dragging, .langs-dragging * { user-select: none; -webkit-user-select: none; }

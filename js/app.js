@@ -367,8 +367,6 @@
     const lockNote = n => `ברמה ${LEVELS[n].he} · ${G('לחץ', 'לחצי')} על "שנה רמה"`;
     render(`<div class="scr">
       <div class="top"><button class="ib" data-on="back">→</button><div class="ttl">${esc(l.name)} · ${tx(code, l.native)}</div><button class="ib" data-on="hear">${P('🔊')}</button></div>
-      <div class="lhero" style="background:linear-gradient(135deg,${l.color}55,${l.color}11)">${FLAG[code] ? P(FLAG[code], 'lf') : `<span class="lf ar">ع</span>`}
-        <div class="intro">${esc(l.variant)}. ${esc(l.intro)}</div></div>
       <button class="resume" data-on="chlv" style="border-color:${l.color}">${P(LEVELS[lv || 1].e, 'rp')}<div class="grow"><div class="t">הרמה שלי: ${lv ? LEVELS[lv].he : 'עוד לא נבחרה'}</div><div class="d">${lv ? LEVELS[lv].d : 'בחר רמה כדי להתחיל'}</div></div><span class="pill">שנה רמה</span></button>
       ${resumeCard(code)}
       ${miss.length ? `<button class="resume" data-on="miss" style="border-color:var(--bad)">${P('📌', 'rp')}<div class="grow"><div class="t">מילים שטעית בהן: ${miss.length}</div>
@@ -1968,13 +1966,68 @@
         <button class="cat game" data-on="speed" style="background:linear-gradient(160deg,#ff8a3d40,var(--card) 65%)"><div class="e">${P('⏱️')}</div><div class="t">משחק מהירות</div><div class="d">10 שניות לכל שאלה · שיא: ${best}</div></button>
         <button class="cat game" data-on="battle" style="background:linear-gradient(160deg,#ff5d7340,var(--card) 65%)"><div class="e">${P('⚔️')}</div><div class="t">קרב חברים</div><div class="d">שניים על טלפון אחד · עד 10</div></button>
         <button class="cat game wide" data-on="online" style="background:linear-gradient(160deg,#4f8cff40,var(--card) 65%)"><div class="e">${P('🌍')}</div><div class="t">אתגר חבר ברשת</div><div class="d">שולחים קוד בוואטסאפ ומשחקים כל אחד מהבית · רואים את הנקודות בזמן אמת</div></button>
+        ${gl === 'en' ? `<button class="cat game wide" data-on="pairs" style="background:linear-gradient(160deg,#20c99740,var(--card) 65%)"><div class="e">${P('🧩')}</div><div class="t">חבר את הזוגות</div><div class="d">4 מילים בעברית, 4 ב${esc(l.name)}: לוחצים על שתיים ששייכות יחד</div></button>` : ''}
       </div>
     </div>${nav('games')}`, Object.assign({
+      pairs: () => go(pairsScreen, { code: gameLang(), round: 0, rounds: 5, miss: 0, used: {} }),
       glang: c => { setGameLang(c); swap(screenGames); },
       speed: () => { speedLang = gameLang(); go(screenSpeedSetup); },
       battle: () => { battle.lang = gameLang(); go(screenBattleSetup); },
       online: () => go(screenOnline)
     }, NAV));
+  }
+
+  // ---------- PAIRS: 4 Hebrew words, 4 words in the language, tap two that belong together. 5 rounds.
+  function pairsScreen(G) {
+    const code = G.code, l = L(code);
+    if (G.round >= G.rounds) return pairsEnd(G);
+    // 4 words with different Hebrew and different text, not used in an earlier round
+    const pool = shuffle(gamePool(code).filter(id => id[0] === 'w' && !G.used[id])), pick = [], he = {}, tt = {};
+    for (const id of pool) {
+      const it = item(code, id), h = plainHe(it.he);
+      if (!it.t || he[h] || tt[it.t] || h.length > 18 || it.t.length > 22) continue;
+      he[h] = tt[it.t] = 1; pick.push(id); G.used[id] = 1;
+      if (pick.length === 4) break;
+    }
+    if (pick.length < 4) return pairsEnd(G);
+    const left = shuffle(pick), right = shuffle(pick);
+    let sel = null, done = 0;
+    render(`<div class="scr nonav">
+      <div class="top"><button class="ib" data-on="quit">✕</button><div class="tbar" style="flex:1;margin:0 12px"><i style="width:${Math.round(100 * G.round / G.rounds)}%;background:${l.color}"></i></div><div class="pill">${G.round + 1}/${G.rounds}</div></div>
+      <div class="ttl" style="margin:18px 0 26px;text-align:right;font-size:26px">חבר את הזוגות</div>
+      <div class="pairs">${left.map((id, i) => `<button class="pr he" data-on="tap" data-arg="h:${id}">${esc(plainHe(item(code, id).he))}</button><button class="pr ${l.dir === 'rtl' ? 'rtl' : 'ltr'}" data-on="tap" data-arg="t:${right[i]}">${esc(item(code, right[i]).t)}</button>`).join('')}</div>
+    </div>`, {
+      quit: LH.back,
+      tap: arg => {
+        const [side, id] = arg.split(':'), btn = document.querySelector(`.pr[data-arg="${arg}"]`);
+        if (!btn || btn.classList.contains('ok')) return;
+        if (side === 't') { LH.hush(); sayItem(code, item(code, id)); }
+        if (!sel || sel.side === side) {
+          if (sel) sel.btn.classList.remove('sel');
+          sel = { side, id, btn }; btn.classList.add('sel'); return;
+        }
+        const a = sel; sel = null; a.btn.classList.remove('sel');
+        if (a.id === id) {
+          [a.btn, btn].forEach(b => b.classList.add('ok'));
+          if (++done === 4) setTimeout(() => { G.round++; swap(pairsScreen, G); }, 650);
+        } else {
+          G.miss++;
+          [a.btn, btn].forEach(b => { b.classList.add('bad'); setTimeout(() => b.classList.remove('bad'), 500); });
+        }
+      }
+    });
+  }
+  function pairsEnd(G) {
+    const l = L(G.code), n = G.round * 4;
+    render(`<div class="scr nonav" style="text-align:center">
+      <div class="top"><button class="ib" data-on="back">✕</button><div class="ttl">${P('🧩')} חבר את הזוגות</div><div style="width:40px"></div></div>
+      <div style="margin:40px 0 10px">${P(G.miss === 0 ? '🏆' : '⭐', 'onbpic')}</div>
+      <div class="ttl">${G.miss === 0 ? 'מושלם!' : 'כל הכבוד!'}</div>
+      <div class="mut" style="margin:8px 0 24px">${esc(l.name)} · ${n} זוגות · ${G.miss ? G.miss + ' טעויות' : 'בלי טעויות'}</div>
+      <button class="btn b1" style="background:${l.color};margin-bottom:10px" data-on="again">${P('🧩')} עוד סיבוב</button>
+      <button class="btn b2" data-on="back">חזרה למשחקונים</button>
+    </div>`, { back: LH.back, again: () => swap(pairsScreen, { code: G.code, round: 0, rounds: 5, miss: 0, used: {} }) });
+    if (n) sayHe(G.miss === 0 ? 'מושלם!' : 'כל הכבוד!', true);
   }
 
   // ---------- SPEED GAME (a countdown on every question)
