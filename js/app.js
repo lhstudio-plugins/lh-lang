@@ -266,8 +266,9 @@
 
   function nav(on) {
     const due = codes().reduce((n, c) => n + dueKeys(c).length, 0);
-    const b = (id, ic, label) => `<button data-on="nav" data-arg="${id}" class="${on === id ? 'on' : ''}"><b>${P(ic)}</b>${label}${id === 'review' && due ? `<span class="badge">${due}</span>` : ''}</button>`;
-    return `<div class="nav">${b('home', '🏠', 'בית')}${b('dict', '📚', 'מילון')}${b('review', '🔁', 'חזרה')}${b('games', '🎮', 'משחקונים')}${b('talk', '🎧', 'מצב שיחה')}</div>`;
+    const b = (id, ic, label) => `<button data-on="nav" data-arg="${id}" class="${on === id ? 'on' : ''}${id === 'home' ? ' homebtn' : ''}"><b>${P(ic)}</b>${label}${id === 'review' && due ? `<span class="badge">${due}</span>` : ''}</button>`;
+    // home in the middle, bigger
+    return `<div class="nav">${b('review', '🔁', 'חזרה')}${b('dict', '📚', 'מילון')}${b('home', '🏠', 'בית')}${b('games', '🎮', 'משחקונים')}${b('talk', '🎧', 'מצב שיחה')}</div>`;
   }
   const NAV = { nav: id => home({ home: screenHome, dict: screenDict, review: screenReview, games: screenGames, talk: screenTalk, set: screenSettings }[id]), gear: () => home(screenSettings) };
 
