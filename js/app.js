@@ -252,45 +252,64 @@
       ${resumeCard()}
       ${dailyCard()}
       <div class="stats"><div>${P('📚', 'sp')}<b>${learned}</b><span>נלמדו בסך הכל</span></div><div>${P('🎯', 'sp')}<b>${LH.todayCount()}/${prefs().goal}</b><span>יעד יומי</span></div><div>${P('🔁', 'sp')}<b>${codes().reduce((n, c) => n + dueKeys(c).length, 0)}</b><span>לחזרה היום</span></div></div>
-      <div style="display:flex;justify-content:flex-start;margin:-4px 0 6px"><button class="chip" data-on="order">↕ סדר השפות</button></div>
-      ${langs}
+      <div id="langs">${langs}</div>
       <div class="sec">${P('📖')} עוד דרכים ללמוד</div>
       <div class="cats">
-        <button class="cat game" data-on="medals" style="background:linear-gradient(160deg,#ffc94d40,var(--card) 65%)"><div class="e">${P('📊')}</div><div class="t">ההתקדמות שלי</div><div class="d">גרף שבועי · ${Object.keys(LH.S.medals || {}).length}/${MEDALS.length} מדליות</div></button>
+        <button class="cat game wide" data-on="medals" style="background:linear-gradient(160deg,#ffc94d40,var(--card) 65%)"><div class="e">${P('📊')}</div><div class="t">ההתקדמות שלי</div><div class="d">גרף שבועי · ${Object.keys(LH.S.medals || {}).length}/${MEDALS.length} מדליות</div></button>
       </div>
     </div>${nav('home')}`, Object.assign({
       lang: c => go(screenLang, c), resume: resumeLesson,
       daily: () => startDaily(), dailyLang: () => pickLang('באיזו שפה השיעור היומי?', c => { LH.S.lastLang = c; LH.save(); swap(screenHome); }),
-      medals: () => go(screenMedals), order: langOrderModal
+      medals: () => go(screenMedals)
     }, NAV));
+    langDrag(document.getElementById('langs'));
     if (!prefs().minutes) onboarding();
     else remindToday();
   }
 
-  // the learner sets the order of the languages on the home screen (saved in LH.S.langOrder)
-  function langOrderModal() {
-    const draw = () => {
-      const list = codes();
-      closeModal();
-      modal(`<div class="ttl" style="margin-bottom:10px">סדר השפות</div>
-        <div class="mut" style="margin-bottom:10px">החצים מזיזים שפה למעלה או למטה. הסדר נשמר.</div>
-        ${list.map((c, i) => `<div style="display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #ffffff14">
-          <b style="width:22px;text-align:center">${i + 1}</b>
-          <div class="grow" style="font-weight:700">${FLAG[c] ? P(FLAG[c]) + ' ' : ''}${esc(L(c).name)}</div>
-          <button class="ib" data-on="up" data-arg="${i}" ${i === 0 ? 'disabled style="opacity:.3"' : ''}>▲</button>
-          <button class="ib" data-on="down" data-arg="${i}" ${i === list.length - 1 ? 'disabled style="opacity:.3"' : ''}>▼</button></div>`).join('')}
-        <button class="btn b1" style="margin-top:14px" data-on="done">סיום</button>`, {
-        up: i => move(+i, -1), down: i => move(+i, 1),
-        done: () => { closeModal(); swap(screenHome); }
-      });
+  // home screen: press and hold a language card, then drag it up or down. The order is saved (LH.S.langOrder).
+  function langDrag(box) {
+    if (!box) return;
+    let card = null, timer = null, startY = 0, lastY = 0, dragging = false, moved = false;
+    const cards = () => [...box.querySelectorAll('.lang')];
+    const cancel = () => { clearTimeout(timer); timer = null; };
+    box.addEventListener('pointerdown', ev => {
+      const c = ev.target.closest('.lang'); if (!c) return;
+      card = c; startY = lastY = ev.clientY; moved = false;
+      timer = setTimeout(() => {
+        dragging = true; card.classList.add('drag'); box.classList.add('langs-dragging');
+        try { card.setPointerCapture(ev.pointerId); } catch (e) {}
+        if (navigator.vibrate) navigator.vibrate(30);
+      }, 450);
+    });
+    box.addEventListener('pointermove', ev => {
+      if (!card) return;
+      if (!dragging) { if (Math.abs(ev.clientY - startY) > 8) cancel(); return; }
+      ev.preventDefault();
+      lastY = ev.clientY; moved = true;
+      card.style.transform = 'translateY(0) scale(1.03)';
+      const others = cards().filter(x => x !== card);
+      const after = others.find(x => { const r = x.getBoundingClientRect(); return lastY < r.top + r.height / 2; });
+      if (after) { if (card.nextElementSibling !== after) box.insertBefore(card, after); }
+      else if (box.lastElementChild !== card) box.appendChild(card);
+    });
+    const end = () => {
+      cancel();
+      if (dragging) {
+        card.classList.remove('drag'); card.style.transform = ''; box.classList.remove('langs-dragging');
+        LH.S.langOrder = cards().map(x => x.dataset.arg); LH.save();
+        // the release must not open the language
+        const stop = e => { e.stopPropagation(); e.preventDefault(); };
+        box.addEventListener('click', stop, { capture: true, once: true });
+        setTimeout(() => box.removeEventListener('click', stop, { capture: true }), 400);
+      }
+      card = null; dragging = false;
     };
-    const move = (i, d) => {
-      const list = codes(), j = i + d;
-      if (j < 0 || j >= list.length) return;
-      [list[i], list[j]] = [list[j], list[i]];
-      LH.S.langOrder = list; LH.save(); draw();
-    };
-    draw();
+    box.addEventListener('pointerup', end);
+    box.addEventListener('pointercancel', end);
+    // while dragging, the page must not scroll
+    box.addEventListener('touchmove', e => { if (dragging) e.preventDefault(); }, { passive: false });
+    box.addEventListener('contextmenu', e => e.preventDefault());
   }
 
   // in-app reminder: once a day, when the app opens and the daily lesson is not done yet
