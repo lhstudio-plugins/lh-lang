@@ -2410,7 +2410,7 @@
     render(`<div class="scr nonav">
       <div class="top"><button class="ib" data-on="back">→</button><div class="ttl">${P('⚔️')} קרב חברים</div><div style="width:40px"></div></div>
       <div class="gamehero" style="background:linear-gradient(135deg,#ff5d7355,#4f8cff33)">${P('🧑‍🤝‍🧑', 'gh1')}${P('⚔️', 'gh2')}<div class="t">מי יותר מהיר?</div>
-        <div class="d">שימו את הטלפון על השולחן בין שניכם. האפליקציה אומרת מילה, ומי שלוחץ ראשון על הפירוש הנכון מקבל נקודה. טעות = חוסמת אותך לשאלה הזו.</div></div>
+        <div class="d">שימו את הטלפון על השולחן בין שניכם. האפליקציה אומרת מילה, ויש לכם 10 שניות. מי שלוחץ ראשון על הפירוש הנכון מקבל נקודה. טעות = חוסמת אותך לשאלה הזו. אף אחד לא ענה נכון בזמן = אין נקודה.</div></div>
       <div class="sec">שפה</div><div class="chips">${codes().map(c => `<button class="chip ${c === battle.lang ? 'on' : ''}" data-on="lang" data-arg="${c}">${esc(L(c).name)}</button>`).join('')}</div>
       <div class="sec">שמות</div>
       <input class="search" id="n1" value="${esc(battle.names[0])}" maxlength="14"><input class="search" id="n2" value="${esc(battle.names[1])}" maxlength="14">
@@ -2434,18 +2434,19 @@
       <div class="bhead"><span class="bn">${esc(battle.names[p])}</span><span class="bs">${B.sc[p]}</span></div>
       <div class="bword"><span style="color:${l.color}">${tx(code, it.t)}</span></div>
       <div class="opts">${shuffle(opts).map(o => `<button class="opt" data-p="${p}" data-o="${o}"><span class="op">${P(C[o].e)}</span>${esc(C[o].he)}</button>`).join('')}</div></div>`;
-    $app.innerHTML = `<div class="battle">${side(1)}<div class="bmid"><button class="ib" id="bq">✕</button><button class="pill" id="bsay">${P('🔊')} שוב</button><span class="pill">עד ${battle.to}</span></div>${side(0)}</div>`;
+    $app.innerHTML = `<div class="battle">${side(1)}<div class="bmid"><button class="ib" id="bq">✕</button><button class="pill" id="bsay">${P('🔊')} שוב</button><span class="pill btime" id="btime">⏱ 10</span><span class="pill">עד ${battle.to}</span></div>${side(0)}</div>`;
     document.getElementById('bq').onclick = () => LH.back();
     document.getElementById('bsay').onclick = () => { LH.hush(); sayItem(code, it); };
     const locked = [false, false];
-    let over = false;
+    let over = false, secs = 10, tmr = null;
+    const stopT = () => { if (tmr) clearInterval(tmr); tmr = null; };
     // pointerdown, not click: both players tap at the same time and the faster finger has to win
     $app.querySelectorAll('.battle .opt').forEach(b => b.addEventListener('pointerdown', ev => {
       ev.preventDefault();
       const p = +b.dataset.p;
       if (over || locked[p]) return;
       if (b.dataset.o === id) {
-        over = true; B.sc[p]++;
+        over = true; stopT(); B.sc[p]++;
         tone(true);
         b.classList.add('ok');
         $app.querySelectorAll(`.battle .opt[data-o="${id}"]`).forEach(x => x.classList.add('ok'));
@@ -2458,14 +2459,27 @@
         b.classList.add('no');
         $app.querySelector('.bside.p' + p).classList.add('locked');
         if (locked[0] && locked[1]) {
-          over = true;
+          over = true; stopT();
           $app.querySelectorAll(`.battle .opt[data-o="${id}"]`).forEach(x => x.classList.add('ok'));
           LH.hush(); sayHe('אף אחד. זה ' + plainHe(it.he), true).then(() => LH.wait(500)).then(next);
         }
       }
     }));
     function next() { if (stack.length && stack[stack.length - 1][1][0] === B) { B.i++; swap(battleScreen, B); } }
-    LH.wait(350).then(() => { if (!over) sayItem(code, it); });
+    // 10 seconds for both players; nobody right in time = no point
+    LH.wait(350).then(() => {
+      if (over) return;
+      sayItem(code, it);
+      const el = document.getElementById('btime');
+      tmr = setInterval(() => {
+        if (!document.body.contains(el)) return stopT();
+        secs--; el.textContent = '⏱ ' + secs; el.classList.toggle('hot', secs <= 3);
+        if (secs > 0 || over) return;
+        over = true; stopT(); tone(false);
+        $app.querySelectorAll(`.battle .opt[data-o="${id}"]`).forEach(x => x.classList.add('ok'));
+        LH.hush(); sayHe('נגמר הזמן, אין נקודה. זה ' + plainHe(it.he), true).then(() => LH.wait(500)).then(next);
+      }, 1000);
+    });
   }
   function battleEnd(B) {
     const w = B.sc[0] > B.sc[1] ? 0 : 1;
