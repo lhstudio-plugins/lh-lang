@@ -21,7 +21,8 @@
     }
   })(LH.langs);
   const prefs = () => LH.S.prefs;
-  const codes = () => LH.LANG_ORDER.filter(c => LH.langs[c]);
+  // the learner's own order (saved), then any language not in it yet
+  const codes = () => { const mine = (LH.S && LH.S.langOrder) || []; return mine.concat(LH.LANG_ORDER.filter(c => mine.indexOf(c) < 0)).filter(c => LH.langs[c]); };
   const L = code => LH.langs[code];
   const voiceOf = code => [L(code).tts].concat(L(code).ttsAlt || []);
   // how the app talks to the learner: masculine or feminine Hebrew (settings → "פנייה אליי")
@@ -235,8 +236,7 @@
     let langs = codes().map(c => {
       const l = L(c), p = langPct(c), lt = lettersDone(c), ez = easyDone(c);
       const lv = levelOf(c);
-      const where = !lv ? 'עוד לא התחלת' : lv === 1 ? `מתחיל · ${lt}/${l.letters.length} אותיות · ${ez} מילים וביטויים`
-        : `${LEVELS[lv].he} · ${easyDone(c, conceptIds(null, null, lv, c))} מתוך ${conceptIds(null, null, lv, c).length}`;
+      const where = !lv ? 'עוד לא התחלת' : LEVELS[lv].he;
       return `<button class="lang" data-on="lang" data-arg="${c}">
         <div class="ic" style="background:${l.color}">${ICON[c] || c.toUpperCase()}${FLAG[c] ? `<span class="flag">${P(FLAG[c])}</span>` : ''}</div>
         <div class="grow"><div class="nm">${esc(l.name)} <span class="mut" style="font-size:14px;font-weight:400">${tx(c, l.native)}</span></div>
@@ -252,6 +252,7 @@
       ${resumeCard()}
       ${dailyCard()}
       <div class="stats"><div>${P('📚', 'sp')}<b>${learned}</b><span>נלמדו בסך הכל</span></div><div>${P('🎯', 'sp')}<b>${LH.todayCount()}/${prefs().goal}</b><span>יעד יומי</span></div><div>${P('🔁', 'sp')}<b>${codes().reduce((n, c) => n + dueKeys(c).length, 0)}</b><span>לחזרה היום</span></div></div>
+      <div style="display:flex;justify-content:flex-start;margin:-4px 0 6px"><button class="chip" data-on="order">↕ סדר השפות</button></div>
       ${langs}
       <div class="sec">${P('📖')} עוד דרכים ללמוד</div>
       <div class="cats">
@@ -260,10 +261,36 @@
     </div>${nav('home')}`, Object.assign({
       lang: c => go(screenLang, c), resume: resumeLesson,
       daily: () => startDaily(), dailyLang: () => pickLang('באיזו שפה השיעור היומי?', c => { LH.S.lastLang = c; LH.save(); swap(screenHome); }),
-      medals: () => go(screenMedals)
+      medals: () => go(screenMedals), order: langOrderModal
     }, NAV));
     if (!prefs().minutes) onboarding();
     else remindToday();
+  }
+
+  // the learner sets the order of the languages on the home screen (saved in LH.S.langOrder)
+  function langOrderModal() {
+    const draw = () => {
+      const list = codes();
+      closeModal();
+      modal(`<div class="ttl" style="margin-bottom:10px">סדר השפות</div>
+        <div class="mut" style="margin-bottom:10px">החצים מזיזים שפה למעלה או למטה. הסדר נשמר.</div>
+        ${list.map((c, i) => `<div style="display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #ffffff14">
+          <b style="width:22px;text-align:center">${i + 1}</b>
+          <div class="grow" style="font-weight:700">${FLAG[c] ? P(FLAG[c]) + ' ' : ''}${esc(L(c).name)}</div>
+          <button class="ib" data-on="up" data-arg="${i}" ${i === 0 ? 'disabled style="opacity:.3"' : ''}>▲</button>
+          <button class="ib" data-on="down" data-arg="${i}" ${i === list.length - 1 ? 'disabled style="opacity:.3"' : ''}>▼</button></div>`).join('')}
+        <button class="btn b1" style="margin-top:14px" data-on="done">סיום</button>`, {
+        up: i => move(+i, -1), down: i => move(+i, 1),
+        done: () => { closeModal(); swap(screenHome); }
+      });
+    };
+    const move = (i, d) => {
+      const list = codes(), j = i + d;
+      if (j < 0 || j >= list.length) return;
+      [list[i], list[j]] = [list[j], list[i]];
+      LH.S.langOrder = list; LH.save(); draw();
+    };
+    draw();
   }
 
   // in-app reminder: once a day, when the app opens and the daily lesson is not done yet
