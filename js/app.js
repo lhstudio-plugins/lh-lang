@@ -88,7 +88,7 @@
   const PRAISE_F = ['מצוין!', 'יפה מאוד!', 'כל הכבוד!', 'בדיוק ככה!', 'מעולה!', 'אלופה!', 'נהדר, ככה אומרים!'];
   const PRAISE = new Proxy([], { get: (t, k) => (LH.S.prefs.me === 'f' ? PRAISE_F : PRAISE_M)[k] });
   const praiseHe = () => pick(LH.S.prefs.me === 'f' ? PRAISE_F : PRAISE_M);
-  const ICON = { en: 'EN', es: 'ES', ar: 'ع', tr: 'TR', fr: 'FR', pt: 'PT', ma: 'MA', ru: 'RU', it: 'IT', de: 'DE' };
+  const ICON = { en: 'EN', es: 'ES', ar: 'ع', tr: 'TR', fr: 'FR', pt: 'PT', ma: 'MA', ru: 'RU', it: 'IT', de: 'DE', el: 'EL' };
 
   // ---------- small helpers
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
@@ -102,7 +102,7 @@
     .replace(/[A-Za-zÀ-ÖØ-öø-ÿĞğİıŞşÇçÖöÜüЀ-ӿ'’][A-Za-zÀ-ÖØ-öø-ÿĞğİıŞşÇçÖöÜüЀ-ӿ0-9'’¡¿,.\-\s]*[A-Za-zÀ-ÖØ-öø-ÿĞğİıŞşÇçÖöÜüЀ-ӿ0-9!?.]|[A-Za-zÀ-ÿЀ-ӿ]/g, m => `<bdi dir="ltr">${m}</bdi>`)
     .replace(/[؀-ۿ][؀-ۿً-ٟ\s]*[؀-ۿ]|[؀-ۿ]/g, m => `<bdi dir="rtl">${m}</bdi>`);
   const P = (s, cls) => LH.pic(s, cls); // emoji -> bundled illustration
-  const FLAG = { en: '🇺🇸', es: '🇪🇸', ar: '', tr: '🇹🇷', fr: '🇫🇷', pt: '🇧🇷', ma: '🇲🇦', ru: '🇷🇺', it: '🇮🇹', de: '🇩🇪' };
+  const FLAG = { en: '🇺🇸', es: '🇪🇸', ar: '', tr: '🇹🇷', fr: '🇫🇷', pt: '🇧🇷', ma: '🇲🇦', ru: '🇷🇺', it: '🇮🇹', de: '🇩🇪', el: '🇬🇷' };
   const GRADE_TX = { great: 'מצוין', good: 'טוב', weak: 'טעון שיפור' };
 
   function item(code, id) { return Object.assign({}, C[id], L(code).items[id] || {}); }
@@ -178,7 +178,7 @@
   // a Hebrew explanation often quotes words of the language ("ear נשמע איר", "ph נשמע f"): the Hebrew voice spelled
   // them in Hebrew ("f" came out "איפף"), so those words are read by the voice of the language being learned
   let lastCode = 'en';
-  const FOREIGN = /[A-Za-zÀ-ɏЀ-ӿ](?:[A-Za-zÀ-ɏЀ-ӿ'’.\-]|\s(?=[A-Za-zÀ-ɏЀ-ӿ]))*/g;
+  const FOREIGN = /[A-Za-zÀ-ɏЀ-ӿͰ-Ͽἀ-῾](?:[A-Za-zÀ-ɏЀ-ӿͰ-Ͽἀ-῾'’.\-]|\s(?=[A-Za-zÀ-ɏЀ-ӿͰ-Ͽἀ-῾]))*/g;
   function heParts(text, code) {
     code = code || lastCode;
     if (!L(code) || code === 'ar' || code === 'ma') code = 'en';
@@ -1457,7 +1457,7 @@
     });
   }
   // any Hebrew sentence -> the language, through the free MyMemory service (needs internet)
-  const MM = { en: 'en', es: 'es', ar: 'ar', tr: 'tr', fr: 'fr', pt: 'pt-BR', ma: 'ar', ru: 'ru', it: 'it', de: 'de' };
+  const MM = { en: 'en', es: 'es', ar: 'ar', tr: 'tr', fr: 'fr', pt: 'pt-BR', ma: 'ar', ru: 'ru', it: 'it', de: 'de', el: 'el' };
   function translateOnline(he) {
     const code = dictLang, l = L(code), box = document.getElementById('alllangs');
     if (!box || !he) return;
