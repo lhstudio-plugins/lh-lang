@@ -26,6 +26,29 @@
 </script>
 </head>
 <body>
+<!-- opening screen: globe + flags orbiting + big white LH, ~2.5 s, then fades into the app -->
+<style>
+#splash{position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 42%,#1d2a5a,#0b0e1a 70%);transition:opacity .5s}
+#splash.out{opacity:0;pointer-events:none}
+#splash .orb{position:relative;width:300px;height:300px;display:flex;align-items:center;justify-content:center}
+#splash .globe{width:170px;height:170px;filter:drop-shadow(0 0 32px #4f8cff99);animation:spIn .7s cubic-bezier(.2,1.4,.4,1) both}
+#splash .ring{position:absolute;inset:0;animation:spRot 9s linear infinite}
+#splash .ring img{position:absolute;width:38px;height:38px;margin:-19px 0 0 -19px;animation:spRot 9s linear infinite reverse,spFade .5s both}
+#splash .lh{margin-top:30px;font:900 84px/1 system-ui,sans-serif;color:#fff;letter-spacing:6px;text-shadow:0 6px 30px #4f8cff88;animation:spUp .7s .35s both}
+@keyframes spRot{to{transform:rotate(360deg)}}
+@keyframes spIn{from{transform:scale(.3);opacity:0}}
+@keyframes spFade{from{opacity:0}}
+@keyframes spUp{from{transform:translateY(24px);opacity:0}}
+</style>
+<div id="splash"><div class="orb"><img class="globe" src="img/tw/1f30d.svg" alt=""><div class="ring"></div></div><div class="lh">LH</div></div>
+<script>
+(function () {
+  var f = ['1f1ec-1f1e7','1f1ea-1f1f8','1f1f9-1f1f7','1f1eb-1f1f7','1f1e7-1f1f7','1f1f2-1f1e6','1f1f7-1f1fa','1f1ee-1f1f9'], r = document.querySelector('#splash .ring'), h = '';
+  for (var i = 0; i < f.length; i++) { var a = i / f.length * 2 * Math.PI; h += '<img src="img/tw/' + f[i] + '.svg" style="left:' + (150 + 138 * Math.cos(a)) + 'px;top:' + (150 + 138 * Math.sin(a)) + 'px;animation-delay:0s,' + (0.25 + i * 0.07) + 's" alt="">'; }
+  r.innerHTML = h;
+  setTimeout(function () { var s = document.getElementById('splash'); s.classList.add('out'); setTimeout(function () { s.remove(); }, 600); }, 2500);
+})();
+</script>
 <div id="app"></div>
 <div id="toast"></div>
 <script src="data/concepts.js"></script>
