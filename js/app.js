@@ -1965,8 +1965,8 @@
       <div class="cats">
         <button class="cat game" data-on="speed" style="background:linear-gradient(160deg,#ff8a3d40,var(--card) 65%)"><div class="e">${P('⏱️')}</div><div class="t">משחק מהירות</div><div class="d">10 שניות לכל שאלה · שיא: ${best}</div></button>
         <button class="cat game" data-on="battle" style="background:linear-gradient(160deg,#ff5d7340,var(--card) 65%)"><div class="e">${P('⚔️')}</div><div class="t">קרב חברים</div><div class="d">שניים על טלפון אחד · עד 10</div></button>
-        ${gl === 'en' ? `<button class="cat game" data-on="pairs" style="background:linear-gradient(160deg,#20c99740,var(--card) 65%)"><div class="e">${P('🧩')}</div><div class="t">חבר את הזוגות</div><div class="d">עברית מול ${esc(l.name)} · 5 סיבובים</div></button>
-        <button class="cat game" data-on="picsay" style="background:linear-gradient(160deg,#ffc94d40,var(--card) 65%)"><div class="e">${P('🗣️')}</div><div class="t">אמור את התמונה</div><div class="d">10 תמונות לפי הרמה שלך</div></button>` : ''}
+        <button class="cat game" data-on="pairs" style="background:linear-gradient(160deg,#20c99740,var(--card) 65%)"><div class="e">${P('🧩')}</div><div class="t">חבר את הזוגות</div><div class="d">עברית מול ${esc(l.name)} · 5 סיבובים</div></button>
+        <button class="cat game" data-on="picsay" style="background:linear-gradient(160deg,#ffc94d40,var(--card) 65%)"><div class="e">${P('🗣️')}</div><div class="t">אמור את התמונה</div><div class="d">10 תמונות לפי הרמה שלך</div></button>
       </div>
     </div>${nav('games')}`, Object.assign({
       picsay: () => go(picSayScreen, picSayNew(gameLang())),
@@ -2035,7 +2035,9 @@
   // The words follow the learner's level: beginner = level-1 words, intermediate = level-2 words,
   // advanced = the longer words of both levels (two words or more, or long ones).
   function picSayPool(code) {
-    const good = id => (C[id].pic || (/^w_|^w2_/.test(id) && !PIC_UNCLEAR.has(id))) && LH.emojiParts(C[id].e).length === 1 && item(code, id).t.length <= 24;
+    // only things a picture really shows
+    const THINGS = /^(food|drink|animals|body|clothes|home|transport|nature|city|colors|people|w2_kitchen|w2_sport|w2_house|w2_nature|w2_health|w2_jobs|w2_shop|w2_travel|w2_n_food|w2_n_tech)$/;
+    const good = id => THINGS.test(C[id].cat) && (C[id].cat !== 'colors' || /^w_(?!x_|y_)/.test(id)) &&(C[id].pic || (/^w_|^w2_/.test(id) && !PIC_UNCLEAR.has(id))) && LH.emojiParts(C[id].e).length === 1 && item(code, id).t.length <= 24;
     const lv = levelOf(code) || 1;
     const l1 = conceptIds('w', null, 1, code).filter(good), l2 = conceptIds('w', null, 2, code).filter(good);
     const hard = l1.concat(l2).filter(id => { const t = item(code, id).t.replace(/^(the|a|an) /i, ''); return / /.test(t) || t.length >= 8; });
