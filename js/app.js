@@ -1965,9 +1965,8 @@
       <div class="cats">
         <button class="cat game" data-on="speed" style="background:linear-gradient(160deg,#ff8a3d40,var(--card) 65%)"><div class="e">${P('⏱️')}</div><div class="t">משחק מהירות</div><div class="d">10 שניות לכל שאלה · שיא: ${best}</div></button>
         <button class="cat game" data-on="battle" style="background:linear-gradient(160deg,#ff5d7340,var(--card) 65%)"><div class="e">${P('⚔️')}</div><div class="t">קרב חברים</div><div class="d">שניים על טלפון אחד · עד 10</div></button>
-        <button class="cat game wide" data-on="online" style="background:linear-gradient(160deg,#4f8cff40,var(--card) 65%)"><div class="e">${P('🌍')}</div><div class="t">אתגר חבר ברשת</div><div class="d">שולחים קוד בוואטסאפ ומשחקים כל אחד מהבית · רואים את הנקודות בזמן אמת</div></button>
-        ${gl === 'en' ? `<button class="cat game wide" data-on="pairs" style="background:linear-gradient(160deg,#20c99740,var(--card) 65%)"><div class="e">${P('🧩')}</div><div class="t">חבר את הזוגות</div><div class="d">4 מילים בעברית, 4 ב${esc(l.name)}: לוחצים על שתיים ששייכות יחד</div></button>
-        <button class="cat game wide" data-on="picsay" style="background:linear-gradient(160deg,#ffc94d40,var(--card) 65%)"><div class="e">${P('🗣️')}</div><div class="t">אמור את התמונה</div><div class="d">רואים תמונה ומילה ב${esc(l.name)}, שומעים אותה, ואומרים אותה בקול · 6 תמונות</div></button>` : ''}
+        ${gl === 'en' ? `<button class="cat game" data-on="pairs" style="background:linear-gradient(160deg,#20c99740,var(--card) 65%)"><div class="e">${P('🧩')}</div><div class="t">חבר את הזוגות</div><div class="d">עברית מול ${esc(l.name)} · 5 סיבובים</div></button>
+        <button class="cat game" data-on="picsay" style="background:linear-gradient(160deg,#ffc94d40,var(--card) 65%)"><div class="e">${P('🗣️')}</div><div class="t">אמור את התמונה</div><div class="d">10 תמונות לפי הרמה שלך</div></button>` : ''}
       </div>
     </div>${nav('games')}`, Object.assign({
       picsay: () => go(picSayScreen, picSayNew(gameLang())),
@@ -2032,9 +2031,16 @@
     if (n) sayHe(G.miss === 0 ? 'מושלם!' : 'כל הכבוד!', true);
   }
 
-  // ---------- SAY THE PICTURE: a picture + the word, the app says it, the learner says it into the mic. 6 pictures.
+  // ---------- SAY THE PICTURE: a picture + the word (no Hebrew), the app says it, the learner says it into the mic. 10 pictures.
+  // The words follow the learner's level: beginner = level-1 words, intermediate = level-2 words,
+  // advanced = the longer words of both levels (two words or more, or long ones).
   function picSayPool(code) {
-    return conceptIds('w', null, 1, code).filter(id => (C[id].pic || (/^w_/.test(id) && !PIC_UNCLEAR.has(id))) && LH.emojiParts(C[id].e).length === 1 && item(code, id).t.length <= 20);
+    const good = id => (C[id].pic || (/^w_|^w2_/.test(id) && !PIC_UNCLEAR.has(id))) && LH.emojiParts(C[id].e).length === 1 && item(code, id).t.length <= 24;
+    const lv = levelOf(code) || 1;
+    const l1 = conceptIds('w', null, 1, code).filter(good), l2 = conceptIds('w', null, 2, code).filter(good);
+    const hard = l1.concat(l2).filter(id => { const t = item(code, id).t.replace(/^(the|a|an) /i, ''); return / /.test(t) || t.length >= 8; });
+    const pool = lv === 3 ? hard : lv === 2 ? l2 : l1;
+    return pool.length >= 10 ? pool : l1;
   }
   function picSayScreen(S) {
     const code = S.code, l = L(code);
@@ -2046,8 +2052,6 @@
       <div class="ttl" style="margin:14px 0 6px;font-size:24px">${G('אמור', 'אמרי')} בקול מה בתמונה</div>
       <div class="psimg" style="margin:10px 0">${P(it.e, 'psimg')}</div>
       <div class="${l.dir === 'rtl' ? 'rtl' : 'ltr'}" style="font-size:34px;font-weight:800;color:${l.color}">${esc(it.t)}</div>
-      <div class="mut" style="margin:4px 0 2px">${esc(it.tr || '')}</div>
-      <div class="mut">${esc(plainHe(it.he))}</div>
       <button class="ib" data-on="hear" style="margin:14px auto 6px;width:60px;height:60px;font-size:26px">${P('🔊')}</button>
       <div id="psHeard" class="mut" style="min-height:24px;margin:6px 0"></div>
       <button class="btn b1" id="psMic" style="background:${l.color};margin-bottom:10px" data-on="mic">${P('🎤')} ${G('לחץ', 'לחצי')} ו${G('אמור', 'אמרי')} את המילה</button>
@@ -2088,7 +2092,7 @@
       <button class="btn b2" data-on="back">חזרה למשחקונים</button>
     </div>`, { back: LH.back, again: () => swap(picSayScreen, picSayNew(S.code)) });
   }
-  const picSayNew = code => ({ code, i: 0, ok: 0, miss: 0, ids: shuffle(picSayPool(code)).slice(0, 6) });
+  const picSayNew = code => ({ code, i: 0, ok: 0, miss: 0, ids: shuffle(picSayPool(code)).slice(0, 10) });
 
   // ---------- SPEED GAME (a countdown on every question)
   function bestAll() { const b = LH.S.best || {}; const v = Object.keys(b).map(k => b[k]); return v.length ? Math.max(...v) : 0; }
