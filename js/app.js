@@ -2364,10 +2364,11 @@
         gain = Math.round((100 + 100 * left / total) * Math.min(3, 1 + Math.floor(G.combo / 2) * 0.5));
         G.score += gain;
       } else { G.combo = 0; G.lives--; G.wrongs.push(id); LH.missAdd(code, id); }
+      const nice = left > total * 0.6 ? (G.combo >= 4 ? 'מהיר ומצוין!' : 'מהיר!') : (G.combo >= 4 ? 'מצוין!' : 'נכון!');
       const dock = document.getElementById('dock');
-      dock.innerHTML = `<div class="dock ${ok ? 'okd' : 'badd'}"><div class="msg">${ok ? `✔ +${gain}` : el ? '✖ זה: ' + esc(it.he) : '⏰ נגמר הזמן! זה: ' + esc(it.he)}</div>
+      dock.innerHTML = `<div class="dock ${ok ? 'okd' : 'badd'}"><div class="msg">${ok ? '✔ ' + nice : el ? '✖ זה: ' + esc(it.he) : '⏰ נגמר הזמן! זה: ' + esc(it.he)}</div>
         <div class="mut" style="margin:-4px 0 6px">${tx(code, it.t)} · ${esc(it.tr)}</div></div>`;
-      (ok ? sayHe(left > total * 0.6 ? 'מהיר!' : 'נכון!') : sayItem(code, it)).then(() => LH.wait(ok ? 350 : 700)).then(() => {
+      (ok ? sayHe(nice) : sayItem(code, it)).then(() => LH.wait(ok ? 350 : 700)).then(() => {
         if (stack.length && stack[stack.length - 1][0] === speedScreen && stack[stack.length - 1][1][0] === G) { G.i++; swap(speedScreen, G); }
       });
     }
