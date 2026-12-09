@@ -2,24 +2,24 @@
 LH.addItems("de", {
  "p_u_want_eat": {
   "t": "Ich hab Lust, was zu essen",
-  "tr": "אִיח הָאבּ לוּסְט, וָאס צוּ אֶסֶן",
+  "tr": "אִישׁ הָאבּ לוּסְט, וָאס צוּ אֶסֶן",
   "tip": "Lust haben = בא לי. essen = לאכול (שם הפועל). hab = habe ו-was = etwas בדיבור."
  },
  "p_u_feel_like_going_out": {
   "t": "Ich hab Lust rauszugehen",
-  "tr": "אִיח הָאבּ לוּסְט רַאוּסְצוּגֵהֶן"
+  "tr": "אִישׁ הָאבּ לוּסְט רַאוּסְצוּגֵהֶן"
  },
  "p_u_want_pizza": {
   "t": "Ich hab Lust auf Pizza",
-  "tr": "אִיח הָאבּ לוּסְט אַאוּף פִּיצָה"
+  "tr": "אִישׁ הָאבּ לוּסְט אַאוּף פִּיצָה"
  },
  "p_u_want_movie": {
   "t": "Ich hab Lust, einen Film zu schauen",
-  "tr": "אִיח הָאבּ לוּסְט, אַיינֶן פִילְם צוּ שַׁאוּאֶן"
+  "tr": "אִישׁ הָאבּ לוּסְט, אַיינֶן פִילְם צוּ שַׁאוּאֶן"
  },
  "p_u_want_something_sweet": {
   "t": "Ich hätte Lust auf was Süßes",
-  "tr": "אִיח הֶטֶּה לוּסְט אַאוּף וָאס זִיסֶס"
+  "tr": "אִישׁ הֶטֶּה לוּסְט אַאוּף וָאס זִיסֶס"
  },
  "p_u_what_doing_now": {
   "t": "Was machst du gerade?",
@@ -64,19 +64,19 @@ LH.addItems("de", {
  },
  "p_u_already_home": {
   "t": "Ich bin schon zu Hause",
-  "tr": "אִיח בִּין שׁוֹן צוּ הַאוּזֶה"
+  "tr": "אִישׁ בִּין שׁוֹן צוּ הַאוּזֶה"
  },
  "p_u_arriving_quarter_hour": {
   "t": "Ich bin in einer Viertelstunde da",
-  "tr": "אִיח בִּין אִין אַיינֶר פִירְטֶלְשְׁטוּנְדֶה דָא"
+  "tr": "אִישׁ בִּין אִין אַיינֶר פִירְטֶלְשְׁטוּנְדֶה דָא"
  },
  "p_u_arriving_quarter_hour_f": {
   "t": "Ich bin in einer Viertelstunde da",
-  "tr": "אִיח בִּין אִין אַיינֶר פִירְטֶלְשְׁטוּנְדֶה דָא"
+  "tr": "אִישׁ בִּין אִין אַיינֶר פִירְטֶלְשְׁטוּנְדֶה דָא"
  },
  "p_u_there_in_five": {
   "t": "In fünf Minuten bin ich da",
-  "tr": "אִין פִינְף מִינוּטֶן בִּין אִיח דָא"
+  "tr": "אִין פִינְף מִינוּטֶן בִּין אִישׁ דָא"
  },
  "p_u_open_for_me": {
   "t": "Mach mir auf",
@@ -89,7 +89,7 @@ LH.addItems("de", {
  },
  "p_u_in_parking": {
   "t": "Ich bin auf dem Parkplatz",
-  "tr": "אִיח בִּין אַאוּף דֶם פַּארְקְפְּלַאץ"
+  "tr": "אִישׁ בִּין אַאוּף דֶם פַּארְקְפְּלַאץ"
  },
  "p_u_talk_tonight": {
   "t": "Wir hören uns heute Abend",
@@ -98,40 +98,40 @@ LH.addItems("de", {
  },
  "p_u_call_when_arrive": {
   "t": "Ruf mich an, wenn du da bist",
-  "tr": "רוּף מִיח אָן, וֶן דוּ דָא בִּיסְט"
+  "tr": "רוּף מִישׁ אָן, וֶן דוּ דָא בִּיסְט"
  },
  "p_u_call_when_arrive_f": {
   "t": "Ruf mich an, wenn du da bist",
-  "tr": "רוּף מִיח אָן, וֶן דוּ דָא בִּיסְט"
+  "tr": "רוּף מִישׁ אָן, וֶן דוּ דָא בִּיסְט"
  },
  "p_u_keep_me_posted": {
   "t": "Halt mich auf dem Laufenden",
-  "tr": "הַאלְט מִיח אַאוּף דֶם לַאוּפֶנְדֶן",
+  "tr": "הַאלְט מִישׁ אַאוּף דֶם לַאוּפֶנְדֶן",
   "tip": "auf dem Laufenden = מעודכן (מילולית 'על השוטף'). זהה לגבר ולאישה."
  },
  "p_u_keep_me_posted_f": {
   "t": "Halt mich auf dem Laufenden",
-  "tr": "הַאלְט מִיח אַאוּף דֶם לַאוּפֶנְדֶן"
+  "tr": "הַאלְט מִישׁ אַאוּף דֶם לַאוּפֶנְדֶן"
  },
  "p_u_why_not_answering": {
   "t": "Warum gehst du nicht ran?",
-  "tr": "וָארוּם גֵיסְט דוּ נִיחְט רָאן?"
+  "tr": "וָארוּם גֵיסְט דוּ נִישְׁט רָאן?"
  },
  "p_u_why_not_answering_f": {
   "t": "Warum gehst du nicht ran?",
-  "tr": "וָארוּם גֵיסְט דוּ נִיחְט רָאן?"
+  "tr": "וָארוּם גֵיסְט דוּ נִישְׁט רָאן?"
  },
  "p_u_cant_hear_you": {
   "t": "Ich hör dich nicht",
-  "tr": "אִיח הֶר דִיח נִיחְט"
+  "tr": "אִישׁ הֶר דִישׁ נִישְׁט"
  },
  "p_u_cant_hear_you_f": {
   "t": "Ich hör dich nicht",
-  "tr": "אִיח הֶר דִיח נִיחְט"
+  "tr": "אִישׁ הֶר דִישׁ נִישְׁט"
  },
  "p_u_bad_reception": {
   "t": "Der Empfang hier ist schlecht",
-  "tr": "דֶר אֶמְפַנְג הִיר אִיסְט שְׁלֶחְט",
+  "tr": "דֶר אֶמְפַנְג הִיר אִיסְט שְׁלֶשְׁט",
   "tip": "der Empfang = הקליטה. sch = שׁ, ו-ch אחרי e נשמע רך."
  },
  "p_u_send_whatsapp": {
@@ -164,75 +164,75 @@ LH.addItems("de", {
  },
  "p_u_going_shower": {
   "t": "Ich geh duschen",
-  "tr": "אִיח גֵה דוּשֶׁן"
+  "tr": "אִישׁ גֵה דוּשֶׁן"
  },
  "p_u_going_shower_f": {
   "t": "Ich geh duschen",
-  "tr": "אִיח גֵה דוּשֶׁן"
+  "tr": "אִישׁ גֵה דוּשֶׁן"
  },
  "p_u_going_gym": {
   "t": "Ich geh ins Fitnessstudio",
-  "tr": "אִיח גֵה אִינְס פִיטְנֶסְשְׁטוּדְיוֹ"
+  "tr": "אִישׁ גֵה אִינְס פִיטְנֶסְשְׁטוּדְיוֹ"
  },
  "p_u_going_gym_f": {
   "t": "Ich geh ins Fitnessstudio",
-  "tr": "אִיח גֵה אִינְס פִיטְנֶסְשְׁטוּדְיוֹ"
+  "tr": "אִישׁ גֵה אִינְס פִיטְנֶסְשְׁטוּדְיוֹ"
  },
  "p_u_need_up_early": {
   "t": "Ich muss früh aufstehen",
-  "tr": "אִיח מוּס פְרִי אַאוּפְשְׁטֵהֶן"
+  "tr": "אִישׁ מוּס פְרִי אַאוּפְשְׁטֵהֶן"
  },
  "p_u_need_up_early_f": {
   "t": "Ich muss früh aufstehen",
-  "tr": "אִיח מוּס פְרִי אַאוּפְשְׁטֵהֶן"
+  "tr": "אִישׁ מוּס פְרִי אַאוּפְשְׁטֵהֶן"
  },
  "p_u_get_up_at_six": {
   "t": "Ich steh um sechs auf",
-  "tr": "אִיח שְׁטֵה אוּם זֶקְס אַאוּף"
+  "tr": "אִישׁ שְׁטֵה אוּם זֶקְס אַאוּף"
  },
  "p_u_get_up_at_six_f": {
   "t": "Ich steh um sechs auf",
-  "tr": "אִיח שְׁטֵה אוּם זֶקְס אַאוּף"
+  "tr": "אִישׁ שְׁטֵה אוּם זֶקְס אַאוּף"
  },
  "p_u_going_to_work": {
   "t": "Ich geh zur Arbeit",
-  "tr": "אִיח גֵה צוּר אַרְבַּייט"
+  "tr": "אִישׁ גֵה צוּר אַרְבַּייט"
  },
  "p_u_going_to_work_f": {
   "t": "Ich geh zur Arbeit",
-  "tr": "אִיח גֵה צוּר אַרְבַּייט"
+  "tr": "אִישׁ גֵה צוּר אַרְבַּייט"
  },
  "p_u_work_from_home": {
   "t": "Ich arbeite von zu Hause",
-  "tr": "אִיח אַרְבַּייטֶה פוֹן צוּ הַאוּזֶה"
+  "tr": "אִישׁ אַרְבַּייטֶה פוֹן צוּ הַאוּזֶה"
  },
  "p_u_work_from_home_f": {
   "t": "Ich arbeite von zu Hause",
-  "tr": "אִיח אַרְבַּייטֶה פוֹן צוּ הַאוּזֶה"
+  "tr": "אִישׁ אַרְבַּייטֶה פוֹן צוּ הַאוּזֶה"
  },
  "p_u_day_off_today": {
   "t": "Ich hab heute frei",
-  "tr": "אִיח הָאבּ הוֹיטֶה פְרַיי"
+  "tr": "אִישׁ הָאבּ הוֹיטֶה פְרַיי"
  },
  "p_u_have_meeting": {
   "t": "Ich hab eine Besprechung",
-  "tr": "אִיח הָאבּ אַיינֶה בֶּשְׁפְּרֶחוּנְג"
+  "tr": "אִישׁ הָאבּ אַיינֶה בֶּשְׁפְּרֶשׁוּנְג"
  },
  "p_u_finish_at_five": {
   "t": "Ich mach um fünf Schluss",
-  "tr": "אִיח מַאח אוּם פִינְף שְׁלוּס"
+  "tr": "אִישׁ מַאח אוּם פִינְף שְׁלוּס"
  },
  "p_u_finish_at_five_f": {
   "t": "Ich mach um fünf Schluss",
-  "tr": "אִיח מַאח אוּם פִינְף שְׁלוּס"
+  "tr": "אִישׁ מַאח אוּם פִינְף שְׁלוּס"
  },
  "p_u_leaving_work": {
   "t": "Ich mach jetzt Feierabend",
-  "tr": "אִיח מַאח יֶצְט פַייאֶרְאָבֶּנְט"
+  "tr": "אִישׁ מַאח יֶצְט פַייאֶרְאָבֶּנְט"
  },
  "p_u_leaving_work_f": {
   "t": "Ich mach jetzt Feierabend",
-  "tr": "אִיח מַאח יֶצְט פַייאֶרְאָבֶּנְט"
+  "tr": "אִישׁ מַאח יֶצְט פַייאֶרְאָבֶּנְט"
  },
  "p_u_what_we_doing_today": {
   "t": "Was steht heute an?",
@@ -240,16 +240,16 @@ LH.addItems("de", {
  },
  "p_u_no_plans": {
   "t": "Ich hab nichts vor",
-  "tr": "אִיח הָאבּ נִיחְטְס פוֹר"
+  "tr": "אִישׁ הָאבּ נִישְׁטְס פוֹר"
  },
  "p_u_free_tomorrow": {
   "t": "Ich hab morgen Zeit",
-  "tr": "אִיח הָאבּ מוֹרְגֶן צַייט",
+  "tr": "אִישׁ הָאבּ מוֹרְגֶן צַייט",
   "tip": "פנוי = Zeit haben (יש לי זמן). זהה לאישה."
  },
  "p_u_free_tomorrow_f": {
   "t": "Ich hab morgen Zeit",
-  "tr": "אִיח הָאבּ מוֹרְגֶן צַייט"
+  "tr": "אִישׁ הָאבּ מוֹרְגֶן צַייט"
  },
  "p_u_free_tonight_q": {
   "t": "Hast du heute Abend Zeit?",
@@ -281,7 +281,7 @@ LH.addItems("de", {
  },
  "p_u_ill_wait_for_you": {
   "t": "Ich warte auf dich",
-  "tr": "אִיח וַארְטֶה אַאוּף דִיח"
+  "tr": "אִישׁ וַארְטֶה אַאוּף דִישׁ"
  },
  "p_u_wait_a_sec": {
   "t": "Warte mal kurz",
@@ -293,11 +293,11 @@ LH.addItems("de", {
  },
  "p_u_one_sec_coming": {
   "t": "Moment, ich komme",
-  "tr": "מוֹמֶנְט, אִיח קוֹמֶה"
+  "tr": "מוֹמֶנְט, אִישׁ קוֹמֶה"
  },
  "p_u_one_sec_coming_f": {
   "t": "Moment, ich komme",
-  "tr": "מוֹמֶנְט, אִיח קוֹמֶה"
+  "tr": "מוֹמֶנְט, אִישׁ קוֹמֶה"
  },
  "p_u_give_me_five": {
   "t": "Gib mir fünf Minuten",
@@ -309,35 +309,35 @@ LH.addItems("de", {
  },
  "p_u_getting_ready": {
   "t": "Ich mach mich fertig und komme",
-  "tr": "אִיח מַאח מִיח פֶרְטִיח אוּנְט קוֹמֶה"
+  "tr": "אִישׁ מַאח מִישׁ פֶרְטִישׁ אוּנְט קוֹמֶה"
  },
  "p_u_getting_ready_f": {
   "t": "Ich mach mich fertig und komme",
-  "tr": "אִיח מַאח מִיח פֶרְטִיח אוּנְט קוֹמֶה"
+  "tr": "אִישׁ מַאח מִישׁ פֶרְטִישׁ אוּנְט קוֹמֶה"
  },
  "p_u_still_dressing": {
   "t": "Ich zieh mich noch an",
-  "tr": "אִיח צִיה מִיח נוֹח אָן"
+  "tr": "אִישׁ צִיה מִישׁ נוֹח אָן"
  },
  "p_u_still_dressing_f": {
   "t": "Ich zieh mich noch an",
-  "tr": "אִיח צִיה מִיח נוֹח אָן"
+  "tr": "אִישׁ צִיה מִישׁ נוֹח אָן"
  },
  "p_u_taking_out_trash": {
   "t": "Ich bring den Müll raus",
-  "tr": "אִיח בְּרִינְג דֶן מִיל רַאוּס"
+  "tr": "אִישׁ בְּרִינְג דֶן מִיל רַאוּס"
  },
  "p_u_taking_out_trash_f": {
   "t": "Ich bring den Müll raus",
-  "tr": "אִיח בְּרִינְג דֶן מִיל רַאוּס"
+  "tr": "אִישׁ בְּרִינְג דֶן מִיל רַאוּס"
  },
  "p_u_ill_handle_it": {
   "t": "Ich kümmere mich darum",
-  "tr": "אִיח קִימֶּרֶה מִיח דָארוּם"
+  "tr": "אִישׁ קִימֶּרֶה מִישׁ דָארוּם"
  },
  "p_u_im_on_it": {
   "t": "Ich bin dran",
-  "tr": "אִיח בִּין דְרָאן"
+  "tr": "אִישׁ בִּין דְרָאן"
  },
  "p_u_bring_me_water": {
   "t": "Bring mir mal Wasser",
@@ -373,12 +373,12 @@ LH.addItems("de", {
  },
  "p_u_making_dinner": {
   "t": "Ich mach gerade Abendessen",
-  "tr": "אִיח מַאח גְרָאדֶה אָבֶּנְטְאֶסֶן",
+  "tr": "אִישׁ מַאח גְרָאדֶה אָבֶּנְטְאֶסֶן",
   "tip": "gerade = ממש עכשיו, כמו ing באנגלית."
  },
  "p_u_making_dinner_f": {
   "t": "Ich mach gerade Abendessen",
-  "tr": "אִיח מַאח גְרָאדֶה אָבֶּנְטְאֶסֶן"
+  "tr": "אִישׁ מַאח גְרָאדֶה אָבֶּנְטְאֶסֶן"
  },
  "p_u_anyone_home": {
   "t": "Ist jemand zu Hause?",
@@ -386,32 +386,32 @@ LH.addItems("de", {
  },
  "p_u_picking_up_kids": {
   "t": "Ich hol die Kinder ab",
-  "tr": "אִיח הוֹל דִי קִינְדֶר אַבּ"
+  "tr": "אִישׁ הוֹל דִי קִינְדֶר אַבּ"
  },
  "p_u_picking_up_kids_f": {
   "t": "Ich hol die Kinder ab",
-  "tr": "אִיח הוֹל דִי קִינְדֶר אַבּ"
+  "tr": "אִישׁ הוֹל דִי קִינְדֶר אַבּ"
  },
  "p_u_can_you_pick_me_up": {
   "t": "Kannst du mich abholen?",
-  "tr": "קַאנְסְט דוּ מִיח אַבְּהוֹלֶן?"
+  "tr": "קַאנְסְט דוּ מִישׁ אַבְּהוֹלֶן?"
  },
  "p_u_can_you_pick_me_up_f": {
   "t": "Kannst du mich abholen?",
-  "tr": "קַאנְסְט דוּ מִיח אַבְּהוֹלֶן?"
+  "tr": "קַאנְסְט דוּ מִישׁ אַבְּהוֹלֶן?"
  },
  "p_u_ill_give_you_ride": {
   "t": "Ich nehm dich mit",
-  "tr": "אִיח נֵם דִיח מִיט",
+  "tr": "אִישׁ נֵם דִישׁ מִיט",
   "tip": "mitnehmen = לקחת איתי."
  },
  "p_u_need_ride": {
   "t": "Soll ich dich mitnehmen?",
-  "tr": "זוֹל אִיח דִיח מִיטְנֵמֶן?"
+  "tr": "זוֹל אִישׁ דִישׁ מִיטְנֵמֶן?"
  },
  "p_u_need_ride_f": {
   "t": "Soll ich dich mitnehmen?",
-  "tr": "זוֹל אִיח דִיח מִיטְנֵמֶן?"
+  "tr": "זוֹל אִישׁ דִישׁ מִיטְנֵמֶן?"
  },
  "p_u_talk_tomorrow": {
   "t": "Wir hören uns morgen",
@@ -423,31 +423,31 @@ LH.addItems("de", {
  },
  "p_u_ill_send_it": {
   "t": "Ich schick's dir",
-  "tr": "אִיח שִׁיקְס דִיר"
+  "tr": "אִישׁ שִׁיקְס דִיר"
  },
  "p_u_sent_you_message": {
   "t": "Ich hab dir geschrieben",
-  "tr": "אִיח הָאבּ דִיר גֶשְׁרִיבֶּן"
+  "tr": "אִישׁ הָאבּ דִיר גֶשְׁרִיבֶּן"
  },
  "p_u_didnt_see_message": {
   "t": "Ich hab deine Nachricht nicht gesehen",
-  "tr": "אִיח הָאבּ דַיינֶה נַאחְרִיחְט נִיחְט גֶזֵהֶן"
+  "tr": "אִישׁ הָאבּ דַיינֶה נַאחְרִישְׁט נִישְׁט גֶזֵהֶן"
  },
  "p_u_on_the_phone": {
   "t": "Ich telefoniere gerade",
-  "tr": "אִיח טֶלֶפוֹנִירֶה גְרָאדֶה"
+  "tr": "אִישׁ טֶלֶפוֹנִירֶה גְרָאדֶה"
  },
  "p_u_cant_talk_now": {
   "t": "Ich kann gerade nicht reden",
-  "tr": "אִיח קַאן גְרָאדֶה נִיחְט רֵדֶן"
+  "tr": "אִישׁ קַאן גְרָאדֶה נִישְׁט רֵדֶן"
  },
  "p_u_cant_talk_now_f": {
   "t": "Ich kann gerade nicht reden",
-  "tr": "אִיח קַאן גְרָאדֶה נִיחְט רֵדֶן"
+  "tr": "אִישׁ קַאן גְרָאדֶה נִישְׁט רֵדֶן"
  },
  "p_u_driving_now": {
   "t": "Ich sitz gerade am Steuer",
-  "tr": "אִיח זִיץ גְרָאדֶה אַם שְׁטוֹיֶר"
+  "tr": "אִישׁ זִיץ גְרָאדֶה אַם שְׁטוֹיֶר"
  },
  "p_u_have_charger": {
   "t": "Hast du ein Ladekabel?",
@@ -455,7 +455,7 @@ LH.addItems("de", {
  },
  "p_u_battery_dying": {
   "t": "Mein Akku ist gleich leer",
-  "tr": "מַיין אַקוּ אִיסְט גְלַייח לֵיר"
+  "tr": "מַיין אַקוּ אִיסְט גְלַיישׁ לֵיר"
  },
  "p_u_wifi_password": {
   "t": "Wie lautet das WLAN-Passwort?",
@@ -483,7 +483,7 @@ LH.addItems("de", {
  },
  "p_u_really_walla": {
   "t": "Echt jetzt?",
-  "tr": "אֶחְט יֶצְט?"
+  "tr": "אֶשְׁט יֶצְט?"
  },
  "p_u_oh_come_on": {
   "t": "Ach komm!",
@@ -503,7 +503,7 @@ LH.addItems("de", {
  },
  "p_u_not_at_all": {
   "t": "Überhaupt nicht",
-  "tr": "אִיבֶּרְהַאוּפְּט נִיחְט"
+  "tr": "אִיבֶּרְהַאוּפְּט נִישְׁט"
  },
  "p_u_you_kidding": {
   "t": "Machst du Witze?",
@@ -544,15 +544,15 @@ LH.addItems("de", {
  },
  "p_u_later_maybe": {
   "t": "Vielleicht später",
-  "tr": "פִילַייחְט שְׁפֶּטֶר"
+  "tr": "פִילַיישְׁט שְׁפֶּטֶר"
  },
  "p_u_not_now": {
   "t": "Nicht jetzt",
-  "tr": "נִיחְט יֶצְט"
+  "tr": "נִישְׁט יֶצְט"
  },
  "p_u_im_in": {
   "t": "Ich bin dabei",
-  "tr": "אִיח בִּין דָאבַּיי",
+  "tr": "אִישׁ בִּין דָאבַּיי",
   "tip": "dabei sein = להיות בעניין, 'אני בפנים'."
  },
  "p_u_do_what_you_want": {
@@ -565,19 +565,19 @@ LH.addItems("de", {
  },
  "p_u_done_finished": {
   "t": "So, wir sind fertig",
-  "tr": "זוֹ, וִיר זִינְט פֶרְטִיח"
+  "tr": "זוֹ, וִיר זִינְט פֶרְטִישׁ"
  },
  "p_u_in_a_bit": {
   "t": "Gleich",
-  "tr": "גְלַייח"
+  "tr": "גְלַיישׁ"
  },
  "p_u_just_sitting_home": {
   "t": "Nichts, ich häng zu Hause rum",
-  "tr": "נִיחְטְס, אִיח הֶנְג צוּ הַאוּזֶה רוּם"
+  "tr": "נִישְׁטְס, אִישׁ הֶנְג צוּ הַאוּזֶה רוּם"
  },
  "p_u_just_sitting_home_f": {
   "t": "Nichts, ich häng zu Hause rum",
-  "tr": "נִיחְטְס, אִיח הֶנְג צוּ הַאוּזֶה רוּם"
+  "tr": "נִישְׁטְס, אִישׁ הֶנְג צוּ הַאוּזֶה רוּם"
  },
  "p_u_we_will_see": {
   "t": "Mal sehen",
@@ -585,44 +585,44 @@ LH.addItems("de", {
  },
  "p_u_remind_me_tomorrow": {
   "t": "Erinner mich morgen dran",
-  "tr": "אֶרִינֶר מִיח מוֹרְגֶן דְרָאן"
+  "tr": "אֶרִינֶר מִישׁ מוֹרְגֶן דְרָאן"
  },
  "p_u_remind_me_tomorrow_f": {
   "t": "Erinner mich morgen dran",
-  "tr": "אֶרִינֶר מִיח מוֹרְגֶן דְרָאן"
+  "tr": "אֶרִינֶר מִישׁ מוֹרְגֶן דְרָאן"
  },
  "p_u_leave_it_ill_do": {
   "t": "Lass, ich mach das",
-  "tr": "לַאס, אִיח מַאח דַאס"
+  "tr": "לַאס, אִישׁ מַאח דַאס"
  },
  "p_u_leave_it_ill_do_f": {
   "t": "Lass, ich mach das",
-  "tr": "לַאס, אִיח מַאח דַאס"
+  "tr": "לַאס, אִישׁ מַאח דַאס"
  },
  "p_u_going_to_bed_early": {
   "t": "Ich geh heute früh ins Bett",
-  "tr": "אִיח גֵה הוֹיטֶה פְרִי אִינְס בֶּט"
+  "tr": "אִישׁ גֵה הוֹיטֶה פְרִי אִינְס בֶּט"
  },
  "p_u_going_to_bed_early_f": {
   "t": "Ich geh heute früh ins Bett",
-  "tr": "אִיח גֵה הוֹיטֶה פְרִי אִינְס בֶּט"
+  "tr": "אִישׁ גֵה הוֹיטֶה פְרִי אִינְס בֶּט"
  },
  "p_u_slept_late": {
   "t": "Ich hab verschlafen",
-  "tr": "אִיח הָאבּ פֶרְשְׁלָאפֶן",
+  "tr": "אִישׁ הָאבּ פֶרְשְׁלָאפֶן",
   "tip": "verschlafen = לקום מאוחר בטעות, פועל אחד שלם."
  },
  "p_u_running_late_sorry": {
   "t": "Ich bin ein bisschen spät dran",
-  "tr": "אִיח בִּין אַיין בִּיסְחֶן שְׁפֶּט דְרָאן"
+  "tr": "אִישׁ בִּין אַיין בִּיסְחֶן שְׁפֶּט דְרָאן"
  },
  "p_u_running_late_sorry_f": {
   "t": "Ich bin ein bisschen spät dran",
-  "tr": "אִיח בִּין אַיין בִּיסְחֶן שְׁפֶּט דְרָאן"
+  "tr": "אִישׁ בִּין אַיין בִּיסְחֶן שְׁפֶּט דְרָאן"
  },
  "p_u_start_without_me": {
   "t": "Fangt ohne mich an",
-  "tr": "פַאנְגְט אוֹנֶה מִיח אָן"
+  "tr": "פַאנְגְט אוֹנֶה מִישׁ אָן"
  },
  "p_u_save_me_seat": {
   "t": "Halt mir einen Platz frei",
@@ -646,19 +646,19 @@ LH.addItems("de", {
  },
  "p_u_already_leaving": {
   "t": "Ich mach mich schon auf den Weg",
-  "tr": "אִיח מַאח מִיח שׁוֹן אַאוּף דֶן וֵג"
+  "tr": "אִישׁ מַאח מִישׁ שׁוֹן אַאוּף דֶן וֵג"
  },
  "p_u_already_leaving_f": {
   "t": "Ich mach mich schon auf den Weg",
-  "tr": "אִיח מַאח מִיח שׁוֹן אַאוּף דֶן וֵג"
+  "tr": "אִישׁ מַאח מִישׁ שׁוֹן אַאוּף דֶן וֵג"
  },
  "p_u_staying_home_today": {
   "t": "Ich bleib heute zu Hause",
-  "tr": "אִיח בְּלַייבּ הוֹיטֶה צוּ הַאוּזֶה"
+  "tr": "אִישׁ בְּלַייבּ הוֹיטֶה צוּ הַאוּזֶה"
  },
  "p_u_staying_home_today_f": {
   "t": "Ich bleib heute zu Hause",
-  "tr": "אִיח בְּלַייבּ הוֹיטֶה צוּ הַאוּזֶה"
+  "tr": "אִישׁ בְּלַייבּ הוֹיטֶה צוּ הַאוּזֶה"
  },
  "p_u_lets_set_something": {
   "t": "Lass uns was ausmachen",
@@ -670,7 +670,7 @@ LH.addItems("de", {
  },
  "p_u_ill_check_tell_you": {
   "t": "Ich schau nach und sag dir Bescheid",
-  "tr": "אִיח שַׁאוּ נָאח אוּנְט זָאג דִיר בֶּשַׁייד"
+  "tr": "אִישׁ שַׁאוּ נָאח אוּנְט זָאג דִיר בֶּשַׁייד"
  },
  "p_u_where_are_you_parked": {
   "t": "Wo hast du geparkt?",
@@ -682,11 +682,11 @@ LH.addItems("de", {
  },
  "p_u_get_out_already": {
   "t": "Komm endlich raus!",
-  "tr": "קוֹם אֶנְדְלִיח רַאוּס!"
+  "tr": "קוֹם אֶנְדְלִישׁ רַאוּס!"
  },
  "p_u_get_out_already_f": {
   "t": "Komm endlich raus!",
-  "tr": "קוֹם אֶנְדְלִיח רַאוּס!"
+  "tr": "קוֹם אֶנְדְלִישׁ רַאוּס!"
  },
  "p_u_put_phone_down": {
   "t": "Leg das Handy weg",
@@ -702,11 +702,11 @@ LH.addItems("de", {
  },
  "p_u_coming_pick_you_up": {
   "t": "Ich komm dich abholen",
-  "tr": "אִיח קוֹם דִיח אַבְּהוֹלֶן"
+  "tr": "אִישׁ קוֹם דִישׁ אַבְּהוֹלֶן"
  },
  "p_u_coming_pick_you_up_f": {
   "t": "Ich komm dich abholen",
-  "tr": "אִיח קוֹם דִיח אַבְּהוֹלֶן"
+  "tr": "אִישׁ קוֹם דִישׁ אַבְּהוֹלֶן"
  },
  "p_u_plans_tomorrow": {
   "t": "Was hast du morgen vor?",
@@ -718,56 +718,56 @@ LH.addItems("de", {
  },
  "p_u_making_coffee_want": {
   "t": "Ich mach Kaffee, willst du auch einen?",
-  "tr": "אִיח מַאח קַאפֶה, וִילְסְט דוּ אַאוּח אַיינֶן?"
+  "tr": "אִישׁ מַאח קַאפֶה, וִילְסְט דוּ אַאוּח אַיינֶן?"
  },
  "p_u_making_coffee_want_f": {
   "t": "Ich mach Kaffee, willst du auch einen?",
-  "tr": "אִיח מַאח קַאפֶה, וִילְסְט דוּ אַאוּח אַיינֶן?"
+  "tr": "אִישׁ מַאח קַאפֶה, וִילְסְט דוּ אַאוּח אַיינֶן?"
  },
  "p_u_tidy_house": {
   "t": "Ich räum jetzt die Wohnung auf",
-  "tr": "אִיח רוֹים יֶצְט דִי ווֹנוּנְג אַאוּף"
+  "tr": "אִישׁ רוֹים יֶצְט דִי ווֹנוּנְג אַאוּף"
  },
  "p_u_tidy_house_f": {
   "t": "Ich räum jetzt die Wohnung auf",
-  "tr": "אִיח רוֹים יֶצְט דִי ווֹנוּנְג אַאוּף"
+  "tr": "אִישׁ רוֹים יֶצְט דִי ווֹנוּנְג אַאוּף"
  },
  "p_u_at_parents": {
   "t": "Ich bin bei meinen Eltern",
-  "tr": "אִיח בִּין בַּיי מַיינֶן אֶלְטֶרְן",
+  "tr": "אִישׁ בִּין בַּיי מַיינֶן אֶלְטֶרְן",
   "tip": "bei = אצל. die Eltern = ההורים, תמיד ברבים."
  },
  "p_u_almost_done": {
   "t": "Ich bin fast fertig",
-  "tr": "אִיח בִּין פַאסְט פֶרְטִיח"
+  "tr": "אִישׁ בִּין פַאסְט פֶרְטִישׁ"
  },
  "p_u_almost_done_f": {
   "t": "Ich bin fast fertig",
-  "tr": "אִיח בִּין פַאסְט פֶרְטִיח"
+  "tr": "אִישׁ בִּין פַאסְט פֶרְטִישׁ"
  },
  "p_u_give_me_call": {
   "t": "Ruf mich mal an",
-  "tr": "רוּף מִיח מָאל אָן"
+  "tr": "רוּף מִישׁ מָאל אָן"
  },
  "p_u_give_me_call_f": {
   "t": "Ruf mich mal an",
-  "tr": "רוּף מִיח מָאל אָן"
+  "tr": "רוּף מִישׁ מָאל אָן"
  },
  "p_u_sent_photo": {
   "t": "Ich hab dir ein Foto geschickt",
-  "tr": "אִיח הָאבּ דִיר אַיין פוֹטוֹ גֶשִׁיקְט"
+  "tr": "אִישׁ הָאבּ דִיר אַיין פוֹטוֹ גֶשִׁיקְט"
  },
  "p_u_look_what_sent": {
   "t": "Schau mal, was ich dir geschickt hab",
-  "tr": "שַׁאוּ מָאל, וָאס אִיח דִיר גֶשִׁיקְט הָאבּ"
+  "tr": "שַׁאוּ מָאל, וָאס אִישׁ דִיר גֶשִׁיקְט הָאבּ"
  },
  "p_u_look_what_sent_f": {
   "t": "Schau mal, was ich dir geschickt hab",
-  "tr": "שַׁאוּ מָאל, וָאס אִיח דִיר גֶשִׁיקְט הָאבּ"
+  "tr": "שַׁאוּ מָאל, וָאס אִישׁ דִיר גֶשִׁיקְט הָאבּ"
  },
  "p_u_not_urgent": {
   "t": "Ist nicht dringend",
-  "tr": "אִיסְט נִיחְט דְרִינְגֶנְט"
+  "tr": "אִיסְט נִישְׁט דְרִינְגֶנְט"
  },
  "p_u_talk_about_later": {
   "t": "Lass uns später darüber reden",
@@ -784,41 +784,41 @@ LH.addItems("de", {
  },
  "p_u_no_energy": {
   "t": "Ich hab keinen Nerv",
-  "tr": "אִיח הָאבּ קַיינֶן נֶרְף"
+  "tr": "אִישׁ הָאבּ קַיינֶן נֶרְף"
  },
  "p_u_dying_to_sleep": {
   "t": "Ich will nur noch schlafen",
-  "tr": "אִיח וִיל נוּר נוֹח שְׁלָאפֶן"
+  "tr": "אִישׁ וִיל נוּר נוֹח שְׁלָאפֶן"
  },
  "p_u_dying_to_sleep_f": {
   "t": "Ich will nur noch schlafen",
-  "tr": "אִיח וִיל נוּר נוֹח שְׁלָאפֶן"
+  "tr": "אִישׁ וִיל נוּר נוֹח שְׁלָאפֶן"
  },
  "p_u_wiped_out": {
   "t": "Ich bin völlig fertig",
-  "tr": "אִיח בִּין פֶלִיח פֶרְטִיח",
+  "tr": "אִישׁ בִּין פֶלִישׁ פֶרְטִישׁ",
   "tip": "fertig = גמור (וגם 'מוכן'). זהה לאישה."
  },
  "p_u_wiped_out_f": {
   "t": "Ich bin völlig fertig",
-  "tr": "אִיח בִּין פֶלִיח פֶרְטִיח"
+  "tr": "אִישׁ בִּין פֶלִישׁ פֶרְטִישׁ"
  },
  "p_u_dead_tired": {
   "t": "Ich bin todmüde",
-  "tr": "אִיח בִּין טוֹטְמִידֶה",
+  "tr": "אִישׁ בִּין טוֹטְמִידֶה",
   "tip": "tod = מוות, müde = עייף. ממש כמו 'הרוג' בעברית."
  },
  "p_u_dead_tired_f": {
   "t": "Ich bin todmüde",
-  "tr": "אִיח בִּין טוֹטְמִידֶה"
+  "tr": "אִישׁ בִּין טוֹטְמִידֶה"
  },
  "p_u_no_mood": {
   "t": "Ich hab schlechte Laune",
-  "tr": "אִיח הָאבּ שְׁלֶחְטֶה לַאוּנֶה"
+  "tr": "אִישׁ הָאבּ שְׁלֶשְׁטֶה לַאוּנֶה"
  },
  "p_u_good_mood": {
   "t": "Ich hab gute Laune",
-  "tr": "אִיח הָאבּ גוּטֶה לַאוּנֶה"
+  "tr": "אִישׁ הָאבּ גוּטֶה לַאוּנֶה"
  },
  "p_u_want_cry": {
   "t": "Mir ist zum Heulen",
@@ -826,27 +826,27 @@ LH.addItems("de", {
  },
  "p_u_want_scream": {
   "t": "Ich könnte schreien",
-  "tr": "אִיח קֶנְטֶה שְׁרַייאֶן"
+  "tr": "אִישׁ קֶנְטֶה שְׁרַייאֶן"
  },
  "p_u_want_rest": {
   "t": "Ich möchte mich ein bisschen ausruhen",
-  "tr": "אִיח מֶחְטֶה מִיח אַיין בִּיסְחֶן אַאוּסְרוּאֶן"
+  "tr": "אִישׁ מֶשְׁטֶה מִישׁ אַיין בִּיסְחֶן אַאוּסְרוּאֶן"
  },
  "p_u_want_sea": {
   "t": "Ich hab Lust aufs Meer",
-  "tr": "אִיח הָאבּ לוּסְט אַאוּפְס מֵיר"
+  "tr": "אִישׁ הָאבּ לוּסְט אַאוּפְס מֵיר"
  },
  "p_u_want_vacation": {
   "t": "Ich hab Lust auf Urlaub",
-  "tr": "אִיח הָאבּ לוּסְט אַאוּף אוּרְלַאוּבּ"
+  "tr": "אִישׁ הָאבּ לוּסְט אַאוּף אוּרְלַאוּבּ"
  },
  "p_u_feel_like_icecream": {
   "t": "Ich hätte Lust auf ein Eis",
-  "tr": "אִיח הֶטֶּה לוּסְט אַאוּף אַיין אַייס"
+  "tr": "אִישׁ הֶטֶּה לוּסְט אַאוּף אַיין אַייס"
  },
  "p_u_dont_feel_like_it": {
   "t": "Ich hab keine Lust",
-  "tr": "אִיח הָאבּ קַיינֶה לוּסְט"
+  "tr": "אִישׁ הָאבּ קַיינֶה לוּסְט"
  },
  "p_u_dont_want_bali": {
   "t": "Null Bock",
@@ -854,15 +854,15 @@ LH.addItems("de", {
  },
  "p_u_no_desire": {
   "t": "Ich hab überhaupt keine Lust",
-  "tr": "אִיח הָאבּ אִיבֶּרְהַאוּפְּט קַיינֶה לוּסְט"
+  "tr": "אִישׁ הָאבּ אִיבֶּרְהַאוּפְּט קַיינֶה לוּסְט"
  },
  "p_u_not_in_mood": {
   "t": "Ich bin nicht in Stimmung",
-  "tr": "אִיח בִּין נִיחְט אִין שְׁטִימוּנְג"
+  "tr": "אִישׁ בִּין נִישְׁט אִין שְׁטִימוּנְג"
  },
  "p_u_fed_up_nishbar": {
   "t": "Mir reicht's",
-  "tr": "מִיר רַייחְטְס"
+  "tr": "מִיר רַיישְׁטְס"
  },
  "p_u_feel_awful_face": {
   "t": "Mir geht's total mies",
@@ -870,23 +870,23 @@ LH.addItems("de", {
  },
  "p_u_feel_great": {
   "t": "Ich fühl mich super",
-  "tr": "אִיח פִיל מִיח זוּפֶּר"
+  "tr": "אִישׁ פִיל מִישׁ זוּפֶּר"
  },
  "p_u_feel_great_f": {
   "t": "Ich fühl mich super",
-  "tr": "אִיח פִיל מִיח זוּפֶּר"
+  "tr": "אִישׁ פִיל מִישׁ זוּפֶּר"
  },
  "p_u_have_headache": {
   "t": "Ich hab Kopfschmerzen",
-  "tr": "אִיח הָאבּ קוֹפְּפְשְׁמֶרְצֶן"
+  "tr": "אִישׁ הָאבּ קוֹפְּפְשְׁמֶרְצֶן"
  },
  "p_u_feel_weak": {
   "t": "Ich fühl mich schwach",
-  "tr": "אִיח פִיל מִיח שְׁוַאח"
+  "tr": "אִישׁ פִיל מִישׁ שְׁוַאח"
  },
  "p_u_feel_weak_f": {
   "t": "Ich fühl mich schwach",
-  "tr": "אִיח פִיל מִיח שְׁוַאח"
+  "tr": "אִישׁ פִיל מִישׁ שְׁוַאח"
  },
  "p_u_freezing_cold": {
   "t": "Mir ist total kalt",
@@ -899,132 +899,132 @@ LH.addItems("de", {
  },
  "p_u_sweating": {
   "t": "Ich schwitze",
-  "tr": "אִיח שְׁוִיצֶה"
+  "tr": "אִישׁ שְׁוִיצֶה"
  },
  "p_u_sweating_f": {
   "t": "Ich schwitze",
-  "tr": "אִיח שְׁוִיצֶה"
+  "tr": "אִישׁ שְׁוִיצֶה"
  },
  "p_u_im_full": {
   "t": "Ich bin satt",
-  "tr": "אִיח בִּין זַאט",
+  "tr": "אִישׁ בִּין זַאט",
   "tip": "satt = שבע. זהה לגבר ולאישה."
  },
  "p_u_im_full_f": {
   "t": "Ich bin satt",
-  "tr": "אִיח בִּין זַאט"
+  "tr": "אִישׁ בִּין זַאט"
  },
  "p_u_stressed": {
   "t": "Ich bin total gestresst",
-  "tr": "אִיח בִּין טוֹטָאל גֶשְׁטְרֶסְט",
+  "tr": "אִישׁ בִּין טוֹטָאל גֶשְׁטְרֶסְט",
   "tip": "זהה לאישה."
  },
  "p_u_stressed_f": {
   "t": "Ich bin total gestresst",
-  "tr": "אִיח בִּין טוֹטָאל גֶשְׁטְרֶסְט"
+  "tr": "אִישׁ בִּין טוֹטָאל גֶשְׁטְרֶסְט"
  },
  "p_u_stressed_work": {
   "t": "Ich hab Stress bei der Arbeit",
-  "tr": "אִיח הָאבּ שְׁטְרֶס בַּיי דֶר אַרְבַּייט",
+  "tr": "אִישׁ הָאבּ שְׁטְרֶס בַּיי דֶר אַרְבַּייט",
   "tip": "bei der Arbeit = בעבודה."
  },
  "p_u_stressed_work_f": {
   "t": "Ich hab Stress bei der Arbeit",
-  "tr": "אִיח הָאבּ שְׁטְרֶס בַּיי דֶר אַרְבַּייט"
+  "tr": "אִישׁ הָאבּ שְׁטְרֶס בַּיי דֶר אַרְבַּייט"
  },
  "p_u_frustrated": {
   "t": "Ich bin frustriert",
-  "tr": "אִיח בִּין פְרוּסְטְרִירְט",
+  "tr": "אִישׁ בִּין פְרוּסְטְרִירְט",
   "tip": "זהה לאישה."
  },
  "p_u_frustrated_f": {
   "t": "Ich bin frustriert",
-  "tr": "אִיח בִּין פְרוּסְטְרִירְט"
+  "tr": "אִישׁ בִּין פְרוּסְטְרִירְט"
  },
  "p_u_hurt_offended": {
   "t": "Ich bin verletzt",
-  "tr": "אִיח בִּין פֶרְלֶצְט",
+  "tr": "אִישׁ בִּין פֶרְלֶצְט",
   "tip": "גם פצוע."
  },
  "p_u_hurt_offended_f": {
   "t": "Ich bin verletzt",
-  "tr": "אִיח בִּין פֶרְלֶצְט"
+  "tr": "אִישׁ בִּין פֶרְלֶצְט"
  },
  "p_u_got_offended": {
   "t": "Ich bin beleidigt",
-  "tr": "אִיח בִּין בֶּלַיידִיגְט",
+  "tr": "אִישׁ בִּין בֶּלַיידִיגְט",
   "tip": "beleidigt sein = להיות נעלב. ei = אַיי."
  },
  "p_u_bummed": {
   "t": "Ich bin geknickt",
-  "tr": "אִיח בִּין גֶקְנִיקְט"
+  "tr": "אִישׁ בִּין גֶקְנִיקְט"
  },
  "p_u_bummed_f": {
   "t": "Ich bin geknickt",
-  "tr": "אִיח בִּין גֶקְנִיקְט"
+  "tr": "אִישׁ בִּין גֶקְנִיקְט"
  },
  "p_u_bit_down": {
   "t": "Ich bin ein bisschen down",
-  "tr": "אִיח בִּין אַיין בִּיסְחֶן דַאוּן"
+  "tr": "אִישׁ בִּין אַיין בִּיסְחֶן דַאוּן"
  },
  "p_u_so_happy_meushar": {
   "t": "Ich bin überglücklich",
-  "tr": "אִיח בִּין אִיבֶּרְגְלִיקְלִיח",
+  "tr": "אִישׁ בִּין אִיבֶּרְגְלִיקְלִישׁ",
   "tip": "über + glücklich = מאושר מאוד."
  },
  "p_u_so_happy_meushar_f": {
   "t": "Ich bin überglücklich",
-  "tr": "אִיח בִּין אִיבֶּרְגְלִיקְלִיח"
+  "tr": "אִישׁ בִּין אִיבֶּרְגְלִיקְלִישׁ"
  },
  "p_u_on_cloud": {
   "t": "Ich schwebe auf Wolke sieben",
-  "tr": "אִיח שְׁוֵבֶּה אַאוּף ווֹלְקֶה זִיבֶּן",
+  "tr": "אִישׁ שְׁוֵבֶּה אַאוּף ווֹלְקֶה זִיבֶּן",
   "tip": "מרחף על ענן שבע."
  },
  "p_u_cant_believe_happened": {
   "t": "Ich kann nicht glauben, dass das passiert ist",
-  "tr": "אִיח קַאן נִיחְט גְלַאוּבֶּן, דַאס דַאס פַּאסִירְט אִיסְט"
+  "tr": "אִישׁ קַאן נִישְׁט גְלַאוּבֶּן, דַאס דַאס פַּאסִירְט אִיסְט"
  },
  "p_u_cant_believe_happened_f": {
   "t": "Ich kann nicht glauben, dass das passiert ist",
-  "tr": "אִיח קַאן נִיחְט גְלַאוּבֶּן, דַאס דַאס פַּאסִירְט אִיסְט"
+  "tr": "אִישׁ קַאן נִישְׁט גְלַאוּבֶּן, דַאס דַאס פַּאסִירְט אִיסְט"
  },
  "p_u_hope_so": {
   "t": "Ich hoffe schon",
-  "tr": "אִיח הוֹפֶה שׁוֹן"
+  "tr": "אִישׁ הוֹפֶה שׁוֹן"
  },
  "p_u_afraid_dogs": {
   "t": "Ich hab Angst vor Hunden",
-  "tr": "אִיח הָאבּ אַנְגְסְט פוֹר הוּנְדֶן"
+  "tr": "אִישׁ הָאבּ אַנְגְסְט פוֹר הוּנְדֶן"
  },
  "p_u_afraid_dogs_f": {
   "t": "Ich hab Angst vor Hunden",
-  "tr": "אִיח הָאבּ אַנְגְסְט פוֹר הוּנְדֶן"
+  "tr": "אִישׁ הָאבּ אַנְגְסְט פוֹר הוּנְדֶן"
  },
  "p_u_hate_it": {
   "t": "Ich hasse das",
-  "tr": "אִיח הַאסֶה דַאס"
+  "tr": "אִישׁ הַאסֶה דַאס"
  },
  "p_u_hate_it_f": {
   "t": "Ich hasse das",
-  "tr": "אִיח הַאסֶה דַאס"
+  "tr": "אִישׁ הַאסֶה דַאס"
  },
  "p_u_love_it_met": {
   "t": "Ich liebe das",
-  "tr": "אִיח לִיבֶּה דַאס"
+  "tr": "אִישׁ לִיבֶּה דַאס"
  },
  "p_u_love_it_met_f": {
   "t": "Ich liebe das",
-  "tr": "אִיח לִיבֶּה דַאס"
+  "tr": "אִישׁ לִיבֶּה דַאס"
  },
  "p_u_crazy_about_you": {
   "t": "Ich bin verrückt nach dir",
-  "tr": "אִיח בִּין פֶרִיקְט נָאח דִיר",
+  "tr": "אִישׁ בִּין פֶרִיקְט נָאח דִיר",
   "tip": "verrückt nach = משוגע על. זהה לאישה."
  },
  "p_u_crazy_about_you_f": {
   "t": "Ich bin verrückt nach dir",
-  "tr": "אִיח בִּין פֶרִיקְט נָאח דִיר"
+  "tr": "אִישׁ בִּין פֶרִיקְט נָאח דִיר"
  },
  "p_u_does_me_good": {
   "t": "Das tut mir gut",
@@ -1032,23 +1032,23 @@ LH.addItems("de", {
  },
  "p_u_annoys_me": {
   "t": "Das nervt mich",
-  "tr": "דַאס נֶרְפְט מִיח"
+  "tr": "דַאס נֶרְפְט מִישׁ"
  },
  "p_u_stresses_me": {
   "t": "Das stresst mich",
-  "tr": "דַאס שְׁטְרֶסְט מִיח"
+  "tr": "דַאס שְׁטְרֶסְט מִישׁ"
  },
  "p_u_drives_me_crazy": {
   "t": "Das macht mich wahnsinnig",
-  "tr": "דַאס מַאחְט מִיח וָאנְזִינִיח"
+  "tr": "דַאס מַאחְט מִישׁ וָאנְזִינִישׁ"
  },
  "p_u_breaks_my_heart": {
   "t": "Das bricht mir das Herz",
-  "tr": "דַאס בְּרִיחְט מִיר דַאס הֶרְץ"
+  "tr": "דַאס בְּרִישְׁט מִיר דַאס הֶרְץ"
  },
  "p_u_makes_me_laugh": {
   "t": "Das bringt mich zum Lachen",
-  "tr": "דַאס בְּרִינְגְט מִיח צוּם לַאחֶן"
+  "tr": "דַאס בְּרִינְגְט מִישׁ צוּם לַאחֶן"
  },
  "p_u_what_fun": {
   "t": "Wie toll!",
@@ -1068,7 +1068,7 @@ LH.addItems("de", {
  },
  "p_u_how_scary": {
   "t": "Wie gruselig!",
-  "tr": "וִי גְרוּזֶלִיח!"
+  "tr": "וִי גְרוּזֶלִישׁ!"
  },
  "p_u_such_stress": {
   "t": "So ein Stress!",
@@ -1076,7 +1076,7 @@ LH.addItems("de", {
  },
  "p_u_so_boring": {
   "t": "Wie langweilig!",
-  "tr": "וִי לַאנְגְוַיילִיח!"
+  "tr": "וִי לַאנְגְוַיילִישׁ!"
  },
  "p_u_so_hot_out": {
   "t": "Ist das heiß!",
@@ -1088,67 +1088,67 @@ LH.addItems("de", {
  },
  "p_u_pleased_mabsut": {
   "t": "Ich bin happy",
-  "tr": "אִיח בִּין הֶפִּי",
+  "tr": "אִישׁ בִּין הֶפִּי",
   "tip": "בדיבור אומרים happy כמו באנגלית. רשמי יותר: zufrieden = מרוצה."
  },
  "p_u_pleased_mabsut_f": {
   "t": "Ich bin happy",
-  "tr": "אִיח בִּין הֶפִּי"
+  "tr": "אִישׁ בִּין הֶפִּי"
  },
  "p_u_cant_bring_myself": {
   "t": "Ich schaff das nicht",
-  "tr": "אִיח שַׁאף דַאס נִיחְט"
+  "tr": "אִישׁ שַׁאף דַאס נִישְׁט"
  },
  "p_u_cant_bring_myself_f": {
   "t": "Ich schaff das nicht",
-  "tr": "אִיח שַׁאף דַאס נִיחְט"
+  "tr": "אִישׁ שַׁאף דַאס נִישְׁט"
  },
  "p_u_cant_take_it": {
   "t": "Ich halt das nicht aus",
-  "tr": "אִיח הַאלְט דַאס נִיחְט אַאוּס"
+  "tr": "אִישׁ הַאלְט דַאס נִישְׁט אַאוּס"
  },
  "p_u_cant_take_it_f": {
   "t": "Ich halt das nicht aus",
-  "tr": "אִיח הַאלְט דַאס נִיחְט אַאוּס"
+  "tr": "אִישׁ הַאלְט דַאס נִישְׁט אַאוּס"
  },
  "p_u_died_laughing": {
   "t": "Ich hab mich totgelacht",
-  "tr": "אִיח הָאבּ מִיח טוֹטְגֶלַאחְט",
+  "tr": "אִישׁ הָאבּ מִישׁ טוֹטְגֶלַאחְט",
   "tip": "totlachen = למות מצחוק, ממש כמו בעברית."
  },
  "p_u_dying_to_see_you": {
   "t": "Ich kann's kaum erwarten, dich zu sehen",
-  "tr": "אִיח קַאנְס קַאוּם אֶרְוַארְטֶן, דִיח צוּ זֵהֶן"
+  "tr": "אִישׁ קַאנְס קַאוּם אֶרְוַארְטֶן, דִישׁ צוּ זֵהֶן"
  },
  "p_u_dying_to_see_you_f": {
   "t": "Ich kann's kaum erwarten, dich zu sehen",
-  "tr": "אִיח קַאנְס קַאוּם אֶרְוַארְטֶן, דִיח צוּ זֵהֶן"
+  "tr": "אִישׁ קַאנְס קַאוּם אֶרְוַארְטֶן, דִישׁ צוּ זֵהֶן"
  },
  "p_u_cant_wait": {
   "t": "Ich kann's kaum erwarten",
-  "tr": "אִיח קַאנְס קַאוּם אֶרְוַארְטֶן",
+  "tr": "אִישׁ קַאנְס קַאוּם אֶרְוַארְטֶן",
   "tip": "kaum = בקושי. מילולית: בקושי מסוגל לחכות."
  },
  "p_u_cant_wait_f": {
   "t": "Ich kann's kaum erwarten",
-  "tr": "אִיח קַאנְס קַאוּם אֶרְוַארְטֶן"
+  "tr": "אִישׁ קַאנְס קַאוּם אֶרְוַארְטֶן"
  },
  "p_u_in_shock": {
   "t": "Ich bin total geschockt",
-  "tr": "אִיח בִּין טוֹטָאל גֶשׁוֹקְט",
+  "tr": "אִישׁ בִּין טוֹטָאל גֶשׁוֹקְט",
   "tip": "זהה לאישה."
  },
  "p_u_im_with_you": {
   "t": "Ich bin bei dir",
-  "tr": "אִיח בִּין בַּיי דִיר"
+  "tr": "אִישׁ בִּין בַּיי דִיר"
  },
  "p_u_youre_not_alone": {
   "t": "Du bist nicht allein",
-  "tr": "דוּ בִּיסְט נִיחְט אַלַיין"
+  "tr": "דוּ בִּיסְט נִישְׁט אַלַיין"
  },
  "p_u_youre_not_alone_f": {
   "t": "Du bist nicht allein",
-  "tr": "דוּ בִּיסְט נִיחְט אַלַיין"
+  "tr": "דוּ בִּיסְט נִישְׁט אַלַיין"
  },
  "p_u_it_will_pass": {
   "t": "Das geht vorbei",
@@ -1164,27 +1164,27 @@ LH.addItems("de", {
  },
  "p_u_dont_be_bummed": {
   "t": "Lass den Kopf nicht hängen",
-  "tr": "לַאס דֶן קוֹפְּף נִיחְט הֶנְגֶן"
+  "tr": "לַאס דֶן קוֹפְּף נִישְׁט הֶנְגֶן"
  },
  "p_u_dont_be_bummed_f": {
   "t": "Lass den Kopf nicht hängen",
-  "tr": "לַאס דֶן קוֹפְּף נִיחְט הֶנְגֶן"
+  "tr": "לַאס דֶן קוֹפְּף נִישְׁט הֶנְגֶן"
  },
  "p_u_dont_take_to_heart": {
   "t": "Nimm's dir nicht zu Herzen",
-  "tr": "נִימְס דִיר נִיחְט צוּ הֶרְצֶן"
+  "tr": "נִימְס דִיר נִישְׁט צוּ הֶרְצֶן"
  },
  "p_u_dont_take_to_heart_f": {
   "t": "Nimm's dir nicht zu Herzen",
-  "tr": "נִימְס דִיר נִיחְט צוּ הֶרְצֶן"
+  "tr": "נִימְס דִיר נִישְׁט צוּ הֶרְצֶן"
  },
  "p_u_why_sad": {
   "t": "Warum bist du traurig?",
-  "tr": "וָארוּם בִּיסְט דוּ טְרַאוּרִיח?"
+  "tr": "וָארוּם בִּיסְט דוּ טְרַאוּרִישׁ?"
  },
  "p_u_why_sad_f": {
   "t": "Warum bist du traurig?",
-  "tr": "וָארוּם בִּיסְט דוּ טְרַאוּרִיח?"
+  "tr": "וָארוּם בִּיסְט דוּ טְרַאוּרִישׁ?"
  },
  "p_u_you_look_tired": {
   "t": "Du siehst müde aus",
@@ -1204,110 +1204,110 @@ LH.addItems("de", {
  },
  "p_u_whats_bothering": {
   "t": "Was bedrückt dich?",
-  "tr": "וָאס בֶּדְרִיקְט דִיח?"
+  "tr": "וָאס בֶּדְרִיקְט דִישׁ?"
  },
  "p_u_bit_tired": {
   "t": "Ich bin etwas müde",
-  "tr": "אִיח בִּין אֶטְוַאס מִידֶה",
+  "tr": "אִישׁ בִּין אֶטְוַאס מִידֶה",
   "tip": "זהה לאישה."
  },
  "p_u_bit_tired_f": {
   "t": "Ich bin etwas müde",
-  "tr": "אִיח בִּין אֶטְוַאס מִידֶה"
+  "tr": "אִישׁ בִּין אֶטְוַאס מִידֶה"
  },
  "p_u_want_run_away": {
   "t": "Ich will einfach nur weg",
-  "tr": "אִיח וִיל אַיינְפַאח נוּר וֶג"
+  "tr": "אִישׁ וִיל אַיינְפַאח נוּר וֶג"
  },
  "p_u_want_quiet": {
   "t": "Ich brauch Ruhe",
-  "tr": "אִיח בְּרַאוּח רוּאֶה"
+  "tr": "אִישׁ בְּרַאוּח רוּאֶה"
  },
  "p_u_leave_me_alone": {
   "t": "Lass mich in Ruhe",
-  "tr": "לַאס מִיח אִין רוּאֶה"
+  "tr": "לַאס מִישׁ אִין רוּאֶה"
  },
  "p_u_leave_me_alone_f": {
   "t": "Lass mich in Ruhe",
-  "tr": "לַאס מִיח אִין רוּאֶה"
+  "tr": "לַאס מִישׁ אִין רוּאֶה"
  },
  "p_u_need_break": {
   "t": "Ich brauch eine Pause",
-  "tr": "אִיח בְּרַאוּח אַיינֶה פַּאוּזֶה"
+  "tr": "אִישׁ בְּרַאוּח אַיינֶה פַּאוּזֶה"
  },
  "p_u_need_break_f": {
   "t": "Ich brauch eine Pause",
-  "tr": "אִיח בְּרַאוּח אַיינֶה פַּאוּזֶה"
+  "tr": "אִישׁ בְּרַאוּח אַיינֶה פַּאוּזֶה"
  },
  "p_u_need_vacation": {
   "t": "Ich brauch Urlaub",
-  "tr": "אִיח בְּרַאוּח אוּרְלַאוּבּ"
+  "tr": "אִישׁ בְּרַאוּח אוּרְלַאוּבּ"
  },
  "p_u_need_vacation_f": {
   "t": "Ich brauch Urlaub",
-  "tr": "אִיח בְּרַאוּח אוּרְלַאוּבּ"
+  "tr": "אִישׁ בְּרַאוּח אוּרְלַאוּבּ"
  },
  "p_u_need_air": {
   "t": "Ich brauch frische Luft",
-  "tr": "אִיח בְּרַאוּח פְרִישֶׁה לוּפְט"
+  "tr": "אִישׁ בְּרַאוּח פְרִישֶׁה לוּפְט"
  },
  "p_u_need_air_f": {
   "t": "Ich brauch frische Luft",
-  "tr": "אִיח בְּרַאוּח פְרִישֶׁה לוּפְט"
+  "tr": "אִישׁ בְּרַאוּח פְרִישֶׁה לוּפְט"
  },
  "p_u_fell_asleep": {
   "t": "Ich bin eingeschlafen",
-  "tr": "אִיח בִּין אַיינְגֶשְׁלָאפֶן",
+  "tr": "אִישׁ בִּין אַיינְגֶשְׁלָאפֶן",
   "tip": "בעבר עם sein: ich bin eingeschlafen."
  },
  "p_u_didnt_sleep_all_night": {
   "t": "Ich hab die ganze Nacht nicht geschlafen",
-  "tr": "אִיח הָאבּ דִי גַאנְצֶה נַאחְט נִיחְט גֶשְׁלָאפֶן"
+  "tr": "אִישׁ הָאבּ דִי גַאנְצֶה נַאחְט נִישְׁט גֶשְׁלָאפֶן"
  },
  "p_u_half_asleep": {
   "t": "Ich schlafe noch halb",
-  "tr": "אִיח שְׁלָאפֶה נוֹח הַאלְבּ",
+  "tr": "אִישׁ שְׁלָאפֶה נוֹח הַאלְבּ",
   "tip": "מילולית: אני עוד ישן בחצי. זהה לאישה."
  },
  "p_u_half_asleep_f": {
   "t": "Ich schlafe noch halb",
-  "tr": "אִיח שְׁלָאפֶה נוֹח הַאלְבּ"
+  "tr": "אִישׁ שְׁלָאפֶה נוֹח הַאלְבּ"
  },
  "p_u_woke_up_tired": {
   "t": "Ich bin müde aufgewacht",
-  "tr": "אִיח בִּין מִידֶה אַאוּפְגֶוַאחְט"
+  "tr": "אִישׁ בִּין מִידֶה אַאוּפְגֶוַאחְט"
  },
  "p_u_woke_up_tired_f": {
   "t": "Ich bin müde aufgewacht",
-  "tr": "אִיח בִּין מִידֶה אַאוּפְגֶוַאחְט"
+  "tr": "אִישׁ בִּין מִידֶה אַאוּפְגֶוַאחְט"
  },
  "p_u_dying_for_coffee": {
   "t": "Ich brauch dringend einen Kaffee",
-  "tr": "אִיח בְּרַאוּח דְרִינְגֶנְט אַיינֶן קַאפֶה"
+  "tr": "אִישׁ בְּרַאוּח דְרִינְגֶנְט אַיינֶן קַאפֶה"
  },
  "p_u_dying_for_coffee_f": {
   "t": "Ich brauch dringend einen Kaffee",
-  "tr": "אִיח בְּרַאוּח דְרִינְגֶנְט אַיינֶן קַאפֶה"
+  "tr": "אִישׁ בְּרַאוּח דְרִינְגֶנְט אַיינֶן קַאפֶה"
  },
  "p_u_youre_funny": {
   "t": "Du bist lustig",
-  "tr": "דוּ בִּיסְט לוּסְטִיח"
+  "tr": "דוּ בִּיסְט לוּסְטִישׁ"
  },
  "p_u_youre_funny_f": {
   "t": "Du bist lustig",
-  "tr": "דוּ בִּיסְט לוּסְטִיח"
+  "tr": "דוּ בִּיסְט לוּסְטִישׁ"
  },
  "p_u_you_drive_me_crazy": {
   "t": "Du machst mich verrückt",
-  "tr": "דוּ מַאחְסְט מִיח פֶרִיקְט"
+  "tr": "דוּ מַאחְסְט מִישׁ פֶרִיקְט"
  },
  "p_u_you_drive_me_crazy_f": {
   "t": "Du machst mich verrückt",
-  "tr": "דוּ מַאחְסְט מִיח פֶרִיקְט"
+  "tr": "דוּ מַאחְסְט מִישׁ פֶרִיקְט"
  },
  "p_u_laughed_so_much": {
   "t": "Ich hab so gelacht",
-  "tr": "אִיח הָאבּ זוֹ גֶלַאחְט"
+  "tr": "אִישׁ הָאבּ זוֹ גֶלַאחְט"
  },
  "p_u_scares_me": {
   "t": "Das macht mir Angst",
@@ -1315,123 +1315,123 @@ LH.addItems("de", {
  },
  "p_u_dont_like_it": {
   "t": "Das gefällt mir nicht",
-  "tr": "דַאס גֶפֶלְט מִיר נִיחְט"
+  "tr": "דַאס גֶפֶלְט מִיר נִישְׁט"
  },
  "p_u_dont_like_it_f": {
   "t": "Das gefällt mir nicht",
-  "tr": "דַאס גֶפֶלְט מִיר נִיחְט"
+  "tr": "דַאס גֶפֶלְט מִיר נִישְׁט"
  },
  "p_u_not_for_me": {
   "t": "Das ist nichts für mich",
-  "tr": "דַאס אִיסְט נִיחְטְס פִיר מִיח"
+  "tr": "דַאס אִיסְט נִישְׁטְס פִיר מִישׁ"
  },
  "p_u_i_care_about_you": {
   "t": "Du bist mir wichtig",
-  "tr": "דוּ בִּיסְט מִיר וִיחְטִיח"
+  "tr": "דוּ בִּיסְט מִיר וִישְׁטִישׁ"
  },
  "p_u_so_happy_kolkach": {
   "t": "Ich bin so froh",
-  "tr": "אִיח בִּין זוֹ פְרוֹ"
+  "tr": "אִישׁ בִּין זוֹ פְרוֹ"
  },
  "p_u_so_happy_kolkach_f": {
   "t": "Ich bin so froh",
-  "tr": "אִיח בִּין זוֹ פְרוֹ"
+  "tr": "אִישׁ בִּין זוֹ פְרוֹ"
  },
  "p_u_feel_like_crap": {
   "t": "Ich fühl mich wie Mist",
-  "tr": "אִיח פִיל מִיח וִי מִיסְט"
+  "tr": "אִישׁ פִיל מִישׁ וִי מִיסְט"
  },
  "p_u_feel_like_crap_f": {
   "t": "Ich fühl mich wie Mist",
-  "tr": "אִיח פִיל מִיח וִי מִיסְט"
+  "tr": "אִישׁ פִיל מִישׁ וִי מִיסְט"
  },
  "p_u_feel_guilty": {
   "t": "Ich fühl mich schuldig",
-  "tr": "אִיח פִיל מִיח שׁוּלְדִיח"
+  "tr": "אִישׁ פִיל מִישׁ שׁוּלְדִישׁ"
  },
  "p_u_feel_guilty_f": {
   "t": "Ich fühl mich schuldig",
-  "tr": "אִיח פִיל מִיח שׁוּלְדִיח"
+  "tr": "אִישׁ פִיל מִישׁ שׁוּלְדִישׁ"
  },
  "p_u_feel_at_home": {
   "t": "Ich fühl mich wie zu Hause",
-  "tr": "אִיח פִיל מִיח וִי צוּ הַאוּזֶה"
+  "tr": "אִישׁ פִיל מִישׁ וִי צוּ הַאוּזֶה"
  },
  "p_u_feel_at_home_f": {
   "t": "Ich fühl mich wie zu Hause",
-  "tr": "אִיח פִיל מִיח וִי צוּ הַאוּזֶה"
+  "tr": "אִישׁ פִיל מִישׁ וִי צוּ הַאוּזֶה"
  },
  "p_u_butterflies": {
   "t": "Ich hab Schmetterlinge im Bauch",
-  "tr": "אִיח הָאבּ שְׁמֶטֶרְלִינְגֶה אִים בַּאוּח"
+  "tr": "אִישׁ הָאבּ שְׁמֶטֶרְלִינְגֶה אִים בַּאוּח"
  },
  "p_u_regret": {
   "t": "Ich bereue es",
-  "tr": "אִיח בֶּרוֹיֶה אֶס"
+  "tr": "אִישׁ בֶּרוֹיֶה אֶס"
  },
  "p_u_regret_f": {
   "t": "Ich bereue es",
-  "tr": "אִיח בֶּרוֹיֶה אֶס"
+  "tr": "אִישׁ בֶּרוֹיֶה אֶס"
  },
  "p_u_curious": {
   "t": "Ich bin neugierig",
-  "tr": "אִיח בִּין נוֹיגִירִיח",
+  "tr": "אִישׁ בִּין נוֹיגִירִישׁ",
   "tip": "neugierig = סקרן. זהה לאישה."
  },
  "p_u_curious_f": {
   "t": "Ich bin neugierig",
-  "tr": "אִיח בִּין נוֹיגִירִיח"
+  "tr": "אִישׁ בִּין נוֹיגִירִישׁ"
  },
  "p_u_surprised": {
   "t": "Ich bin überrascht",
-  "tr": "אִיח בִּין אִיבֶּרַאשְׁט",
+  "tr": "אִישׁ בִּין אִיבֶּרַאשְׁט",
   "tip": "זהה לאישה."
  },
  "p_u_surprised_f": {
   "t": "Ich bin überrascht",
-  "tr": "אִיח בִּין אִיבֶּרַאשְׁט"
+  "tr": "אִישׁ בִּין אִיבֶּרַאשְׁט"
  },
  "p_u_excited_thrilled": {
   "t": "Ich bin begeistert",
-  "tr": "אִיח בִּין בֶּגַייסְטֶרְט"
+  "tr": "אִישׁ בִּין בֶּגַייסְטֶרְט"
  },
  "p_u_excited_thrilled_f": {
   "t": "Ich bin begeistert",
-  "tr": "אִיח בִּין בֶּגַייסְטֶרְט"
+  "tr": "אִישׁ בִּין בֶּגַייסְטֶרְט"
  },
  "p_u_sensitive": {
   "t": "Ich bin sensibel",
-  "tr": "אִיח בִּין זֶנְזִיבֶּל"
+  "tr": "אִישׁ בִּין זֶנְזִיבֶּל"
  },
  "p_u_sensitive_f": {
   "t": "Ich bin sensibel",
-  "tr": "אִיח בִּין זֶנְזִיבֶּל"
+  "tr": "אִישׁ בִּין זֶנְזִיבֶּל"
  },
  "p_u_not_angry_anymore": {
   "t": "Ich bin nicht mehr sauer",
-  "tr": "אִיח בִּין נִיחְט מֵיר זַאוּאֶר",
+  "tr": "אִישׁ בִּין נִישְׁט מֵיר זַאוּאֶר",
   "tip": "sauer = כועס (וגם חמוץ!)."
  },
  "p_u_not_angry_anymore_f": {
   "t": "Ich bin nicht mehr sauer",
-  "tr": "אִיח בִּין נִיחְט מֵיר זַאוּאֶר"
+  "tr": "אִישׁ בִּין נִישְׁט מֵיר זַאוּאֶר"
  },
  "p_u_worried_troubled": {
   "t": "Ich mach mir Sorgen",
-  "tr": "אִיח מַאח מִיר זוֹרְגֶן",
+  "tr": "אִישׁ מַאח מִיר זוֹרְגֶן",
   "tip": "sich Sorgen machen = לדאוג."
  },
  "p_u_worried_troubled_f": {
   "t": "Ich mach mir Sorgen",
-  "tr": "אִיח מַאח מִיר זוֹרְגֶן"
+  "tr": "אִישׁ מַאח מִיר זוֹרְגֶן"
  },
  "p_u_dont_annoy_me": {
   "t": "Nerv mich nicht",
-  "tr": "נֶרְף מִיח נִיחְט"
+  "tr": "נֶרְף מִישׁ נִישְׁט"
  },
  "p_u_dont_annoy_me_f": {
   "t": "Nerv mich nicht",
-  "tr": "נֶרְף מִיח נִיחְט"
+  "tr": "נֶרְף מִישׁ נִישְׁט"
  },
  "p_u_what_happened_to_you": {
   "t": "Was ist mit dir passiert?",
@@ -1443,37 +1443,37 @@ LH.addItems("de", {
  },
  "p_u_bad_day": {
   "t": "Ich hatte einen schlechten Tag",
-  "tr": "אִיח הַאטֶּה אַיינֶן שְׁלֶחְטֶן טָאג"
+  "tr": "אִישׁ הַאטֶּה אַיינֶן שְׁלֶשְׁטֶן טָאג"
  },
  "p_u_good_day": {
   "t": "Ich hatte einen guten Tag",
-  "tr": "אִיח הַאטֶּה אַיינֶן גוּטֶן טָאג"
+  "tr": "אִישׁ הַאטֶּה אַיינֶן גוּטֶן טָאג"
  },
  "p_u_long_day": {
   "t": "Ich hatte einen langen Tag",
-  "tr": "אִיח הַאטֶּה אַיינֶן לַאנְגֶן טָאג"
+  "tr": "אִישׁ הַאטֶּה אַיינֶן לַאנְגֶן טָאג"
  },
  "p_u_tired_of_everything": {
   "t": "Ich hab die Nase voll von allem",
-  "tr": "אִיח הָאבּ דִי נָאזֶה פוֹל פוֹן אַלֶם",
+  "tr": "אִישׁ הָאבּ דִי נָאזֶה פוֹל פוֹן אַלֶם",
   "tip": "die Nase voll = 'האף מלא', כלומר נמאס."
  },
  "p_u_tired_of_everything_f": {
   "t": "Ich hab die Nase voll von allem",
-  "tr": "אִיח הָאבּ דִי נָאזֶה פוֹל פוֹן אַלֶם"
+  "tr": "אִישׁ הָאבּ דִי נָאזֶה פוֹל פוֹן אַלֶם"
  },
  "p_u_miss_you_all": {
   "t": "Ich vermisse euch alle",
-  "tr": "אִיח פֶרְמִיסֶה אוֹיְח אַלֶה",
+  "tr": "אִישׁ פֶרְמִיסֶה אוֹיְשׁ אַלֶה",
   "tip": "vermissen = להתגעגע. euch = אתכם. זהה לאישה."
  },
  "p_u_miss_you_all_f": {
   "t": "Ich vermisse euch alle",
-  "tr": "אִיח פֶרְמִיסֶה אוֹיְח אַלֶה"
+  "tr": "אִישׁ פֶרְמִיסֶה אוֹיְשׁ אַלֶה"
  },
  "p_u_proud_of_us": {
   "t": "Ich bin stolz auf uns",
-  "tr": "אִיח בִּין שְׁטוֹלְץ אַאוּף אוּנְס",
+  "tr": "אִישׁ בִּין שְׁטוֹלְץ אַאוּף אוּנְס",
   "tip": "stolz auf = גאה ב-."
  },
  "p_u_relieved": {
@@ -1483,12 +1483,12 @@ LH.addItems("de", {
  },
  "p_u_calmed_down": {
   "t": "Ich hab mich beruhigt",
-  "tr": "אִיח הָאבּ מִיח בֶּרוּאִיגְט",
+  "tr": "אִישׁ הָאבּ מִישׁ בֶּרוּאִיגְט",
   "tip": "sich beruhigen = להירגע."
  },
  "p_u_lonely_bit": {
   "t": "Ich fühl mich ein bisschen einsam",
-  "tr": "אִיח פִיל מִיח אַיין בִּיסְחֶן אַיינְזָאם",
+  "tr": "אִישׁ פִיל מִישׁ אַיין בִּיסְחֶן אַיינְזָאם",
   "tip": "einsam = בודד."
  },
  "p_u_heart_pounding": {
@@ -1497,57 +1497,57 @@ LH.addItems("de", {
  },
  "p_u_in_pain": {
   "t": "Ich hab Schmerzen",
-  "tr": "אִיח הָאבּ שְׁמֶרְצֶן",
+  "tr": "אִישׁ הָאבּ שְׁמֶרְצֶן",
   "tip": "Schmerzen = כאבים. בגרמנית אומרים 'יש לי כאבים'. זהה לאישה."
  },
  "p_u_in_pain_f": {
   "t": "Ich hab Schmerzen",
-  "tr": "אִיח הָאבּ שְׁמֶרְצֶן"
+  "tr": "אִישׁ הָאבּ שְׁמֶרְצֶן"
  },
  "p_u_dizzy_bit": {
   "t": "Mir ist ein bisschen schwindelig",
-  "tr": "מִיר אִיסְט אַיין בִּיסְחֶן שְׁוִינְדֶלִיח",
+  "tr": "מִיר אִיסְט אַיין בִּיסְחֶן שְׁוִינְדֶלִישׁ",
   "tip": "כמו Mir ist kalt: אומרים Mir ist schwindelig, לא Ich bin."
  },
  "p_u_dizzy_bit_f": {
   "t": "Mir ist ein bisschen schwindelig",
-  "tr": "מִיר אִיסְט אַיין בִּיסְחֶן שְׁוִינְדֶלִיח"
+  "tr": "מִיר אִיסְט אַיין בִּיסְחֶן שְׁוִינְדֶלִישׁ"
  },
  "p_u_cant_sleep": {
   "t": "Ich kann nicht einschlafen",
-  "tr": "אִיח קַאן נִיחְט אַיינְשְׁלָאפֶן",
+  "tr": "אִישׁ קַאן נִישְׁט אַיינְשְׁלָאפֶן",
   "tip": "einschlafen = להירדם, schlafen = לישון."
  },
  "p_u_cant_sleep_f": {
   "t": "Ich kann nicht einschlafen",
-  "tr": "אִיח קַאן נִיחְט אַיינְשְׁלָאפֶן"
+  "tr": "אִישׁ קַאן נִישְׁט אַיינְשְׁלָאפֶן"
  },
  "p_u_nervous_before": {
   "t": "Ich hab ein mulmiges Gefühl",
-  "tr": "אִיח הָאבּ אַיין מוּלְמִיגֶס גֶפִיל",
+  "tr": "אִישׁ הָאבּ אַיין מוּלְמִיגֶס גֶפִיל",
   "tip": "mulmig = תחושה לא נעימה בבטן. זהה לאישה."
  },
  "p_u_nervous_before_f": {
   "t": "Ich hab ein mulmiges Gefühl",
-  "tr": "אִיח הָאבּ אַיין מוּלְמִיגֶס גֶפִיל"
+  "tr": "אִישׁ הָאבּ אַיין מוּלְמִיגֶס גֶפִיל"
  },
  "p_u_had_enough_today": {
   "t": "Für heute reicht's",
-  "tr": "פִיר הוֹיטֶה רַייחְטְס"
+  "tr": "פִיר הוֹיטֶה רַיישְׁטְס"
  },
  "p_u_got_bummed": {
   "t": "Ich war echt enttäuscht",
-  "tr": "אִיח וָאר אֶחְט אֶנְטּוֹישְׁט",
+  "tr": "אִישׁ וָאר אֶשְׁט אֶנְטּוֹישְׁט",
   "tip": "enttäuscht = מאוכזב. äu = אוֹי."
  },
  "p_u_cant_anymore": {
   "t": "Ich kann nicht mehr",
-  "tr": "אִיח קַאן נִיחְט מֵיר",
+  "tr": "אִישׁ קַאן נִישְׁט מֵיר",
   "tip": "nicht mehr = כבר לא. זהה לאישה."
  },
  "p_u_cant_anymore_f": {
   "t": "Ich kann nicht mehr",
-  "tr": "אִיח קַאן נִיחְט מֵיר"
+  "tr": "אִישׁ קַאן נִישְׁט מֵיר"
  },
  "p_u_gets_on_nerves": {
   "t": "Das geht mir auf die Nerven",
@@ -1555,74 +1555,74 @@ LH.addItems("de", {
  },
  "p_u_so_quiet": {
   "t": "Ist das ruhig hier!",
-  "tr": "אִיסְט דַאס רוּאִיח הִיר!"
+  "tr": "אִיסְט דַאס רוּאִישׁ הִיר!"
  },
  "p_u_which_area_live": {
   "t": "In welcher Gegend wohnst du?",
-  "tr": "אִין וֶלְחֶר גֵגֶנְט ווֹנְסְט דוּ?"
+  "tr": "אִין וֶלְשֶׁר גֵגֶנְט ווֹנְסְט דוּ?"
  },
  "p_u_which_area_live_f": {
   "t": "In welcher Gegend wohnst du?",
-  "tr": "אִין וֶלְחֶר גֵגֶנְט ווֹנְסְט דוּ?"
+  "tr": "אִין וֶלְשֶׁר גֵגֶנְט ווֹנְסְט דוּ?"
  },
  "p_u_live_center": {
   "t": "Ich wohne im Zentrum",
-  "tr": "אִיח ווֹנֶה אִים צֶנְטְרוּם",
+  "tr": "אִישׁ ווֹנֶה אִים צֶנְטְרוּם",
   "tip": "wohnen = לגור. im Zentrum = במרכז. z = צ."
  },
  "p_u_live_center_f": {
   "t": "Ich wohne im Zentrum",
-  "tr": "אִיח ווֹנֶה אִים צֶנְטְרוּם"
+  "tr": "אִישׁ ווֹנֶה אִים צֶנְטְרוּם"
  },
  "p_u_live_north": {
   "t": "Ich wohne im Norden",
-  "tr": "אִיח ווֹנֶה אִים נוֹרְדֶן"
+  "tr": "אִישׁ ווֹנֶה אִים נוֹרְדֶן"
  },
  "p_u_live_north_f": {
   "t": "Ich wohne im Norden",
-  "tr": "אִיח ווֹנֶה אִים נוֹרְדֶן"
+  "tr": "אִישׁ ווֹנֶה אִים נוֹרְדֶן"
  },
  "p_u_live_rent": {
   "t": "Ich wohne zur Miete",
-  "tr": "אִיח ווֹנֶה צוּר מִיטֶה"
+  "tr": "אִישׁ ווֹנֶה צוּר מִיטֶה"
  },
  "p_u_live_rent_f": {
   "t": "Ich wohne zur Miete",
-  "tr": "אִיח ווֹנֶה צוּר מִיטֶה"
+  "tr": "אִישׁ ווֹנֶה צוּר מִיטֶה"
  },
  "p_u_live_roommates": {
   "t": "Ich wohne in einer WG",
-  "tr": "אִיח ווֹנֶה אִין אַיינֶר וֵה-גֵה",
+  "tr": "אִישׁ ווֹנֶה אִין אַיינֶר וֵה-גֵה",
   "tip": "WG = Wohngemeinschaft, דירת שותפים."
  },
  "p_u_live_roommates_f": {
   "t": "Ich wohne in einer WG",
-  "tr": "אִיח ווֹנֶה אִין אַיינֶר וֵה-גֵה"
+  "tr": "אִישׁ ווֹנֶה אִין אַיינֶר וֵה-גֵה"
  },
  "p_u_live_parents": {
   "t": "Ich wohne bei meinen Eltern",
-  "tr": "אִיח ווֹנֶה בַּיי מַיינֶן אֶלְטֶרְן",
+  "tr": "אִישׁ ווֹנֶה בַּיי מַיינֶן אֶלְטֶרְן",
   "tip": "bei = אצל. 'גר אצל ההורים', לא 'עם'."
  },
  "p_u_live_parents_f": {
   "t": "Ich wohne bei meinen Eltern",
-  "tr": "אִיח ווֹנֶה בַּיי מַיינֶן אֶלְטֶרְן"
+  "tr": "אִישׁ ווֹנֶה בַּיי מַיינֶן אֶלְטֶרְן"
  },
  "p_u_live_by_sea": {
   "t": "Ich wohne am Meer",
-  "tr": "אִיח ווֹנֶה אַם מֵיר"
+  "tr": "אִישׁ ווֹנֶה אַם מֵיר"
  },
  "p_u_live_by_sea_f": {
   "t": "Ich wohne am Meer",
-  "tr": "אִיח ווֹנֶה אַם מֵיר"
+  "tr": "אִישׁ ווֹנֶה אַם מֵיר"
  },
  "p_u_live_not_far": {
   "t": "Ich wohne nicht weit weg",
-  "tr": "אִיח ווֹנֶה נִיחְט וַייט וֶג"
+  "tr": "אִישׁ ווֹנֶה נִישְׁט וַייט וֶג"
  },
  "p_u_live_not_far_f": {
   "t": "Ich wohne nicht weit weg",
-  "tr": "אִיח ווֹנֶה נִיחְט וַייט וֶג"
+  "tr": "אִישׁ ווֹנֶה נִישְׁט וַייט וֶג"
  },
  "p_u_live_close_q": {
   "t": "Wohnst du in der Nähe?",
@@ -1634,16 +1634,16 @@ LH.addItems("de", {
  },
  "p_u_where_originally": {
   "t": "Wo kommst du ursprünglich her?",
-  "tr": "ווֹ קוֹמְסְט דוּ אוּרְשְׁפְּרִינְגְלִיח הֵר?",
+  "tr": "ווֹ קוֹמְסְט דוּ אוּרְשְׁפְּרִינְגְלִישׁ הֵר?",
   "tip": "ursprünglich = במקור. זהה לאישה."
  },
  "p_u_where_originally_f": {
   "t": "Wo kommst du ursprünglich her?",
-  "tr": "ווֹ קוֹמְסְט דוּ אוּרְשְׁפְּרִינְגְלִיח הֵר?"
+  "tr": "ווֹ קוֹמְסְט דוּ אוּרְשְׁפְּרִינְגְלִישׁ הֵר?"
  },
  "p_u_originally_jerusalem": {
   "t": "Ich komme ursprünglich aus Jerusalem",
-  "tr": "אִיח קוֹמֶה אוּרְשְׁפְּרִינְגְלִיח אַאוּס יֵרוּזָלֶם",
+  "tr": "אִישׁ קוֹמֶה אוּרְשְׁפְּרִינְגְלִישׁ אַאוּס יֵרוּזָלֶם",
   "tip": "J = י, ו-s לפני תנועה = ז: יֵרוּזָלֶם."
  },
  "p_u_parents_morocco": {
@@ -1652,12 +1652,12 @@ LH.addItems("de", {
  },
  "p_u_grew_up_beersheva": {
   "t": "Ich bin in Be'er Scheva aufgewachsen",
-  "tr": "אִיח בִּין אִין בְּאֶר שֶׁבַע אַאוּפְגֶוַאקְסֶן",
+  "tr": "אִישׁ בִּין אִין בְּאֶר שֶׁבַע אַאוּפְגֶוַאקְסֶן",
   "tip": "aufwachsen = לגדול. הפועל בסוף."
  },
  "p_u_moved_here_year_ago": {
   "t": "Ich bin vor einem Jahr hergezogen",
-  "tr": "אִיח בִּין פוֹר אַיינֶם יָאר הֵרְגֶצוֹגֶן",
+  "tr": "אִישׁ בִּין פוֹר אַיינֶם יָאר הֵרְגֶצוֹגֶן",
   "tip": "vor einem Jahr = לפני שנה. ziehen = לעבור דירה."
  },
  "p_u_we_moved": {
@@ -1674,96 +1674,96 @@ LH.addItems("de", {
  },
  "p_u_work_in_shop": {
   "t": "Ich arbeite in einem Laden",
-  "tr": "אִיח אַרְבַּייטֶה אִין אַיינֶם לָאדֶן"
+  "tr": "אִישׁ אַרְבַּייטֶה אִין אַיינֶם לָאדֶן"
  },
  "p_u_work_in_shop_f": {
   "t": "Ich arbeite in einem Laden",
-  "tr": "אִיח אַרְבַּייטֶה אִין אַיינֶם לָאדֶן"
+  "tr": "אִישׁ אַרְבַּייטֶה אִין אַיינֶם לָאדֶן"
  },
  "p_u_im_doctor": {
   "t": "Ich bin Arzt",
-  "tr": "אִיח בִּין אַרְצְט",
+  "tr": "אִישׁ בִּין אַרְצְט",
   "tip": "לפני מקצוע אין ein: Ich bin Arzt. לאישה: Ärztin (אֶרְצְטִין)."
  },
  "p_u_im_doctor_f": {
   "t": "Ich bin Ärztin",
-  "tr": "אִיח בִּין אֶרְצְטִין",
+  "tr": "אִישׁ בִּין אֶרְצְטִין",
   "tip": "לאישה מוסיפים -in: Arzt הופך ל-Ärztin."
  },
  "p_u_im_lawyer": {
   "t": "Ich bin Anwalt",
-  "tr": "אִיח בִּין אַנְוַאלְט"
+  "tr": "אִישׁ בִּין אַנְוַאלְט"
  },
  "p_u_im_lawyer_f": {
   "t": "Ich bin Anwältin",
-  "tr": "אִיח בִּין אַנְוֶלְטִין"
+  "tr": "אִישׁ בִּין אַנְוֶלְטִין"
  },
  "p_u_im_programmer": {
   "t": "Ich bin Programmierer",
-  "tr": "אִיח בִּין פְּרוֹגְרַאמִירֶר"
+  "tr": "אִישׁ בִּין פְּרוֹגְרַאמִירֶר"
  },
  "p_u_im_programmer_f": {
   "t": "Ich bin Programmiererin",
-  "tr": "אִיח בִּין פְּרוֹגְרַאמִירֶרִין"
+  "tr": "אִישׁ בִּין פְּרוֹגְרַאמִירֶרִין"
  },
  "p_u_taxi_driver": {
   "t": "Ich bin Taxifahrer",
-  "tr": "אִיח בִּין טַאקְסִיפָארֶר",
+  "tr": "אִישׁ בִּין טַאקְסִיפָארֶר",
   "tip": "fahren = לנהוג, der Fahrer = הנהג. לאישה: Taxifahrerin."
  },
  "p_u_taxi_driver_f": {
   "t": "Ich bin Taxifahrerin",
-  "tr": "אִיח בִּין טַאקְסִיפָארֶרִין"
+  "tr": "אִישׁ בִּין טַאקְסִיפָארֶרִין"
  },
  "p_u_self_employed": {
   "t": "Ich bin selbstständig",
-  "tr": "אִיח בִּין זֶלְבְּסְטְשְׁטֶנְדִיח"
+  "tr": "אִישׁ בִּין זֶלְבְּסְטְשְׁטֶנְדִישׁ"
  },
  "p_u_self_employed_f": {
   "t": "Ich bin selbstständig",
-  "tr": "אִיח בִּין זֶלְבְּסְטְשְׁטֶנְדִיח"
+  "tr": "אִישׁ בִּין זֶלְבְּסְטְשְׁטֶנְדִישׁ"
  },
  "p_u_small_business": {
   "t": "Ich hab ein kleines Geschäft",
-  "tr": "אִיח הָאבּ אַיין קְלַיינֶס גֶשֶׁפְט"
+  "tr": "אִישׁ הָאבּ אַיין קְלַיינֶס גֶשֶׁפְט"
  },
  "p_u_looking_for_work": {
   "t": "Ich suche Arbeit",
-  "tr": "אִיח זוּחֶה אַרְבַּייט"
+  "tr": "אִישׁ זוּחֶה אַרְבַּייט"
  },
  "p_u_looking_for_work_f": {
   "t": "Ich suche Arbeit",
-  "tr": "אִיח זוּחֶה אַרְבַּייט"
+  "tr": "אִישׁ זוּחֶה אַרְבַּייט"
  },
  "p_u_in_army": {
   "t": "Ich bin beim Militär",
-  "tr": "אִיח בִּין בַּיים מִילִיטֶר",
+  "tr": "אִישׁ בִּין בַּיים מִילִיטֶר",
   "tip": "beim Militär = בצבא. בגרמניה אין היום שירות חובה."
  },
  "p_u_discharged_army": {
   "t": "Ich bin mit dem Militär fertig",
-  "tr": "אִיח בִּין מִיט דֶם מִילִיטֶר פֶרְטִיח"
+  "tr": "אִישׁ בִּין מִיט דֶם מִילִיטֶר פֶרְטִישׁ"
  },
  "p_u_in_high_school": {
   "t": "Ich geh aufs Gymnasium",
-  "tr": "אִיח גֵה אַאוּפְס גִימְנָאזְיוּם"
+  "tr": "אִישׁ גֵה אַאוּפְס גִימְנָאזְיוּם"
  },
  "p_u_age_forty": {
   "t": "Ich bin vierzig",
-  "tr": "אִיח בִּין פִירְצִיח",
+  "tr": "אִישׁ בִּין פִירְצִישׁ",
   "tip": "גיל עם sein: Ich bin vierzig. v = פ, z = צ. זהה לאישה."
  },
  "p_u_age_forty_f": {
   "t": "Ich bin vierzig",
-  "tr": "אִיח בִּין פִירְצִיח"
+  "tr": "אִישׁ בִּין פִירְצִישׁ"
  },
  "p_u_age_fifty": {
   "t": "Ich bin fünfzig",
-  "tr": "אִיח בִּין פִינְפְצִיח"
+  "tr": "אִישׁ בִּין פִינְפְצִישׁ"
  },
  "p_u_age_fifty_f": {
   "t": "Ich bin fünfzig",
-  "tr": "אִיח בִּין פִינְפְצִיח"
+  "tr": "אִישׁ בִּין פִינְפְצִישׁ"
  },
  "p_u_when_birthday": {
   "t": "Wann hast du Geburtstag?",
@@ -1780,12 +1780,12 @@ LH.addItems("de", {
  },
  "p_u_engaged": {
   "t": "Ich bin verlobt",
-  "tr": "אִיח בִּין פֶרְלוֹבְּט",
+  "tr": "אִישׁ בִּין פֶרְלוֹבְּט",
   "tip": "verlobt = מאורס. זהה לאישה."
  },
  "p_u_engaged_f": {
   "t": "Ich bin verlobt",
-  "tr": "אִיח בִּין פֶרְלוֹבְּט"
+  "tr": "אִישׁ בִּין פֶרְלוֹבְּט"
  },
  "p_u_together_three_years": {
   "t": "Wir sind seit drei Jahren zusammen",
@@ -1797,7 +1797,7 @@ LH.addItems("de", {
  },
  "p_u_three_kids": {
   "t": "Ich hab drei Kinder",
-  "tr": "אִיח הָאבּ דְרַיי קִינְדֶר",
+  "tr": "אִישׁ הָאבּ דְרַיי קִינְדֶר",
   "tip": "das Kind, ברבים die Kinder. מכאן Kindergarten."
  },
  "p_u_theyre_grown": {
@@ -1806,36 +1806,36 @@ LH.addItems("de", {
  },
  "p_u_have_grandkids": {
   "t": "Ich hab Enkel",
-  "tr": "אִיח הָאבּ אֶנְקֶל",
+  "tr": "אִישׁ הָאבּ אֶנְקֶל",
   "tip": "der Enkel = נכד, die Enkelin = נכדה."
  },
  "p_u_eldest": {
   "t": "Ich bin der Älteste",
-  "tr": "אִיח בִּין דֶר אֶלְטֶסְטֶה"
+  "tr": "אִישׁ בִּין דֶר אֶלְטֶסְטֶה"
  },
  "p_u_eldest_f": {
   "t": "Ich bin die Älteste",
-  "tr": "אִיח בִּין דִי אֶלְטֶסְטֶה"
+  "tr": "אִישׁ בִּין דִי אֶלְטֶסְטֶה"
  },
  "p_u_youngest": {
   "t": "Ich bin der Jüngste in der Familie",
-  "tr": "אִיח בִּין דֶר יִינְגְסְטֶה אִין דֶר פַמִילְיֶה"
+  "tr": "אִישׁ בִּין דֶר יִינְגְסְטֶה אִין דֶר פַמִילְיֶה"
  },
  "p_u_youngest_f": {
   "t": "Ich bin die Jüngste in der Familie",
-  "tr": "אִיח בִּין דִי יִינְגְסְטֶה אִין דֶר פַמִילְיֶה"
+  "tr": "אִישׁ בִּין דִי יִינְגְסְטֶה אִין דֶר פַמִילְיֶה"
  },
  "p_u_only_child": {
   "t": "Ich bin Einzelkind",
-  "tr": "אִיח בִּין אַיינְצֶלְקִינְט"
+  "tr": "אִישׁ בִּין אַיינְצֶלְקִינְט"
  },
  "p_u_only_child_f": {
   "t": "Ich bin Einzelkind",
-  "tr": "אִיח בִּין אַיינְצֶלְקִינְט"
+  "tr": "אִישׁ בִּין אַיינְצֶלְקִינְט"
  },
  "p_u_two_brothers_sister": {
   "t": "Ich hab zwei Brüder und eine Schwester",
-  "tr": "אִיח הָאבּ צְוַיי בְּרִידֶר אוּנְט אַיינֶה שְׁוֶסְטֶר"
+  "tr": "אִישׁ הָאבּ צְוַיי בְּרִידֶר אוּנְט אַיינֶה שְׁוֶסְטֶר"
  },
  "p_u_parents_live_haifa": {
   "t": "Meine Eltern wohnen in Haifa",
@@ -1888,11 +1888,11 @@ LH.addItems("de", {
  },
  "p_u_how_you_know_each_other": {
   "t": "Woher kennt ihr euch?",
-  "tr": "ווֹהֵר קֶנְט אִיר אוֹיְח?"
+  "tr": "ווֹהֵר קֶנְט אִיר אוֹיְשׁ?"
  },
  "p_u_how_you_met": {
   "t": "Wie habt ihr euch kennengelernt?",
-  "tr": "וִי הַאבְּט אִיר אוֹיְח קֶנֶנְגֶלֶרְנְט?"
+  "tr": "וִי הַאבְּט אִיר אוֹיְשׁ קֶנֶנְגֶלֶרְנְט?"
  },
  "p_u_were_neighbors": {
   "t": "Wir sind Nachbarn",
@@ -1900,11 +1900,11 @@ LH.addItems("de", {
  },
  "p_u_neighbor_upstairs": {
   "t": "Ich bin der Nachbar von oben",
-  "tr": "אִיח בִּין דֶר נַאחְבַּאר פוֹן אוֹבֶּן"
+  "tr": "אִישׁ בִּין דֶר נַאחְבַּאר פוֹן אוֹבֶּן"
  },
  "p_u_neighbor_upstairs_f": {
   "t": "Ich bin die Nachbarin von oben",
-  "tr": "אִיח בִּין דִי נַאחְבַּארִין פוֹן אוֹבֶּן"
+  "tr": "אִישׁ בִּין דִי נַאחְבַּארִין פוֹן אוֹבֶּן"
  },
  "p_u_new_here_q": {
   "t": "Bist du neu hier?",
@@ -1917,11 +1917,11 @@ LH.addItems("de", {
  },
  "p_u_new_in_neighborhood": {
   "t": "Ich bin neu in der Gegend",
-  "tr": "אִיח בִּין נוֹי אִין דֶר גֵגֶנְט"
+  "tr": "אִישׁ בִּין נוֹי אִין דֶר גֵגֶנְט"
  },
  "p_u_new_in_neighborhood_f": {
   "t": "Ich bin neu in der Gegend",
-  "tr": "אִיח בִּין נוֹי אִין דֶר גֵגֶנְט"
+  "tr": "אִישׁ בִּין נוֹי אִין דֶר גֵגֶנְט"
  },
  "p_u_do_we_know": {
   "t": "Kennen wir uns?",
@@ -1929,7 +1929,7 @@ LH.addItems("de", {
  },
  "p_u_think_we_know": {
   "t": "Ich glaube, wir kennen uns",
-  "tr": "אִיח גְלַאוּבֶּה, וִיר קֶנֶן אוּנְס"
+  "tr": "אִישׁ גְלַאוּבֶּה, וִיר קֶנֶן אוּנְס"
  },
  "p_u_you_look_familiar": {
   "t": "Du kommst mir bekannt vor",
@@ -1958,7 +1958,7 @@ LH.addItems("de", {
  },
  "p_u_saved_your_number": {
   "t": "Ich hab deine Nummer gespeichert",
-  "tr": "אִיח הָאבּ דַיינֶה נוּמֶר גֶשְׁפַּייחֶרְט"
+  "tr": "אִישׁ הָאבּ דַיינֶה נוּמֶר גֶשְׁפַּיישֶׁרְט"
  },
  "p_u_have_instagram": {
   "t": "Hast du Instagram?",
@@ -1982,79 +1982,79 @@ LH.addItems("de", {
  },
  "p_u_love_football": {
   "t": "Ich liebe Fußball",
-  "tr": "אִיח לִיבֶּה פוּסְבַּאל",
+  "tr": "אִישׁ לִיבֶּה פוּסְבַּאל",
   "tip": "der Fußball, עם ß שנשמעת ס. זהה לאישה."
  },
  "p_u_love_football_f": {
   "t": "Ich liebe Fußball",
-  "tr": "אִיח לִיבֶּה פוּסְבַּאל"
+  "tr": "אִישׁ לִיבֶּה פוּסְבַּאל"
  },
  "p_u_love_reading": {
   "t": "Ich lese gern",
-  "tr": "אִיח לֵזֶה גֶרְן"
+  "tr": "אִישׁ לֵזֶה גֶרְן"
  },
  "p_u_love_reading_f": {
   "t": "Ich lese gern",
-  "tr": "אִיח לֵזֶה גֶרְן"
+  "tr": "אִישׁ לֵזֶה גֶרְן"
  },
  "p_u_play_guitar": {
   "t": "Ich spiele Gitarre",
-  "tr": "אִיח שְׁפִּילֶה גִיטַארֶה"
+  "tr": "אִישׁ שְׁפִּילֶה גִיטַארֶה"
  },
  "p_u_play_guitar_f": {
   "t": "Ich spiele Gitarre",
-  "tr": "אִיח שְׁפִּילֶה גִיטַארֶה"
+  "tr": "אִישׁ שְׁפִּילֶה גִיטַארֶה"
  },
  "p_u_run_every_morning": {
   "t": "Ich gehe jeden Morgen joggen",
-  "tr": "אִיח גֵהֶה יֵדֶן מוֹרְגֶן ג'וֹגֶן"
+  "tr": "אִישׁ גֵהֶה יֵדֶן מוֹרְגֶן ג'וֹגֶן"
  },
  "p_u_run_every_morning_f": {
   "t": "Ich gehe jeden Morgen joggen",
-  "tr": "אִיח גֵהֶה יֵדֶן מוֹרְגֶן ג'וֹגֶן"
+  "tr": "אִישׁ גֵהֶה יֵדֶן מוֹרְגֶן ג'וֹגֶן"
  },
  "p_u_which_team": {
   "t": "Für welchen Verein bist du?",
-  "tr": "פִיר וֶלְחֶן פֶרַיין בִּיסְט דוּ?"
+  "tr": "פִיר וֶלְשֶׁן פֶרַיין בִּיסְט דוּ?"
  },
  "p_u_which_team_f": {
   "t": "Für welchen Verein bist du?",
-  "tr": "פִיר וֶלְחֶן פֶרַיין בִּיסְט דוּ?"
+  "tr": "פִיר וֶלְשֶׁן פֶרַיין בִּיסְט דוּ?"
  },
  "p_u_keep_shabbat": {
   "t": "Ich halte den Schabbat",
-  "tr": "אִיח הַאלְטֶה דֶן שַׁאבַּאט"
+  "tr": "אִישׁ הַאלְטֶה דֶן שַׁאבַּאט"
  },
  "p_u_keep_shabbat_f": {
   "t": "Ich halte den Schabbat",
-  "tr": "אִיח הַאלְטֶה דֶן שַׁאבַּאט"
+  "tr": "אִישׁ הַאלְטֶה דֶן שַׁאבַּאט"
  },
  "p_u_religious": {
   "t": "Ich bin religiös",
-  "tr": "אִיח בִּין רֶלִיגְיֶס",
+  "tr": "אִישׁ בִּין רֶלִיגְיֶס",
   "tip": "religiös זהה לגבר ולאישה."
  },
  "p_u_religious_f": {
   "t": "Ich bin religiös",
-  "tr": "אִיח בִּין רֶלִיגְיֶס"
+  "tr": "אִישׁ בִּין רֶלִיגְיֶס"
  },
  "p_u_secular": {
   "t": "Ich bin säkular",
-  "tr": "אִיח בִּין זֶקוּלָאר",
+  "tr": "אִישׁ בִּין זֶקוּלָאר",
   "tip": "בדיבור אומרים גם nicht religiös."
  },
  "p_u_secular_f": {
   "t": "Ich bin säkular",
-  "tr": "אִיח בִּין זֶקוּלָאר"
+  "tr": "אִישׁ בִּין זֶקוּלָאר"
  },
  "p_u_traditional": {
   "t": "Ich bin traditionell",
-  "tr": "אִיח בִּין טְרָאדִיצְיוֹנֶל",
+  "tr": "אִישׁ בִּין טְרָאדִיצְיוֹנֶל",
   "tip": "המושג 'מסורתי' פחות מוכר בגרמניה. אפשר להוסיף: ein bisschen religiös."
  },
  "p_u_traditional_f": {
   "t": "Ich bin traditionell",
-  "tr": "אִיח בִּין טְרָאדִיצְיוֹנֶל"
+  "tr": "אִישׁ בִּין טְרָאדִיצְיוֹנֶל"
  },
  "p_u_have_dog_q": {
   "t": "Hast du einen Hund?",
@@ -2062,11 +2062,11 @@ LH.addItems("de", {
  },
  "p_u_have_cat": {
   "t": "Ich hab eine Katze",
-  "tr": "אִיח הָאבּ אַיינֶה קַאצֶה"
+  "tr": "אִישׁ הָאבּ אַיינֶה קַאצֶה"
  },
  "p_u_have_dog": {
   "t": "Ich hab einen Hund",
-  "tr": "אִיח הָאבּ אַיינֶן הוּנְט"
+  "tr": "אִישׁ הָאבּ אַיינֶן הוּנְט"
  },
  "p_u_how_long_together": {
   "t": "Wie lange seid ihr schon zusammen?",
@@ -2098,28 +2098,28 @@ LH.addItems("de", {
  },
  "p_u_i_know_him": {
   "t": "Ich kenne ihn",
-  "tr": "אִיח קֶנֶה אִין",
+  "tr": "אִישׁ קֶנֶה אִין",
   "tip": "kennen = להכיר אדם, wissen = לדעת עובדה. זהה לאישה."
  },
  "p_u_i_know_him_f": {
   "t": "Ich kenne ihn",
-  "tr": "אִיח קֶנֶה אִין"
+  "tr": "אִישׁ קֶנֶה אִין"
  },
  "p_u_meet_this_dani": {
   "t": "Darf ich vorstellen: Dani",
-  "tr": "דַארְף אִיח פוֹרְשְׁטֶלֶן: דַאנִי"
+  "tr": "דַארְף אִישׁ פוֹרְשְׁטֶלֶן: דַאנִי"
  },
  "p_u_meet_this_dani_f": {
   "t": "Darf ich vorstellen: Dani",
-  "tr": "דַארְף אִיח פוֹרְשְׁטֶלֶן: דַאנִי"
+  "tr": "דַארְף אִישׁ פוֹרְשְׁטֶלֶן: דַאנִי"
  },
  "p_u_meet_this_ruti": {
   "t": "Darf ich vorstellen: Ruti",
-  "tr": "דַארְף אִיח פוֹרְשְׁטֶלֶן: רוּטִי"
+  "tr": "דַארְף אִישׁ פוֹרְשְׁטֶלֶן: רוּטִי"
  },
  "p_u_meet_this_ruti_f": {
   "t": "Darf ich vorstellen: Ruti",
-  "tr": "דַארְף אִיח פוֹרְשְׁטֶלֶן: רוּטִי"
+  "tr": "דַארְף אִישׁ פוֹרְשְׁטֶלֶן: רוּטִי"
  },
  "p_u_childhood_friend": {
   "t": "Er ist ein Freund aus meiner Kindheit",
@@ -2139,19 +2139,19 @@ LH.addItems("de", {
  },
  "p_u_made_aliyah_small": {
   "t": "Wir sind nach Israel gekommen, als ich klein war",
-  "tr": "וִיר זִינְט נָאח אִיסְרָאֶל גֶקוֹמֶן, אַלְס אִיח קְלַיין וָאר"
+  "tr": "וִיר זִינְט נָאח אִיסְרָאֶל גֶקוֹמֶן, אַלְס אִישׁ קְלַיין וָאר"
  },
  "p_u_made_aliyah_small_f": {
   "t": "Wir sind nach Israel gekommen, als ich klein war",
-  "tr": "וִיר זִינְט נָאח אִיסְרָאֶל גֶקוֹמֶן, אַלְס אִיח קְלַיין וָאר"
+  "tr": "וִיר זִינְט נָאח אִיסְרָאֶל גֶקוֹמֶן, אַלְס אִישׁ קְלַיין וָאר"
  },
  "p_u_new_immigrant": {
   "t": "Ich bin neu eingewandert",
-  "tr": "אִיח בִּין נוֹי אַיינְגֶוַאנְדֶרְט"
+  "tr": "אִישׁ בִּין נוֹי אַיינְגֶוַאנְדֶרְט"
  },
  "p_u_new_immigrant_f": {
   "t": "Ich bin neu eingewandert",
-  "tr": "אִיח בִּין נוֹי אַיינְגֶוַאנְדֶרְט"
+  "tr": "אִישׁ בִּין נוֹי אַיינְגֶוַאנְדֶרְט"
  },
  "p_u_understand_hebrew_q": {
   "t": "Verstehst du Hebräisch?",
@@ -2163,7 +2163,7 @@ LH.addItems("de", {
  },
  "p_u_my_hebrew_not_good": {
   "t": "Mein Hebräisch ist nicht so gut",
-  "tr": "מַיין הֶבְּרֶאִישׁ אִיסְט נִיחְט זוֹ גוּט"
+  "tr": "מַיין הֶבְּרֶאִישׁ אִיסְט נִישְׁט זוֹ גוּט"
  },
  "p_u_what_do_at_work": {
   "t": "Was machst du bei der Arbeit?",
@@ -2179,23 +2179,23 @@ LH.addItems("de", {
  },
  "p_u_studied_computers": {
   "t": "Ich hab Informatik studiert",
-  "tr": "אִיח הָאבּ אִינְפוֹרְמָאטִיק שְׁטוּדִירְט"
+  "tr": "אִישׁ הָאבּ אִינְפוֹרְמָאטִיק שְׁטוּדִירְט"
  },
  "p_u_team_manager": {
   "t": "Ich bin Teamleiter",
-  "tr": "אִיח בִּין טִימְלַייטֶר"
+  "tr": "אִישׁ בִּין טִימְלַייטֶר"
  },
  "p_u_team_manager_f": {
   "t": "Ich bin Teamleiterin",
-  "tr": "אִיח בִּין טִימְלַייטֶרִין"
+  "tr": "אִישׁ בִּין טִימְלַייטֶרִין"
  },
  "p_u_part_time": {
   "t": "Ich habe eine halbe Stelle",
-  "tr": "אִיח הָאבֶּה אַיינֶה הַאלְבֶּה שְׁטֶלֶה"
+  "tr": "אִישׁ הָאבֶּה אַיינֶה הַאלְבֶּה שְׁטֶלֶה"
  },
  "p_u_part_time_f": {
   "t": "Ich habe eine halbe Stelle",
-  "tr": "אִיח הָאבֶּה אַיינֶה הַאלְבֶּה שְׁטֶלֶה"
+  "tr": "אִישׁ הָאבֶּה אַיינֶה הַאלְבֶּה שְׁטֶלֶה"
  },
  "p_u_how_long_work_there": {
   "t": "Wie lange arbeitest du schon da?",
@@ -2207,19 +2207,19 @@ LH.addItems("de", {
  },
  "p_u_there_five_years": {
   "t": "Ich bin schon fünf Jahre da",
-  "tr": "אִיח בִּין שׁוֹן פִינְף יָארֶה דָא"
+  "tr": "אִישׁ בִּין שׁוֹן פִינְף יָארֶה דָא"
  },
  "p_u_what_year_study": {
   "t": "In welchem Semester bist du?",
-  "tr": "אִין וֶלְחֶם זֶמֶסְטֶר בִּיסְט דוּ?"
+  "tr": "אִין וֶלְשֶׁם זֶמֶסְטֶר בִּיסְט דוּ?"
  },
  "p_u_what_year_study_f": {
   "t": "In welchem Semester bist du?",
-  "tr": "אִין וֶלְחֶם זֶמֶסְטֶר בִּיסְט דוּ?"
+  "tr": "אִין וֶלְשֶׁם זֶמֶסְטֶר בִּיסְט דוּ?"
  },
  "p_u_second_year": {
   "t": "Ich bin im zweiten Jahr",
-  "tr": "אִיח בִּין אִים צְוַייטֶן יָאר"
+  "tr": "אִישׁ בִּין אִים צְוַייטֶן יָאר"
  },
  "p_u_how_many_siblings": {
   "t": "Wie viele Geschwister hast du?",
@@ -2228,59 +2228,59 @@ LH.addItems("de", {
  },
  "p_u_lived_here_all_life": {
   "t": "Ich wohne schon mein ganzes Leben hier",
-  "tr": "אִיח ווֹנֶה שׁוֹן מַיין גַאנְצֶס לֵבֶּן הִיר"
+  "tr": "אִישׁ ווֹנֶה שׁוֹן מַיין גַאנְצֶס לֵבֶּן הִיר"
  },
  "p_u_lived_here_all_life_f": {
   "t": "Ich wohne schon mein ganzes Leben hier",
-  "tr": "אִיח ווֹנֶה שׁוֹן מַיין גַאנְצֶס לֵבֶּן הִיר"
+  "tr": "אִישׁ ווֹנֶה שׁוֹן מַיין גַאנְצֶס לֵבֶּן הִיר"
  },
  "p_u_love_this_city": {
   "t": "Ich liebe diese Stadt",
-  "tr": "אִיח לִיבֶּה דִיזֶה שְׁטַאט"
+  "tr": "אִישׁ לִיבֶּה דִיזֶה שְׁטַאט"
  },
  "p_u_love_this_city_f": {
   "t": "Ich liebe diese Stadt",
-  "tr": "אִיח לִיבֶּה דִיזֶה שְׁטַאט"
+  "tr": "אִישׁ לִיבֶּה דִיזֶה שְׁטַאט"
  },
  "p_u_live_south": {
   "t": "Ich wohne im Süden",
-  "tr": "אִיח ווֹנֶה אִים זִידֶן"
+  "tr": "אִישׁ ווֹנֶה אִים זִידֶן"
  },
  "p_u_live_south_f": {
   "t": "Ich wohne im Süden",
-  "tr": "אִיח ווֹנֶה אִים זִידֶן"
+  "tr": "אִישׁ ווֹנֶה אִים זִידֶן"
  },
  "p_u_nurse": {
   "t": "Ich bin Pfleger im Krankenhaus",
-  "tr": "אִיח בִּין פְּפְלֵגֶר אִים קְרַאנְקֶנְהַאוּס"
+  "tr": "אִישׁ בִּין פְּפְלֵגֶר אִים קְרַאנְקֶנְהַאוּס"
  },
  "p_u_nurse_f": {
   "t": "Ich bin Pflegerin im Krankenhaus",
-  "tr": "אִיח בִּין פְּפְלֵגֶרִין אִים קְרַאנְקֶנְהַאוּס"
+  "tr": "אִישׁ בִּין פְּפְלֵגֶרִין אִים קְרַאנְקֶנְהַאוּס"
  },
  "p_u_waiter": {
   "t": "Ich bin Kellner",
-  "tr": "אִיח בִּין קֶלְנֶר"
+  "tr": "אִישׁ בִּין קֶלְנֶר"
  },
  "p_u_waiter_f": {
   "t": "Ich bin Kellnerin",
-  "tr": "אִיח בִּין קֶלְנֶרִין"
+  "tr": "אִישׁ בִּין קֶלְנֶרִין"
  },
  "p_u_soldier": {
   "t": "Ich bin Soldat",
-  "tr": "אִיח בִּין זוֹלְדָאט"
+  "tr": "אִישׁ בִּין זוֹלְדָאט"
  },
  "p_u_soldier_f": {
   "t": "Ich bin Soldatin",
-  "tr": "אִיח בִּין זוֹלְדָאטִין"
+  "tr": "אִישׁ בִּין זוֹלְדָאטִין"
  },
  "p_u_live_with_partner": {
   "t": "Ich wohne mit meiner Freundin zusammen",
-  "tr": "אִיח ווֹנֶה מִיט מַיינֶר פְרוֹינְדִין צוּזַאמֶן"
+  "tr": "אִישׁ ווֹנֶה מִיט מַיינֶר פְרוֹינְדִין צוּזַאמֶן"
  },
  "p_u_live_with_partner_f": {
   "t": "Ich wohne mit meinem Freund zusammen",
-  "tr": "אִיח ווֹנֶה מִיט מַיינֶם פְרוֹינְט צוּזַאמֶן"
+  "tr": "אִישׁ ווֹנֶה מִיט מַיינֶם פְרוֹינְט צוּזַאמֶן"
  },
  "p_u_studied_together": {
   "t": "Wir haben zusammen studiert",
@@ -2304,7 +2304,7 @@ LH.addItems("de", {
  },
  "p_u_family_in_america": {
   "t": "Ich hab Verwandte in Amerika",
-  "tr": "אִיח הָאבּ פֶרְוַאנְדְטֶה אִין אָמֵרִיקָה",
+  "tr": "אִישׁ הָאבּ פֶרְוַאנְדְטֶה אִין אָמֵרִיקָה",
   "tip": "die Verwandten = קרובי משפחה. W = ו, V = פ."
  },
  "p_u_whats_your_profession": {
@@ -2321,19 +2321,19 @@ LH.addItems("de", {
  },
  "p_u_love_drawing": {
   "t": "Ich zeichne gern",
-  "tr": "אִיח צַייחְנֶה גֶרְן"
+  "tr": "אִישׁ צַיישְׁנֶה גֶרְן"
  },
  "p_u_love_drawing_f": {
   "t": "Ich zeichne gern",
-  "tr": "אִיח צַייחְנֶה גֶרְן"
+  "tr": "אִישׁ צַיישְׁנֶה גֶרְן"
  },
  "p_u_love_dancing": {
   "t": "Ich tanze gern",
-  "tr": "אִיח טַאנְצֶה גֶרְן"
+  "tr": "אִישׁ טַאנְצֶה גֶרְן"
  },
  "p_u_love_dancing_f": {
   "t": "Ich tanze gern",
-  "tr": "אִיח טַאנְצֶה גֶרְן"
+  "tr": "אִישׁ טַאנְצֶה גֶרְן"
  },
  "p_u_do_you_smoke": {
   "t": "Rauchst du?",
@@ -2345,11 +2345,11 @@ LH.addItems("de", {
  },
  "p_u_dont_eat_meat": {
   "t": "Ich esse kein Fleisch",
-  "tr": "אִיח אֶסֶה קַיין פְלַיישׁ"
+  "tr": "אִישׁ אֶסֶה קַיין פְלַיישׁ"
  },
  "p_u_dont_eat_meat_f": {
   "t": "Ich esse kein Fleisch",
-  "tr": "אִיח אֶסֶה קַיין פְלַיישׁ"
+  "tr": "אִישׁ אֶסֶה קַיין פְלַיישׁ"
  },
  "p_u_whats_up_with_you": {
   "t": "Und wie läuft's bei dir?",
@@ -2444,7 +2444,7 @@ LH.addItems("de", {
  },
  "p_u_how_was_interview": {
   "t": "Wie war das Vorstellungsgespräch?",
-  "tr": "וִי וָאר דַאס פוֹרְשְׁטֶלוּנְגְסְגֶשְׁפְּרֶח?"
+  "tr": "וִי וָאר דַאס פוֹרְשְׁטֶלוּנְגְסְגֶשְׁפְּרֶשׁ?"
  },
  "p_u_how_was_abroad": {
   "t": "Wie war's im Ausland?",
@@ -2452,16 +2452,16 @@ LH.addItems("de", {
  },
  "p_u_good_to_see_you": {
   "t": "Freut mich, dich zu sehen",
-  "tr": "פְרוֹיט מִיח, דִיח צוּ זֵהֶן"
+  "tr": "פְרוֹיט מִישׁ, דִישׁ צוּ זֵהֶן"
  },
  "p_u_missed_you": {
   "t": "Ich hab dich vermisst",
-  "tr": "אִיח הָאבּ דִיח פֶרְמִיסְט",
+  "tr": "אִישׁ הָאבּ דִישׁ פֶרְמִיסְט",
   "tip": "vermissen = להתגעגע. זהה לגבר ולאישה."
  },
  "p_u_missed_you_f": {
   "t": "Ich hab dich vermisst",
-  "tr": "אִיח הָאבּ דִיח פֶרְמִיסְט"
+  "tr": "אִישׁ הָאבּ דִישׁ פֶרְמִיסְט"
  },
  "p_u_where_disappeared": {
   "t": "Wo warst du denn so lange?",
@@ -2487,19 +2487,19 @@ LH.addItems("de", {
  },
  "p_u_come_in_feel_home": {
   "t": "Komm rein, fühl dich wie zu Hause",
-  "tr": "קוֹם רַיין, פִיל דִיח וִי צוּ הַאוּזֶה"
+  "tr": "קוֹם רַיין, פִיל דִישׁ וִי צוּ הַאוּזֶה"
  },
  "p_u_come_in_feel_home_f": {
   "t": "Komm rein, fühl dich wie zu Hause",
-  "tr": "קוֹם רַיין, פִיל דִיח וִי צוּ הַאוּזֶה"
+  "tr": "קוֹם רַיין, פִיל דִישׁ וִי צוּ הַאוּזֶה"
  },
  "p_u_sit_sit": {
   "t": "Setz dich, setz dich",
-  "tr": "זֶץ דִיח, זֶץ דִיח"
+  "tr": "זֶץ דִישׁ, זֶץ דִישׁ"
  },
  "p_u_sit_sit_f": {
   "t": "Setz dich, setz dich",
-  "tr": "זֶץ דִיח, זֶץ דִיח"
+  "tr": "זֶץ דִישׁ, זֶץ דִישׁ"
  },
  "p_u_hello_phone": {
   "t": "Ja, hallo?",
@@ -2512,15 +2512,15 @@ LH.addItems("de", {
  },
  "p_u_who_is_speaking": {
   "t": "Wer spricht da?",
-  "tr": "וֵר שְׁפְּרִיחְט דָא?"
+  "tr": "וֵר שְׁפְּרִישְׁט דָא?"
  },
  "p_u_you_hear_me": {
   "t": "Hörst du mich?",
-  "tr": "הֶרְסְט דוּ מִיח?"
+  "tr": "הֶרְסְט דוּ מִישׁ?"
  },
  "p_u_you_hear_me_f": {
   "t": "Hörst du mich?",
-  "tr": "הֶרְסְט דוּ מִיח?"
+  "tr": "הֶרְסְט דוּ מִישׁ?"
  },
  "p_u_sorry_you_called": {
   "t": "Sorry, hast du angerufen?",
@@ -2528,11 +2528,11 @@ LH.addItems("de", {
  },
  "p_u_ok_hanging_up": {
   "t": "Okay, ich leg auf",
-  "tr": "אוֹקֵיי, אִיח לֵג אַאוּף"
+  "tr": "אוֹקֵיי, אִישׁ לֵג אַאוּף"
  },
  "p_u_ok_hanging_up_f": {
   "t": "Okay, ich leg auf",
-  "tr": "אוֹקֵיי, אִיח לֵג אַאוּף"
+  "tr": "אוֹקֵיי, אִישׁ לֵג אַאוּף"
  },
  "p_u_bye_talk": {
   "t": "Tschüss, wir hören uns",
@@ -2545,28 +2545,28 @@ LH.addItems("de", {
  },
  "p_u_yalla_moving": {
   "t": "Also, ich bin dann mal weg",
-  "tr": "אַלְזוֹ, אִיח בִּין דַאן מָאל וֶג"
+  "tr": "אַלְזוֹ, אִישׁ בִּין דַאן מָאל וֶג"
  },
  "p_u_yalla_moving_f": {
   "t": "Also, ich bin dann mal weg",
-  "tr": "אַלְזוֹ, אִיח בִּין דַאן מָאל וֶג"
+  "tr": "אַלְזוֹ, אִישׁ בִּין דַאן מָאל וֶג"
  },
  "p_u_have_to_move": {
   "t": "Ich muss jetzt los",
-  "tr": "אִיח מוּס יֶצְט לוֹס",
+  "tr": "אִישׁ מוּס יֶצְט לוֹס",
   "tip": "los müssen = חייב לזוז, בלי פועל נוסף. jetzt = עכשיו. זהה לאישה."
  },
  "p_u_have_to_move_f": {
   "t": "Ich muss jetzt los",
-  "tr": "אִיח מוּס יֶצְט לוֹס"
+  "tr": "אִישׁ מוּס יֶצְט לוֹס"
  },
  "p_u_ok_im_going": {
   "t": "Gut, ich geh dann",
-  "tr": "גוּט, אִיח גֵה דַאן"
+  "tr": "גוּט, אִישׁ גֵה דַאן"
  },
  "p_u_ok_im_going_f": {
   "t": "Gut, ich geh dann",
-  "tr": "גוּט, אִיח גֵה דַאן"
+  "tr": "גוּט, אִישׁ גֵה דַאן"
  },
  "p_u_bye_thanks_everything": {
   "t": "Tschüss, danke für alles",
@@ -2578,11 +2578,11 @@ LH.addItems("de", {
  },
  "p_u_was_really_nice": {
   "t": "Es war echt schön",
-  "tr": "אֶס וָאר אֶחְט שֶׁן"
+  "tr": "אֶס וָאר אֶשְׁט שֶׁן"
  },
  "p_u_enjoyed_a_lot": {
   "t": "Ich hab's sehr genossen",
-  "tr": "אִיח הָאבְּס זֵיר גֶנוֹסֶן",
+  "tr": "אִישׁ הָאבְּס זֵיר גֶנוֹסֶן",
   "tip": "genießen = ליהנות. זהה לאישה."
  },
  "p_u_come_again": {
@@ -2604,11 +2604,11 @@ LH.addItems("de", {
  },
  "p_u_keep_in_touch": {
   "t": "Melde dich mal!",
-  "tr": "מֶלְדֶה דִיח מָאל!"
+  "tr": "מֶלְדֶה דִישׁ מָאל!"
  },
  "p_u_keep_in_touch_f": {
   "t": "Melde dich mal!",
-  "tr": "מֶלְדֶה דִיח מָאל!"
+  "tr": "מֶלְדֶה דִישׁ מָאל!"
  },
  "p_u_let_know_arrived": {
   "t": "Sag Bescheid, wenn du angekommen bist",
@@ -2620,19 +2620,19 @@ LH.addItems("de", {
  },
  "p_u_text_when_home": {
   "t": "Schick mir eine Nachricht, wenn du zu Hause bist",
-  "tr": "שִׁיק מִיר אַיינֶה נָאחְרִיחְט, וֶן דוּ צוּ הַאוּזֶה בִּיסְט"
+  "tr": "שִׁיק מִיר אַיינֶה נָאחְרִישְׁט, וֶן דוּ צוּ הַאוּזֶה בִּיסְט"
  },
  "p_u_text_when_home_f": {
   "t": "Schick mir eine Nachricht, wenn du zu Hause bist",
-  "tr": "שִׁיק מִיר אַיינֶה נָאחְרִיחְט, וֶן דוּ צוּ הַאוּזֶה בִּיסְט"
+  "tr": "שִׁיק מִיר אַיינֶה נָאחְרִישְׁט, וֶן דוּ צוּ הַאוּזֶה בִּיסְט"
  },
  "p_u_drive_safe": {
   "t": "Fahr schön vorsichtig",
-  "tr": "פָאר שֶׁן פוֹרְזִיחְטִיח"
+  "tr": "פָאר שֶׁן פוֹרְזִישְׁטִישׁ"
  },
  "p_u_drive_safe_f": {
   "t": "Fahr schön vorsichtig",
-  "tr": "פָאר שֶׁן פוֹרְזִיחְטִיח"
+  "tr": "פָאר שֶׁן פוֹרְזִישְׁטִישׁ"
  },
  "p_u_kisses_all": {
   "t": "Küsse an alle",
@@ -2678,7 +2678,7 @@ LH.addItems("de", {
  },
  "p_u_easy_fast": {
   "t": "Leichtes Fasten!",
-  "tr": "לַייחְטֶס פַאסְטֶן!"
+  "tr": "לַיישְׁטֶס פַאסְטֶן!"
  },
  "p_u_moadim": {
   "t": "Schöne Feiertage!",
@@ -2690,7 +2690,7 @@ LH.addItems("de", {
  },
  "p_u_congrats_baby": {
   "t": "Herzlichen Glückwunsch zum Baby!",
-  "tr": "הֶרְצְלִיחֶן גְלִיקְווּנְשׁ צוּם בֵּייבִּי!"
+  "tr": "הֶרְצְלִישֶׁן גְלִיקְווּנְשׁ צוּם בֵּייבִּי!"
  },
  "p_u_congrats_apartment": {
   "t": "Glückwunsch zur neuen Wohnung!",
@@ -2716,7 +2716,7 @@ LH.addItems("de", {
  },
  "p_u_good_news": {
   "t": "Auf gute Nachrichten!",
-  "tr": "אַאוּף גוּטֶה נַאחְרִיחְטֶן!"
+  "tr": "אַאוּף גוּטֶה נַאחְרִישְׁטֶן!"
  },
  "p_u_good_luck_new_job": {
   "t": "Viel Erfolg im neuen Job!",
@@ -2810,7 +2810,7 @@ LH.addItems("de", {
  },
  "p_u_not_great": {
   "t": "Nicht so toll",
-  "tr": "נִיחְט זוֹ טוֹל"
+  "tr": "נִישְׁט זוֹ טוֹל"
  },
  "p_u_could_be_better": {
   "t": "Könnte besser sein",
@@ -2830,7 +2830,7 @@ LH.addItems("de", {
  },
  "p_u_nothing_special": {
   "t": "Nichts Besonderes",
-  "tr": "נִיחְטְס בֶּזוֹנְדֶרֶס"
+  "tr": "נִישְׁטְס בֶּזוֹנְדֶרֶס"
  },
  "p_u_see_you_shabbat": {
   "t": "Wir sehen uns am Schabbat",
@@ -2862,15 +2862,15 @@ LH.addItems("de", {
  },
  "p_u_glad_to_hear": {
   "t": "Das freut mich zu hören",
-  "tr": "דַאס פְרוֹיְט מִיח צוּ הֶרֶן"
+  "tr": "דַאס פְרוֹיְט מִישׁ צוּ הֶרֶן"
  },
  "p_u_glad_to_hear_f": {
   "t": "Das freut mich zu hören",
-  "tr": "דַאס פְרוֹיְט מִיח צוּ הֶרֶן"
+  "tr": "דַאס פְרוֹיְט מִישׁ צוּ הֶרֶן"
  },
  "p_u_nice_to_meet_too": {
   "t": "Freut mich auch",
-  "tr": "פְרוֹיְט מִיח אַאוּח"
+  "tr": "פְרוֹיְט מִישׁ אַאוּח"
  },
  "p_u_you_too": {
   "t": "Dir auch",
@@ -2878,23 +2878,23 @@ LH.addItems("de", {
  },
  "p_u_good_evening_how_all": {
   "t": "Guten Abend, wie geht's euch?",
-  "tr": "גוּטֶן אָבֶּנְט, וִי גֵיטְס אוֹיְח?"
+  "tr": "גוּטֶן אָבֶּנְט, וִי גֵיטְס אוֹיְשׁ?"
  },
  "p_u_how_are_you_all": {
   "t": "Wie geht's euch allen?",
-  "tr": "וִי גֵיטְס אוֹיְח אַלֶן?"
+  "tr": "וִי גֵיטְס אוֹיְשׁ אַלֶן?"
  },
  "p_u_didnt_expect_you": {
   "t": "Mit dir hab ich nicht gerechnet",
-  "tr": "מִיט דִיר הָאבּ אִיח נִיחְט גֶרֶחְנֶט"
+  "tr": "מִיט דִיר הָאבּ אִישׁ נִישְׁט גֶרֶשְׁנֶט"
  },
  "p_u_you_dont_change": {
   "t": "Du veränderst dich nie",
-  "tr": "דוּ פֶרֶנְדֶרְסְט דִיח נִי"
+  "tr": "דוּ פֶרֶנְדֶרְסְט דִישׁ נִי"
  },
  "p_u_you_dont_change_f": {
   "t": "Du veränderst dich nie",
-  "tr": "דוּ פֶרֶנְדֶרְסְט דִיח נִי"
+  "tr": "דוּ פֶרֶנְדֶרְסְט דִישׁ נִי"
  },
  "p_u_you_look_great": {
   "t": "Du siehst toll aus",
@@ -2910,11 +2910,11 @@ LH.addItems("de", {
  },
  "p_u_am_i_disturbing": {
   "t": "Stör ich?",
-  "tr": "שְׁטֶר אִיח?"
+  "tr": "שְׁטֶר אִישׁ?"
  },
  "p_u_am_i_disturbing_f": {
   "t": "Stör ich?",
-  "tr": "שְׁטֶר אִיח?"
+  "tr": "שְׁטֶר אִישׁ?"
  },
  "p_u_good_time_talk": {
   "t": "Passt es gerade zum Reden?",
@@ -2922,23 +2922,23 @@ LH.addItems("de", {
  },
  "p_u_wanted_hear_how": {
   "t": "Ich wollte hören, wie's dir geht",
-  "tr": "אִיח ווֹלְטֶה הֶרֶן, וִיס דִיר גֵיט"
+  "tr": "אִישׁ ווֹלְטֶה הֶרֶן, וִיס דִיר גֵיט"
  },
  "p_u_just_called_hi": {
   "t": "Ich wollte nur kurz Hallo sagen",
-  "tr": "אִיח ווֹלְטֶה נוּר קוּרְץ הַאלוֹ זָאגֶן"
+  "tr": "אִישׁ ווֹלְטֶה נוּר קוּרְץ הַאלוֹ זָאגֶן"
  },
  "p_u_just_say_goodnight": {
   "t": "Ich wollte nur Gute Nacht sagen",
-  "tr": "אִיח ווֹלְטֶה נוּר גוּטֶה נַאחְט זָאגֶן"
+  "tr": "אִישׁ ווֹלְטֶה נוּר גוּטֶה נַאחְט זָאגֶן"
  },
  "p_u_sending_hug": {
   "t": "Ich schick dir eine Umarmung",
-  "tr": "אִיח שִׁיק דִיר אַיינֶה אוּמְאַרְמוּנְג"
+  "tr": "אִישׁ שִׁיק דִיר אַיינֶה אוּמְאַרְמוּנְג"
  },
  "p_u_sending_hug_f": {
   "t": "Ich schick dir eine Umarmung",
-  "tr": "אִיח שִׁיק דִיר אַיינֶה אוּמְאַרְמוּנְג"
+  "tr": "אִישׁ שִׁיק דִיר אַיינֶה אוּמְאַרְמוּנְג"
  },
  "p_u_whats_up_bro": {
   "t": "Was geht, Alter?",
@@ -2954,7 +2954,7 @@ LH.addItems("de", {
  },
  "p_u_havent_seen_ages": {
   "t": "Ich hab dich ewig nicht gesehen!",
-  "tr": "אִיח הַאבּ דִּיח אֵיוִיח נִיחְט גֶזֵהֶן!"
+  "tr": "אִישׁ הַאבּ דִּישׁ אֵיוִישׁ נִישְׁט גֶזֵהֶן!"
  },
  "p_u_leaving_already_q": {
   "t": "Was, du gehst schon?",

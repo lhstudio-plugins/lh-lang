@@ -2,7 +2,7 @@
 LH.addItems("de", {
  "sz_a_talk_glad_you_came": {
   "t": "Ich freue mich, dass du trotz des Regens kommen konntest.",
-  "tr": "אִיח פְרוֹיֶה מִיח, דָאס דוּ טְרוֹץ דֶס רֶגֶנְס קוֹמֶן קוֹנְטֶסְט",
+  "tr": "אִישׁ פְרוֹיֶה מִישׁ, דָאס דוּ טְרוֹץ דֶס רֶגֶנְס קוֹמֶן קוֹנְטֶסְט",
   "note": "sich freuen = לשמוח. dass שולח את הפעלים לסוף: kommen konntest. trotz + Genitiv: trotz des Regens (בדיבור גם trotz dem Regen)."
  },
  "sz_a_talk_whats_new_since": {
@@ -12,7 +12,7 @@ LH.addItems("de", {
  },
  "sz_a_talk_mind_if_sit": {
   "t": "Stört es dich, wenn ich mich hier neben dich setze?",
-  "tr": "שְׁטֶרְט אֶס דִיח, וֶן אִיח מִיח הִיר נֶבֶּן דִיח זֶצֶה?",
+  "tr": "שְׁטֶרְט אֶס דִישׁ, וֶן אִישׁ מִישׁ הִיר נֶבֶּן דִישׁ זֶצֶה?",
   "note": "Stört es dich, wenn...? = אכפת לך אם. neben + Akkusativ כי יש תנועה (sich setzen). לזר: Stört es Sie, wenn...?"
  },
  "sz_a_talk_repeat_slowly": {
@@ -27,32 +27,32 @@ LH.addItems("de", {
  },
  "sz_a_talk_where_from": {
   "t": "Woher kommst du eigentlich, und wann bist du hierhergekommen?",
-  "tr": "ווֹהֶר קוֹמְסְט דוּ אַייגֶנְטְלִיח, אוּנְט וָאן בִּיסְט דוּ הִירְהֶרְגֶקוֹמֶן?",
+  "tr": "ווֹהֶר קוֹמְסְט דוּ אַייגֶנְטְלִישׁ, אוּנְט וָאן בִּיסְט דוּ הִירְהֶרְגֶקוֹמֶן?",
   "note": "Woher kommst du? = מאיפה אתה. kommen בעבר עם sein: bist ... gekommen. eigentlich = 'בעצם', מרכך את השאלה."
  },
  "sz_a_talk_what_do_living": {
   "t": "Was machst du beruflich, wenn ich fragen darf?",
-  "tr": "וָאס מָאחְסְט דוּ בֶּרוּפְלִיח, וֶן אִיח פְרָאגֶן דָארְף?",
+  "tr": "וָאס מָאחְסְט דוּ בֶּרוּפְלִישׁ, וֶן אִישׁ פְרָאגֶן דָארְף?",
   "note": "Was machst du beruflich? = הדרך הטבעית לשאול על עבודה. dürfen = מותר, ואחרי wenn הוא בסוף: darf. לזר: Was machen Sie beruflich?"
  },
  "sz_a_talk_join_dinner": {
   "t": "Möchtest du heute Abend mit uns essen?",
-  "tr": "מֶחְטֶסְט דוּ הוֹיטֶה אָבֶּנְט מִיט אוּנְס אֶסֶן?",
+  "tr": "מֶשְׁטֶסְט דוּ הוֹיטֶה אָבֶּנְט מִיט אוּנְס אֶסֶן?",
   "note": "möchtest = היית רוצה, מנומס יותר מ-willst. heute Abend = הערב. mit + Dativ: mit uns. המקור essen בסוף."
  },
  "sz_a_talk_sorry_interrupt": {
   "t": "Entschuldige, dass ich störe, aber ich hab eine kleine Frage.",
-  "tr": "אֶנְטְשׁוּלְדִיגֶה, דָאס אִיח שְׁטֶרֶה, אָבֶּר אִיח הָאבּ אַיינֶה קְלַיינֶה פְרָאגֶה",
+  "tr": "אֶנְטְשׁוּלְדִיגֶה, דָאס אִישׁ שְׁטֶרֶה, אָבֶּר אִישׁ הָאבּ אַיינֶה קְלַיינֶה פְרָאגֶה",
   "note": "Entschuldige לחבר, Entschuldigen Sie לזר. dass שולח את störe לסוף. ich hab = ich habe בדיבור."
  },
  "sz_a_talk_nice_talking": {
   "t": "Es war echt schön, mit dir zu reden. Bis bald!",
-  "tr": "אֶס וָאר אֶחְט שֶׁן, מִיט דִיר צוּ רֶדֶן. בִּיס בָּאלְט!",
+  "tr": "אֶס וָאר אֶשְׁט שֶׁן, מִיט דִיר צוּ רֶדֶן. בִּיס בָּאלְט!",
   "note": "es war schön, ... zu reden: אחרי תואר בא zu + מקור בסוף. echt = ממש, בדיבור. Bis bald = נתראה בקרוב."
  },
  "sz_a_talk_message_arrive": {
   "t": "Schreib mir eine Nachricht, wenn du zu Hause bist.",
-  "tr": "שְׁרַייבּ מִיר אַיינֶה נָאחְרִיחְט, וֶן דוּ צוּ הָאוּזֶה בִּיסְט",
+  "tr": "שְׁרַייבּ מִיר אַיינֶה נָאחְרִישְׁט, וֶן דוּ צוּ הָאוּזֶה בִּיסְט",
   "note": "ציווי ל-du בלי -st: schreib. zu Hause = בבית, nach Hause = הביתה. גרמני אומר 'כשאתה בבית', לא 'כשאתה מגיע'."
  },
  "sz_a_talk_give_number": {
@@ -62,27 +62,27 @@ LH.addItems("de", {
  },
  "sz_a_talk_speak_little": {
   "t": "Ich spreche nur ein bisschen Deutsch, aber ich lerne jeden Tag.",
-  "tr": "אִיח שְׁפְּרֶחֶה נוּר אַיין בִּיסְחֶן דוֹיטְשׁ, אָבֶּר אִיח לֶרְנֶה יֶדֶן טָאג",
+  "tr": "אִישׁ שְׁפְּרֶשֶׁה נוּר אַיין בִּיסְחֶן דוֹיטְשׁ, אָבֶּר אִישׁ לֶרְנֶה יֶדֶן טָאג",
   "note": "ein bisschen = קצת. jeden Tag: Akkusativ של זמן, בלי מילת יחס. sprechen משנה תנועה: du sprichst, er spricht. לאישה: אותו משפט בדיוק."
  },
  "sz_a_talk_correct_me": {
   "t": "Bitte korrigier mich, wenn ich Fehler mache.",
-  "tr": "בִּיטֶה קוֹרִיגִיר מִיח, וֶן אִיח פֶלֶר מָאחֶה",
+  "tr": "בִּיטֶה קוֹרִיגִיר מִישׁ, וֶן אִישׁ פֶלֶר מָאחֶה",
   "note": "Fehler machen = לטעות (לעשות טעויות). ציווי ל-du: korrigier. wenn שולח את mache לסוף. לזר: Bitte korrigieren Sie mich."
  },
  "sz_a_talk_did_understand": {
   "t": "Hast du verstanden, was ich gesagt habe, oder soll ich es noch mal erklären?",
-  "tr": "הָאסְט דוּ פֶרְשְׁטָאנְדֶן, וָאס אִיח גֶזָאגְט הָאבֶּה, אוֹדֶר זוֹל אִיח אֶס נוֹח מָאל אֶרְקְלֶרֶן?",
+  "tr": "הָאסְט דוּ פֶרְשְׁטָאנְדֶן, וָאס אִישׁ גֶזָאגְט הָאבֶּה, אוֹדֶר זוֹל אִישׁ אֶס נוֹח מָאל אֶרְקְלֶרֶן?",
   "note": "soll ich...? = שאני...? (הצעה). was ich gesagt habe: הפועל העזר בסוף. verstehen -> verstanden."
  },
  "sz_a_talk_good_question": {
   "t": "Das ist eine gute Frage, darüber muss ich nachdenken.",
-  "tr": "דָאס אִיסְט אַיינֶה גוּטֶה פְרָאגֶה, דָארִיבֶּר מוּס אִיח נָאחְדֶנְקֶן",
+  "tr": "דָאס אִיסְט אַיינֶה גוּטֶה פְרָאגֶה, דָארִיבֶּר מוּס אִישׁ נָאחְדֶנְקֶן",
   "note": "nachdenken über = לחשוב על; darüber = על זה. המשפט מתחיל ב-darüber, אז הפועל במקום שני: muss ich."
  },
  "sz_a_talk_no_idea_ask": {
   "t": "Keine Ahnung, vielleicht solltest du jemand anderen fragen.",
-  "tr": "קַיינֶה אָאנוּנְג, פִילַייחְט זוֹלְטֶסְט דוּ יֶמָאנְד אָנְדֶרֶן פְרָאגֶן",
+  "tr": "קַיינֶה אָאנוּנְג, פִילַיישְׁט זוֹלְטֶסְט דוּ יֶמָאנְד אָנְדֶרֶן פְרָאגֶן",
   "note": "Keine Ahnung = אין לי מושג. solltest = כדאי שתעשה, הצעה עדינה. jemand anderen = Akkusativ, כי שואלים מישהו."
  },
  "sz_a_talk_coffee_next_week": {
@@ -97,7 +97,7 @@ LH.addItems("de", {
  },
  "sz_a_talk_cant_come": {
   "t": "Tut mir leid, ich kann nicht kommen, vielleicht ein anderes Mal.",
-  "tr": "טוּט מִיר לַייט, אִיח קָאן נִיחְט קוֹמֶן, פִילַייחְט אַיין אָנְדֶרֶס מָאל",
+  "tr": "טוּט מִיר לַייט, אִישׁ קָאן נִישְׁט קוֹמֶן, פִילַיישְׁט אַיין אָנְדֶרֶס מָאל",
   "note": "Tut mir leid = אני מצטער (מילולית 'עושה לי צער'). ein anderes Mal = פעם אחרת. kann + מקור בסוף: kommen."
  },
  "sz_a_talk_carry_bags": {
@@ -107,57 +107,57 @@ LH.addItems("de", {
  },
  "sz_a_talk_want_your_view": {
   "t": "Was hältst du davon? Ich will deine Meinung hören.",
-  "tr": "וָאס הֶלְטְסְט דוּ דָאפוֹן? אִיח וִיל דַיינֶה מַיינוּנְג הֶרֶן",
+  "tr": "וָאס הֶלְטְסְט דוּ דָאפוֹן? אִישׁ וִיל דַיינֶה מַיינוּנְג הֶרֶן",
   "note": "Was hältst du davon? = מה אתה חושב על זה. halten von = לחשוב על. die Meinung = דעה. ⚠️ ich will = אני רוצה, לא 'אני ארצה'."
  },
  "sz_a_talk_tell_more": {
   "t": "Erzähl mir mehr, das klingt echt spannend.",
-  "tr": "אֶרְצֶל מִיר מֶר, דָאס קְלִינְגְט אֶחְט שְׁפָּאנֶנְט",
+  "tr": "אֶרְצֶל מִיר מֶר, דָאס קְלִינְגְט אֶשְׁט שְׁפָּאנֶנְט",
   "note": "Erzähl = ספר, ציווי ל-du. klingen = להישמע. spannend = מעניין ומותח; גם interessant נכון."
  },
  "sz_a_talk_cant_believe": {
   "t": "Echt? Ich kann nicht glauben, dass dir das passiert ist.",
-  "tr": "אֶחְט? אִיח קָאן נִיחְט גְלָאוּבֶּן, דָאס דִיר דָאס פָּאסִירְט אִיסְט",
+  "tr": "אֶשְׁט? אִישׁ קָאן נִישְׁט גְלָאוּבֶּן, דָאס דִיר דָאס פָּאסִירְט אִיסְט",
   "note": "passieren בעבר עם sein: ist passiert. dir = לך (Dativ). dass שולח את הפועל לסוף. Echt? = באמת?"
  },
  "sz_a_talk_same_here": {
   "t": "Bei mir ist es genauso, ich verstehe dich total.",
-  "tr": "בַּיי מִיר אִיסְט אֶס גֶנָאוּזוֹ, אִיח פֶרְשְׁטֶהֶה דִיח טוֹטָאל",
+  "tr": "בַּיי מִיר אִיסְט אֶס גֶנָאוּזוֹ, אִישׁ פֶרְשְׁטֶהֶה דִישׁ טוֹטָאל",
   "note": "bei mir = אצלי. genauso = בדיוק ככה. verstehen + Akkusativ: dich. total = לגמרי, בדיבור."
  },
  "sz_a_talk_hope_not_bother": {
   "t": "Ich hoffe, ich störe dich um diese Uhrzeit nicht.",
-  "tr": "אִיח הוֹפֶה, אִיח שְׁטֶרֶה דִיח אוּם דִיזֶה אוּרְצַייט נִיחְט",
+  "tr": "אִישׁ הוֹפֶה, אִישׁ שְׁטֶרֶה דִישׁ אוּם דִיזֶה אוּרְצַייט נִישְׁט",
   "note": "אחרי Ich hoffe אפשר לוותר על dass, ואז סדר רגיל. nicht בא בסוף. um diese Uhrzeit = בשעה כזאת. לזר: störe Sie."
  },
  "sz_a_talk_back_in_minutes": {
   "t": "Ich bin gerade beschäftigt, ich melde mich in ein paar Minuten bei dir.",
-  "tr": "אִיח בִּין גֶרָאדֶה בֶּשֶׁפְטִיחְט, אִיח מֶלְדֶה מִיח אִין אַיין פָּאר מִינוּטֶן בַּיי דִיר",
+  "tr": "אִישׁ בִּין גֶרָאדֶה בֶּשֶׁפְטִיחְט, אִישׁ מֶלְדֶה מִישׁ אִין אַיין פָּאר מִינוּטֶן בַּיי דִיר",
   "note": "sich bei jemandem melden = לחזור אל מישהו (טלפון/הודעה). ein paar = כמה. gerade = עכשיו, באמצע."
  },
  "sz_a_talk_battery_dying": {
   "t": "Mein Akku ist fast leer, also rede ich schnell.",
-  "tr": "מַיין אָקוּ אִיסְט פָאסְט לֶר, אָלְזוֹ רֶדֶה אִיח שְׁנֶל",
+  "tr": "מַיין אָקוּ אִיסְט פָאסְט לֶר, אָלְזוֹ רֶדֶה אִישׁ שְׁנֶל",
   "note": "der Akku = סוללה של טלפון. leer = ריק. אחרי also הפועל לפני הנושא: rede ich. ⚠️ also = אז/לכן, לא 'גם'."
  },
  "sz_a_talk_cant_hear": {
   "t": "Ich höre dich nicht gut, hier ist es total laut.",
-  "tr": "אִיח הֶרֶה דִיח נִיחְט גוּט, הִיר אִיסְט אֶס טוֹטָאל לָאוּט",
+  "tr": "אִישׁ הֶרֶה דִישׁ נִישְׁט גוּט, הִיר אִיסְט אֶס טוֹטָאל לָאוּט",
   "note": "hören + Akkusativ: dich. hier ist es laut = יש פה רעש (מילולית 'פה רועש'). es חובה בגרמנית כנושא."
  },
  "sz_a_talk_wrong_number": {
   "t": "Entschuldigung, ich glaube, ich habe mich verwählt.",
-  "tr": "אֶנְטְשׁוּלְדִיגוּנְג, אִיח גְלָאוּבֶּה, אִיח הָאבֶּה מִיח פֶרְוֶלְט",
+  "tr": "אֶנְטְשׁוּלְדִיגוּנְג, אִישׁ גְלָאוּבֶּה, אִישׁ הָאבֶּה מִישׁ פֶרְוֶלְט",
   "note": "sich verwählen = לחייג למספר הלא נכון, מילה אחת! ver- נותן משמעות של טעות, כמו sich verlaufen (ללכת לאיבוד)."
  },
  "sz_a_talk_introduce_friend": {
   "t": "Ich möchte dir meinen besten Freund vorstellen.",
-  "tr": "אִיח מֶחְטֶה דִיר מַיינֶן בֶּסְטֶן פְרוֹינְט פוֹרְשְׁטֶלֶן",
+  "tr": "אִישׁ מֶשְׁטֶה דִיר מַיינֶן בֶּסְטֶן פְרוֹינְט פוֹרְשְׁטֶלֶן",
   "note": "vorstellen = להכיר/להציג, בסוף. dir (Dativ) = למי, meinen besten Freund (Akkusativ) = את מי. לחברה: meine beste Freundin."
  },
  "sz_a_talk_how_know_each": {
   "t": "Woher kennt ihr euch, von der Arbeit?",
-  "tr": "ווֹהֶר קֶנְט אִיר אוֹיְח, פוֹן דֶר אַרְבַּייט?",
+  "tr": "ווֹהֶר קֶנְט אִיר אוֹיְשׁ, פוֹן דֶר אַרְבַּייט?",
   "note": "ihr = אתם (רבים), euch = אחד את השני. woher kennt ihr euch = מאיפה אתם מכירים. von + Dativ: von der Arbeit."
  },
  "sz_a_talk_how_long_here": {
@@ -172,17 +172,17 @@ LH.addItems("de", {
  },
  "sz_a_talk_birthday_wish": {
   "t": "Alles Gute zum Geburtstag! Ich wünsche dir ein Jahr voller Erfolg.",
-  "tr": "אָלֶס גוּטֶה צוּם גֶבּוּרְטְסְטָאג! אִיח וִינְשֶׁה דִיר אַיין יָאר פוֹלֶר אֶרְפוֹלְג",
+  "tr": "אָלֶס גוּטֶה צוּם גֶבּוּרְטְסְטָאג! אִישׁ וִינְשֶׁה דִיר אַיין יָאר פוֹלֶר אֶרְפוֹלְג",
   "note": "Alles Gute zum Geburtstag = יום הולדת שמח. wünschen + Dativ: dir. voller = מלא ב-, בלי מילת יחס."
  },
  "sz_a_talk_congrats_job": {
   "t": "Herzlichen Glückwunsch zum neuen Job, du hast ihn dir verdient!",
-  "tr": "הֶרְצְלִיחֶן גְלִיקְווּנְשׁ צוּם נוֹיֶן ג'וֹבּ, דוּ הָאסְט אִין דִיר פֶרְדִינְט!",
+  "tr": "הֶרְצְלִישֶׁן גְלִיקְווּנְשׁ צוּם נוֹיֶן ג'וֹבּ, דוּ הָאסְט אִין דִיר פֶרְדִינְט!",
   "note": "Herzlichen Glückwunsch zu... = מזל טוב על. zum = zu dem. sich etwas verdienen = 'מגיע לך': du hast ihn dir verdient."
  },
  "sz_a_talk_hope_feel_better": {
   "t": "Ich habe gehört, dass du krank warst. Ich hoffe, es geht dir besser.",
-  "tr": "אִיח הָאבֶּה גֶהֶרְט, דָאס דוּ קְרָאנְק וָארְסְט. אִיח הוֹפֶה, אֶס גֶהְט דִיר בֶּסֶר",
+  "tr": "אִישׁ הָאבֶּה גֶהֶרְט, דָאס דוּ קְרָאנְק וָארְסְט. אִישׁ הוֹפֶה, אֶס גֶהְט דִיר בֶּסֶר",
   "note": "es geht dir besser = אתה מרגיש יותר טוב (מילולית 'הולך לך'). warst = היית. dass שולח את warst לסוף."
  },
  "sz_a_talk_sorry_hear": {
@@ -197,12 +197,12 @@ LH.addItems("de", {
  },
  "sz_a_talk_bring_something": {
   "t": "Kann ich etwas mitbringen, vielleicht einen Nachtisch oder was zu trinken?",
-  "tr": "קָאן אִיח אֶטְוָאס מִיטְבְּרִינְגֶן, פִילַייחְט אַיינֶן נָאחְטִישׁ אוֹדֶר וָאס צוּ טְרִינְקֶן?",
+  "tr": "קָאן אִישׁ אֶטְוָאס מִיטְבְּרִינְגֶן, פִילַיישְׁט אַיינֶן נָאחְטִישׁ אוֹדֶר וָאס צוּ טְרִינְקֶן?",
   "note": "mitbringen = להביא איתך. der Nachtisch = קינוח, לכן einen. was zu trinken = משהו לשתות."
  },
  "sz_a_talk_feel_at_home": {
   "t": "Fühl dich wie zu Hause, und wenn du was brauchst, sag einfach Bescheid.",
-  "tr": "פִיל דִיח וִי צוּ הָאוּזֶה, אוּנְט וֶן דוּ וָאס בְּרָאוּחְסְט, זָאג אַיינְפָאח בֶּשַׁייט",
+  "tr": "פִיל דִישׁ וִי צוּ הָאוּזֶה, אוּנְט וֶן דוּ וָאס בְּרָאוּחְסְט, זָאג אַיינְפָאח בֶּשַׁייט",
   "note": "Fühl dich wie zu Hause = תרגיש בבית. Bescheid sagen = להגיד/להודיע. einfach = 'רק', מרכך. ציווי ל-du: fühl, sag."
  },
  "sz_a_talk_what_time_good": {
@@ -212,12 +212,12 @@ LH.addItems("de", {
  },
  "sz_a_talk_late_ten_min": {
   "t": "Ich komme zehn Minuten später, fangt ohne mich an.",
-  "tr": "אִיח קוֹמֶה צֶהן מִינוּטֶן שְׁפֶּטֶר, פָאנְגְט אוֹנֶה מִיח אָן",
+  "tr": "אִישׁ קוֹמֶה צֶהן מִינוּטֶן שְׁפֶּטֶר, פָאנְגְט אוֹנֶה מִישׁ אָן",
   "note": "anfangen = להתחיל, מתפרק: fangt ... an. fangt = ציווי ל-ihr (אתם). ohne + Akkusativ: ohne mich."
  },
  "sz_a_talk_wait_entrance": {
   "t": "Warte am Eingang auf mich, ich komme gleich runter.",
-  "tr": "וָארְטֶה אָם אַיינְגָאנְג אוֹף מִיח, אִיח קוֹמֶה גְלַייח רוּנְטֶר",
+  "tr": "וָארְטֶה אָם אַיינְגָאנְג אוֹף מִישׁ, אִישׁ קוֹמֶה גְלַיישׁ רוּנְטֶר",
   "note": "warten auf + Akkusativ = לחכות ל-. am = an dem. gleich = עוד רגע. runterkommen = לרדת, runter בסוף."
  },
  "sz_a_talk_take_your_time": {
@@ -227,7 +227,7 @@ LH.addItems("de", {
  },
  "sz_a_talk_let_me_know": {
   "t": "Sag mir Bescheid, wenn sich deine Pläne ändern.",
-  "tr": "זָאג מִיר בֶּשַׁייט, וֶן זִיח דַיינֶה פְּלֶנֶה אֶנְדֶרְן",
+  "tr": "זָאג מִיר בֶּשַׁייט, וֶן זִישׁ דַיינֶה פְּלֶנֶה אֶנְדֶרְן",
   "note": "sich ändern = להשתנות, עם sich. wenn שולח את ändern לסוף. der Plan, ברבים die Pläne."
  },
  "sz_a_talk_its_settled": {
@@ -242,32 +242,32 @@ LH.addItems("de", {
  },
  "sz_a_talk_long_story": {
   "t": "Das ist eine lange Geschichte, ich erzähle sie dir, wenn wir uns sehen.",
-  "tr": "דָאס אִיסְט אַיינֶה לָאנְגֶה גֶשִׁיחְטֶה, אִיח אֶרְצֶלֶה זִי דִיר, וֶן וִיר אוּנְס זֶהֶן",
+  "tr": "דָאס אִיסְט אַיינֶה לָאנְגֶה גֶשִׁישְׁטֶה, אִישׁ אֶרְצֶלֶה זִי דִיר, וֶן וִיר אוּנְס זֶהֶן",
   "note": "die Geschichte = סיפור (וגם היסטוריה), לכן sie = אותו. wenn = כש-, והפועל בסוף. ההווה משמש לעתיד."
  },
  "sz_a_talk_promise_secret": {
   "t": "Ich verspreche, dass ich es niemandem erzähle.",
-  "tr": "אִיח פֶרְשְׁפְּרֶחֶה, דָאס אִיח אֶס נִימָאנְדֶם אֶרְצֶלֶה",
+  "tr": "אִישׁ פֶרְשְׁפְּרֶשֶׁה, דָאס אִישׁ אֶס נִימָאנְדֶם אֶרְצֶלֶה",
   "note": "niemand = אף אחד; לאף אחד = niemandem (Dativ). אין שלילה כפולה: לא אומרים nicht niemandem. ההווה משמש לעתיד."
  },
  "sz_a_talk_just_joking": {
   "t": "Ich mach nur Spaß, nimm das nicht so ernst.",
-  "tr": "אִיח מָאח נוּר שְׁפָּאס, נִים דָאס נִיחְט זוֹ אֶרְנְסְט",
+  "tr": "אִישׁ מָאח נוּר שְׁפָּאס, נִים דָאס נִישְׁט זוֹ אֶרְנְסְט",
   "note": "Spaß machen = לצחוק/להתבדח. ß = ס. ציווי שלילי = ציווי + nicht: nimm das nicht ernst."
  },
  "sz_a_talk_didnt_mean": {
   "t": "Ich wollte dich nicht beleidigen, entschuldige, falls das so rüberkam.",
-  "tr": "אִיח ווֹלְטֶה דִיח נִיחְט בֶּלַיידִיגֶן, אֶנְטְשׁוּלְדִיגֶה, פָאלְס דָאס זוֹ רִיבֶּרְקָאם",
+  "tr": "אִישׁ ווֹלְטֶה דִישׁ נִישְׁט בֶּלַיידִיגֶן, אֶנְטְשׁוּלְדִיגֶה, פָאלְס דָאס זוֹ רִיבֶּרְקָאם",
   "note": "wollte = רציתי/התכוונתי. beleidigen = להעליב. falls = אם (אולי). rüberkommen = להישמע, בדיבור; אחרי falls הוא מתחבר: rüberkam."
  },
  "sz_a_talk_ask_favor": {
   "t": "Darf ich dich um einen kleinen Gefallen bitten, wenn es dir nichts ausmacht?",
-  "tr": "דָארְף אִיח דִיח אוּם אַיינֶן קְלַיינֶן גֶפָאלֶן בִּיטֶן, וֶן אֶס דִיר נִיחְטְס אָאוּסְמָאחְט?",
+  "tr": "דָארְף אִישׁ דִישׁ אוּם אַיינֶן קְלַיינֶן גֶפָאלֶן בִּיטֶן, וֶן אֶס דִיר נִישְׁטְס אָאוּסְמָאחְט?",
   "note": "jemanden um etwas bitten = לבקש ממישהו משהו. der Gefallen = טובה. es macht mir nichts aus = לא מפריע לי."
  },
  "sz_a_talk_owe_you": {
   "t": "Tausend Dank, dafür schulde ich dir was.",
-  "tr": "טָאוּזֶנְט דָאנְק, דָאפִיר שׁוּלְדֶה אִיח דִיר וָאס",
+  "tr": "טָאוּזֶנְט דָאנְק, דָאפִיר שׁוּלְדֶה אִישׁ דִיר וָאס",
   "note": "Tausend Dank = 'אלף תודות'. schulden + Dativ: dir = אני חייב לך. dafür בהתחלה, אז הפועל לפני ich."
  },
  "sz_a_talk_keep_in_touch": {
@@ -282,7 +282,7 @@ LH.addItems("de", {
  },
  "sz_a_talk_one_more_q": {
   "t": "Nur noch eine Frage, dann lass ich dich in Ruhe.",
-  "tr": "נוּר נוֹח אַיינֶה פְרָאגֶה, דָאן לָאס אִיח דִיח אִין רוּאֶה",
+  "tr": "נוּר נוֹח אַיינֶה פְרָאגֶה, דָאן לָאס אִישׁ דִישׁ אִין רוּאֶה",
   "note": "nur noch = רק עוד. jemanden in Ruhe lassen = לעזוב מישהו בשקט. dann בהתחלה, אז הפועל לפני ich."
  },
  "sz_a_past_moved_last_year": {
@@ -292,17 +292,17 @@ LH.addItems("de", {
  },
  "sz_a_past_woke_late": {
   "t": "Heute Morgen habe ich verschlafen und den Zug verpasst.",
-  "tr": "הוֹיטֶה מוֹרְגֶן הָאבֶּה אִיח פֶרְשְׁלָאפֶן אוּנְט דֶן צוּג פֶרְפָּאסְט",
+  "tr": "הוֹיטֶה מוֹרְגֶן הָאבֶּה אִישׁ פֶרְשְׁלָאפֶן אוּנְט דֶן צוּג פֶרְפָּאסְט",
   "note": "verschlafen = להתעורר מאוחר, מילה אחת! der Zug -> den Zug (Akkusativ). Heute Morgen בהתחלה, אז habe לפני ich."
  },
  "sz_a_past_cooked_friends": {
   "t": "Gestern habe ich ein großes Abendessen für alle meine Freunde gekocht.",
-  "tr": "גֶסְטֶרְן הָאבֶּה אִיח אַיין גְרוֹסֶס אָבֶּנְדֶסֶן פִיר אָלֶה מַיינֶה פְרוֹינְדֶה גֶקוֹחְט",
+  "tr": "גֶסְטֶרְן הָאבֶּה אִישׁ אַיין גְרוֹסֶס אָבֶּנְדֶסֶן פִיר אָלֶה מַיינֶה פְרוֹינְדֶה גֶקוֹחְט",
   "note": "Perfekt: habe ... gekocht, ge- + t, והחלק השני בסוף. für + Akkusativ. das Abendessen, לכן ein großes."
  },
  "sz_a_past_read_book_day": {
   "t": "Am Wochenende habe ich ein ganzes Buch an einem Tag gelesen.",
-  "tr": "אָם ווֹחֶנֶנְדֶה הָאבֶּה אִיח אַיין גָאנְצֶס בּוּח אָן אַיינֶם טָאג גֶלֶזֶן",
+  "tr": "אָם ווֹחֶנֶנְדֶה הָאבֶּה אִישׁ אַיין גָאנְצֶס בּוּח אָן אַיינֶם טָאג גֶלֶזֶן",
   "note": "lesen -> gelesen. an einem Tag = ביום אחד (an + Dativ לימים). am Wochenende = בסוף השבוע."
  },
  "sz_a_past_walked_beach": {
@@ -312,77 +312,77 @@ LH.addItems("de", {
  },
  "sz_a_past_called_mom": {
   "t": "Gestern Abend habe ich eine Stunde mit meiner Mutter telefoniert.",
-  "tr": "גֶסְטֶרְן אָבֶּנְט הָאבֶּה אִיח אַיינֶה שְׁטוּנְדֶה מִיט מַיינֶר מוּטֶר טֶלֶפוֹנִירְט",
+  "tr": "גֶסְטֶרְן אָבֶּנְט הָאבֶּה אִישׁ אַיינֶה שְׁטוּנְדֶה מִיט מַיינֶר מוּטֶר טֶלֶפוֹנִירְט",
   "note": "telefonieren = לדבר בטלפון. פעלים ב-ieren בלי ge-: telefoniert. mit + Dativ: mit meiner Mutter."
  },
  "sz_a_past_studied_night": {
   "t": "Ich habe die ganze Nacht gelernt, weil ich eine wichtige Prüfung hatte.",
-  "tr": "אִיח הָאבֶּה דִי גָאנְצֶה נָאחְט גֶלֶרְנְט, וַייל אִיח אַיינֶה וִיחְטִיגֶה פְּרִיפוּנְג הָאטֶה",
+  "tr": "אִישׁ הָאבֶּה דִי גָאנְצֶה נָאחְט גֶלֶרְנְט, וַייל אִישׁ אַיינֶה וִישְׁטִיגֶה פְּרִיפוּנְג הָאטֶה",
   "note": "weil = כי, ושולח את הפועל לסוף: hatte. hatte = היה לי, נפוץ גם בדיבור. die Prüfung = מבחן."
  },
  "sz_a_past_painted_room": {
   "t": "In den Ferien haben wir das Schlafzimmer blau gestrichen.",
-  "tr": "אִין דֶן פֶרְיֶן הָאבֶּן וִיר דָאס שְׁלָאפְצִימֶר בְּלָאוּ גֶשְׁטְרִיחֶן",
+  "tr": "אִין דֶן פֶרְיֶן הָאבֶּן וִיר דָאס שְׁלָאפְצִימֶר בְּלָאוּ גֶשְׁטְרִישֶׁן",
   "note": "streichen = לצבוע קיר, gestrichen; malen = לצייר. die Ferien תמיד ברבים. הצבע בלי מילת יחס: blau streichen."
  },
  "sz_a_past_broke_glass": {
   "t": "Beim Abwaschen habe ich aus Versehen ein Glas zerbrochen.",
-  "tr": "בַּיים אָבְּוָאשֶׁן הָאבֶּה אִיח אָאוּס פֶרְזֶהֶן אַיין גְלָאס צֶרְבְּרוֹחֶן",
+  "tr": "בַּיים אָבְּוָאשֶׁן הָאבֶּה אִישׁ אָאוּס פֶרְזֶהֶן אַיין גְלָאס צֶרְבְּרוֹחֶן",
   "note": "aus Versehen = בטעות. beim + פועל כשם עצם = בזמן ש-: beim Abwaschen. zerbrechen -> zerbrochen, בלי ge-."
  },
  "sz_a_past_ran_five_km": {
   "t": "Heute früh bin ich fünf Kilometer im Park gelaufen.",
-  "tr": "הוֹיטֶה פְרִי בִּין אִיח פִינְף קִילוֹמֶטֶר אִים פָּארְק גֶלָאוּפֶן",
+  "tr": "הוֹיטֶה פְרִי בִּין אִישׁ פִינְף קִילוֹמֶטֶר אִים פָּארְק גֶלָאוּפֶן",
   "note": "laufen = לרוץ, עם sein: bin gelaufen. heute früh = הבוקר. אחרי מספר Kilometer לא משתנה."
  },
  "sz_a_past_saw_concert": {
   "t": "Letzte Woche war ich mit Freunden auf einem tollen Konzert.",
-  "tr": "לֶצְטֶה ווֹחֶה וָאר אִיח מִיט פְרוֹינְדֶן אוֹף אַיינֶם טוֹלֶן קוֹנְצֶרְט",
+  "tr": "לֶצְטֶה ווֹחֶה וָאר אִישׁ מִיט פְרוֹינְדֶן אוֹף אַיינֶם טוֹלֶן קוֹנְצֶרְט",
   "note": "war = הייתי; sein בעבר בדרך כלל war. auf einem Konzert = בהופעה. mit Freunden: Dativ ברבים מוסיף -n."
  },
  "sz_a_past_grew_up_town": {
   "t": "Ich bin in einer kleinen, ruhigen Stadt in der Nähe der Berge aufgewachsen.",
-  "tr": "אִיח בִּין אִין אַיינֶר קְלַיינֶן, רוּאִיגֶן שְׁטָאט אִין דֶר נֶהֶה דֶר בֶּרְגֶה אָאוּפְגֶוָאקְסֶן",
+  "tr": "אִישׁ בִּין אִין אַיינֶר קְלַיינֶן, רוּאִיגֶן שְׁטָאט אִין דֶר נֶהֶה דֶר בֶּרְגֶה אָאוּפְגֶוָאקְסֶן",
   "note": "aufwachsen = לגדול, ge נכנס באמצע: aufgewachsen, עם sein. in der Nähe der Berge = ליד ההרים (Genitiv)."
  },
  "sz_a_past_lived_abroad": {
   "t": "Ich habe mal zwei Jahre im Ausland gewohnt, wegen der Arbeit.",
-  "tr": "אִיח הָאבֶּה מָאל צְוַויי יָארֶה אִים אָאוּסְלָאנְט גֶווֹנְט, וֶגֶן דֶר אַרְבַּייט",
+  "tr": "אִישׁ הָאבֶּה מָאל צְוַויי יָארֶה אִים אָאוּסְלָאנְט גֶווֹנְט, וֶגֶן דֶר אַרְבַּייט",
   "note": "mal = פעם (בעבר). im Ausland = בחו״ל. wegen = בגלל: wegen der Arbeit. wohnen -> gewohnt."
  },
  "sz_a_past_learned_drive": {
   "t": "Ich habe Autofahren gelernt, als ich achtzehn war.",
-  "tr": "אִיח הָאבֶּה אָאוּטוֹפָארֶן גֶלֶרְנְט, אָלְס אִיח אָחְטְצֶהן וָאר",
+  "tr": "אִישׁ הָאבֶּה אָאוּטוֹפָארֶן גֶלֶרְנְט, אָלְס אִישׁ אָחְטְצֶהן וָאר",
   "note": "als = כש- לאירוע אחד בעבר (לא wenn), ושולח את war לסוף. Autofahren = נהיגה, שם עצם. לאישה: אותו משפט."
  },
  "sz_a_past_neighbors_party": {
   "t": "Ich habe überhaupt nicht geschlafen, weil die Nachbarn eine Party gemacht haben.",
-  "tr": "אִיח הָאבֶּה אִיבֶּרְהָאוּפְּט נִיחְט גֶשְׁלָאפֶן, וַייל דִי נָאחְבָּארְן אַיינֶה פָּארְטִי גֶמָאחְט הָאבֶּן",
+  "tr": "אִישׁ הָאבֶּה אִיבֶּרְהָאוּפְּט נִישְׁט גֶשְׁלָאפֶן, וַייל דִי נָאחְבָּארְן אַיינֶה פָּארְטִי גֶמָאחְט הָאבֶּן",
   "note": "überhaupt nicht = בכלל לא. אחרי weil הפועל העזר אחרון: gemacht haben. der Nachbar, ברבים die Nachbarn."
  },
  "sz_a_past_waited_hour": {
   "t": "Ich habe fast eine Stunde vor dem Kino auf dich gewartet.",
-  "tr": "אִיח הָאבֶּה פָאסְט אַיינֶה שְׁטוּנְדֶה פוֹר דֶם קִינוֹ אוֹף דִיח גֶוָארְטֶט",
+  "tr": "אִישׁ הָאבֶּה פָאסְט אַיינֶה שְׁטוּנְדֶה פוֹר דֶם קִינוֹ אוֹף דִישׁ גֶוָארְטֶט",
   "note": "warten auf + Akkusativ: auf dich. vor dem Kino = ליד/מול הקולנוע (vor + Dativ). fast = כמעט."
  },
  "sz_a_past_found_wallet": {
   "t": "Ich habe auf der Straße einen Geldbeutel gefunden und ihn zur Polizei gebracht.",
-  "tr": "אִיח הָאבֶּה אוֹף דֶר שְׁטְרָאסֶה אַיינֶן גֶלְטְבּוֹיטֶל גֶפוּנְדֶן אוּנְט אִין צוּר פּוֹלִיצַיי גֶבְּרָאחְט",
+  "tr": "אִישׁ הָאבֶּה אוֹף דֶר שְׁטְרָאסֶה אַיינֶן גֶלְטְבּוֹיטֶל גֶפוּנְדֶן אוּנְט אִין צוּר פּוֹלִיצַיי גֶבְּרָאחְט",
   "note": "der Geldbeutel (גם das Portemonnaie) = ארנק, לכן ihn = אותו. finden -> gefunden, bringen -> gebracht. zur = zu der."
  },
  "sz_a_past_tried_indian": {
   "t": "Gestern habe ich zum ersten Mal indisches Essen probiert.",
-  "tr": "גֶסְטֶרְן הָאבֶּה אִיח צוּם אֶרְסְטֶן מָאל אִינְדִישֶׁס אֶסֶן פְּרוֹבִּירְט",
+  "tr": "גֶסְטֶרְן הָאבֶּה אִישׁ צוּם אֶרְסְטֶן מָאל אִינְדִישֶׁס אֶסֶן פְּרוֹבִּירְט",
   "note": "zum ersten Mal = בפעם הראשונה. probieren = לטעום/לנסות, בלי ge-: probiert. indisches Essen: בלי מאמר, -es כי das Essen."
  },
  "sz_a_past_fixed_bike": {
   "t": "Am Ende habe ich mein Fahrrad ganz allein repariert, ohne Hilfe.",
-  "tr": "אָם אֶנְדֶה הָאבֶּה אִיח מַיין פָארְרָאט גָאנְץ אָלַיין רֶפָּרִירְט, אוֹנֶה הִילְפֶה",
+  "tr": "אָם אֶנְדֶה הָאבֶּה אִישׁ מַיין פָארְרָאט גָאנְץ אָלַיין רֶפָּרִירְט, אוֹנֶה הִילְפֶה",
   "note": "das Fahrrad = אופניים, ביחיד! am Ende = בסוף. ganz allein = לבד לגמרי. reparieren -> repariert, בלי ge-."
  },
  "sz_a_past_got_letter": {
   "t": "Heute habe ich einen Brief von einem alten Freund aus meiner Kindheit bekommen.",
-  "tr": "הוֹיטֶה הָאבֶּה אִיח אַיינֶן בְּרִיף פוֹן אַיינֶם אָלְטֶן פְרוֹינְט אָאוּס מַיינֶר קִינְטְהַייט בֶּקוֹמֶן",
+  "tr": "הוֹיטֶה הָאבֶּה אִישׁ אַיינֶן בְּרִיף פוֹן אַיינֶם אָלְטֶן פְרוֹינְט אָאוּס מַיינֶר קִינְטְהַייט בֶּקוֹמֶן",
   "note": "⚠️ bekommen = לקבל, לא 'להפוך' (become)! בלי ge- נוסף: bekommen. von + Dativ: von einem alten Freund."
  },
  "sz_a_past_planted_lemon": {
@@ -397,7 +397,7 @@ LH.addItems("de", {
  },
  "sz_a_past_took_photos": {
   "t": "Auf unserer letzten Reise habe ich Hunderte von Fotos gemacht.",
-  "tr": "אוֹף אוּנְזֶרֶר לֶצְטֶן רַייזֶה הָאבֶּה אִיח הוּנְדֶרְטֶה פוֹן פוֹטוֹס גֶמָאחְט",
+  "tr": "אוֹף אוּנְזֶרֶר לֶצְטֶן רַייזֶה הָאבֶּה אִישׁ הוּנְדֶרְטֶה פוֹן פוֹטוֹס גֶמָאחְט",
   "note": "Fotos machen = לצלם (מילולית 'לעשות תמונות'). Hunderte = מאות, באות גדולה. auf der Reise = בטיול."
  },
  "sz_a_past_snowed_night": {
@@ -407,7 +407,7 @@ LH.addItems("de", {
  },
  "sz_a_past_played_football": {
   "t": "Als Kind habe ich jeden Tag nach der Schule Fußball gespielt.",
-  "tr": "אָלְס קִינְט הָאבֶּה אִיח יֶדֶן טָאג נָאח דֶר שׁוּלֶה פוּסְבָּאל גֶשְׁפִּילְט",
+  "tr": "אָלְס קִינְט הָאבֶּה אִישׁ יֶדֶן טָאג נָאח דֶר שׁוּלֶה פוּסְבָּאל גֶשְׁפִּילְט",
   "note": "Als Kind = כשהייתי ילד, קצר וטבעי. Fußball spielen בלי מאמר. jeden Tag: Akkusativ של זמן."
  },
  "sz_a_past_first_job": {
@@ -417,12 +417,12 @@ LH.addItems("de", {
  },
  "sz_a_past_quit_smoking": {
   "t": "Ich habe vor drei Jahren mit dem Rauchen aufgehört, und seitdem fühle ich mich super.",
-  "tr": "אִיח הָאבֶּה פוֹר דְרַיי יָארֶן מִיט דֶם רָאוּחֶן אָאוּפְגֶהֶרְט, אוּנְט זַייטְדֶם פִילֶה אִיח מִיח זוּפֶּר",
+  "tr": "אִישׁ הָאבֶּה פוֹר דְרַיי יָארֶן מִיט דֶם רָאוּחֶן אָאוּפְגֶהֶרְט, אוּנְט זַייטְדֶם פִילֶה אִישׁ מִישׁ זוּפֶּר",
   "note": "vor + Dativ = לפני (זמן): vor drei Jahren. mit etwas aufhören = להפסיק משהו. seitdem = מאז, ואז הפועל לפני ich."
  },
  "sz_a_past_forgot_bday": {
   "t": "Ich habe den Geburtstag meines Bruders vergessen, und er war beleidigt.",
-  "tr": "אִיח הָאבֶּה דֶן גֶבּוּרְטְסְטָאג מַיינֶס בְּרוּדֶרְס פֶרְגֶסֶן, אוּנְט אֶר וָאר בֶּלַיידִיחְט",
+  "tr": "אִישׁ הָאבֶּה דֶן גֶבּוּרְטְסְטָאג מַיינֶס בְּרוּדֶרְס פֶרְגֶסֶן, אוּנְט אֶר וָאר בֶּלַיידִיחְט",
   "note": "meines Bruders = של אחי (Genitiv, -s); בדיבור גם von meinem Bruder. vergessen -> vergessen. beleidigt sein = להיעלב."
  },
  "sz_a_past_cleaned_house": {
@@ -432,62 +432,62 @@ LH.addItems("de", {
  },
  "sz_a_past_three_episodes": {
   "t": "Ich habe drei Folgen der Serie am Stück geschaut.",
-  "tr": "אִיח הָאבֶּה דְרַיי פוֹלְגֶן דֶר זֶרְיֶה אָם שְׁטִיק גֶשָׁאוּט",
+  "tr": "אִישׁ הָאבֶּה דְרַיי פוֹלְגֶן דֶר זֶרְיֶה אָם שְׁטִיק גֶשָׁאוּט",
   "note": "am Stück = ברצף, בלי הפסקה. die Folge = פרק. schauen = לצפות (בסדרה). der Serie = Genitiv: של הסדרה."
  },
  "sz_a_past_had_flu": {
   "t": "Letzten Winter hatte ich eine schlimme Grippe.",
-  "tr": "לֶצְטֶן וִינְטֶר הָאטֶה אִיח אַיינֶה שְׁלִימֶה גְרִיפֶּה",
+  "tr": "לֶצְטֶן וִינְטֶר הָאטֶה אִישׁ אַיינֶה שְׁלִימֶה גְרִיפֶּה",
   "note": "hatte = היה לי (עבר של haben): ich hatte eine Grippe. die Grippe = שפעת. schlimm = קשה/רע. letzten Winter: Akkusativ של זמן, בלי מילת יחס."
  },
  "sz_a_past_met_wife": {
   "t": "Ich habe meine Frau auf der Party eines gemeinsamen Freundes kennengelernt.",
-  "tr": "אִיח הָאבֶּה מַיינֶה פְרָאוּ אוֹף דֶר פָּארְטִי אַיינֶס גֶמַיינְזָאמֶן פְרוֹינְדֶס קֶנֶנְגֶלֶרְנְט",
+  "tr": "אִישׁ הָאבֶּה מַיינֶה פְרָאוּ אוֹף דֶר פָּארְטִי אַיינֶס גֶמַיינְזָאמֶן פְרוֹינְדֶס קֶנֶנְגֶלֶרְנְט",
   "note": "kennenlernen = להכיר בפעם הראשונה, ge באמצע: kennengelernt. die Frau = אישה וגם 'אשתי'. eines Freundes = Genitiv."
  },
  "sz_a_past_sold_car": {
   "t": "Letzten Monat habe ich mein altes Auto verkauft.",
-  "tr": "לֶצְטֶן מוֹנָאט הָאבֶּה אִיח מַיין אָלְטֶס אָאוּטוֹ פֶרְקָאוּפְט",
+  "tr": "לֶצְטֶן מוֹנָאט הָאבֶּה אִישׁ מַיין אָלְטֶס אָאוּטוֹ פֶרְקָאוּפְט",
   "note": "verkaufen = למכור, kaufen = לקנות; ver- הופך את הכיוון. בלי ge-: verkauft. das Auto -> mein altes Auto."
  },
  "sz_a_past_thank_teacher": {
   "t": "Ich habe meinem Lehrer vom Gymnasium einen Dankesbrief geschrieben.",
-  "tr": "אִיח הָאבֶּה מַיינֶם לֶרֶר פוֹם גִימְנָאזְיוּם אַיינֶן דָאנְקֶסְבְּרִיף גֶשְׁרִיבֶּן",
+  "tr": "אִישׁ הָאבֶּה מַיינֶם לֶרֶר פוֹם גִימְנָאזְיוּם אַיינֶן דָאנְקֶסְבְּרִיף גֶשְׁרִיבֶּן",
   "note": "meinem Lehrer = Dativ (למי). למורה: meiner Lehrerin. ⚠️ das Gymnasium = תיכון, לא מכון כושר! schreiben -> geschrieben."
  },
  "sz_a_past_lost_old_city": {
   "t": "Wir haben uns in der Altstadt verlaufen, aber es war lustig.",
-  "tr": "וִיר הָאבֶּן אוּנְס אִין דֶר אָלְטְשְׁטָאט פֶרְלָאוּפֶן, אָבֶּר אֶס וָאר לוּסְטִיח",
+  "tr": "וִיר הָאבֶּן אוּנְס אִין דֶר אָלְטְשְׁטָאט פֶרְלָאוּפֶן, אָבֶּר אֶס וָאר לוּסְטִישׁ",
   "note": "sich verlaufen = ללכת לאיבוד ברגל, עם haben. die Altstadt = העיר העתיקה. lustig = כיף/מצחיק."
  },
  "sz_a_past_ate_too_much": {
   "t": "Ich habe zu viel gegessen, und jetzt tut mir der Bauch weh.",
-  "tr": "אִיח הָאבֶּה צוּ פִיל גֶגֶסֶן, אוּנְט יֶצְט טוּט מִיר דֶר בָּאוּח וֶה",
+  "tr": "אִישׁ הָאבֶּה צוּ פִיל גֶגֶסֶן, אוּנְט יֶצְט טוּט מִיר דֶר בָּאוּח וֶה",
   "note": "wehtun = לכאוב: der Bauch tut mir weh = כואבת לי הבטן. essen -> gegessen. zu viel = יותר מדי."
  },
  "sz_a_past_spent_gifts": {
   "t": "Ich habe mein ganzes Geld für Geschenke ausgegeben.",
-  "tr": "אִיח הָאבֶּה מַיין גָאנְצֶס גֶלְט פִיר גֶשֶׁנְקֶה אָאוּסְגֶגֶבֶּן",
+  "tr": "אִישׁ הָאבֶּה מַיין גָאנְצֶס גֶלְט פִיר גֶשֶׁנְקֶה אָאוּסְגֶגֶבֶּן",
   "note": "Geld ausgeben für = להוציא כסף על. ausgeben: ge באמצע, ausgegeben. das Geschenk, ברבים die Geschenke."
  },
  "sz_a_past_heard_radio": {
   "t": "Ich habe auf dem Weg zur Arbeit die Nachrichten im Radio gehört.",
-  "tr": "אִיח הָאבֶּה אוֹף דֶם וֶג צוּר אַרְבַּייט דִי נָאחְרִיחְטֶן אִים רָאדְיוֹ גֶהֶרְט",
+  "tr": "אִישׁ הָאבֶּה אוֹף דֶם וֶג צוּר אַרְבַּייט דִי נָאחְרִישְׁטֶן אִים רָאדְיוֹ גֶהֶרְט",
   "note": "die Nachrichten = החדשות, ברבים. auf dem Weg zur Arbeit = בדרך לעבודה. hören -> gehört."
  },
  "sz_a_past_slept_twelve": {
   "t": "Am Samstag habe ich zwölf Stunden durchgeschlafen.",
-  "tr": "אָם זָאמְסְטָאג הָאבֶּה אִיח צְוֶלְף שְׁטוּנְדֶן דוּרְחְגֶשְׁלָאפֶן",
+  "tr": "אָם זָאמְסְטָאג הָאבֶּה אִישׁ צְוֶלְף שְׁטוּנְדֶן דוּרְשְׁגֶשְׁלָאפֶן",
   "note": "durchschlafen = לישון ברצף: durchgeschlafen. ⚠️ Samstag = שבת, לא 'יום ראשון'. zwölf: ö עגולה."
  },
  "sz_a_past_visited_museum": {
   "t": "Wir haben ein großes Museum besucht und viel über die Geschichte gelernt.",
-  "tr": "וִיר הָאבֶּן אַיין גְרוֹסֶס מוּזֶאוּם בֶּזוּחְט אוּנְט פִיל אִיבֶּר דִי גֶשִׁיחְטֶה גֶלֶרְנְט",
+  "tr": "וִיר הָאבֶּן אַיין גְרוֹסֶס מוּזֶאוּם בֶּזוּחְט אוּנְט פִיל אִיבֶּר דִי גֶשִׁישְׁטֶה גֶלֶרְנְט",
   "note": "besuchen = לבקר, עם מושא ישיר (בלי 'ב-'). בלי ge-: besucht. über + Akkusativ: über die Geschichte."
  },
  "sz_a_past_baked_cake": {
   "t": "Ich habe zum Geburtstag meiner Tochter einen Schokoladenkuchen gebacken.",
-  "tr": "אִיח הָאבֶּה צוּם גֶבּוּרְטְסְטָאג מַיינֶר טוֹחְטֶר אַיינֶן שׁוֹקוֹלָאדֶנְקוּחֶן גֶבָּאקֶן",
+  "tr": "אִישׁ הָאבֶּה צוּם גֶבּוּרְטְסְטָאג מַיינֶר טוֹחְטֶר אַיינֶן שׁוֹקוֹלָאדֶנְקוּחֶן גֶבָּאקֶן",
   "note": "backen -> gebacken. der Kuchen -> einen Schokoladenkuchen. meiner Tochter = Genitiv: של בתי. zum Geburtstag = ליום ההולדת."
  },
  "sz_a_past_old_building": {
@@ -497,17 +497,17 @@ LH.addItems("de", {
  },
  "sz_a_past_didnt_know": {
   "t": "Ich wusste nicht, dass du so viele Sprachen sprichst.",
-  "tr": "אִיח ווּסְטֶה נִיחְט, דָאס דוּ זוֹ פִילֶה שְׁפְּרָאחֶן שְׁפְּרִיחְסְט",
+  "tr": "אִישׁ ווּסְטֶה נִישְׁט, דָאס דוּ זוֹ פִילֶה שְׁפְּרָאחֶן שְׁפְּרִיחְסְט",
   "note": "wusste = ידעתי; wissen בעבר כמעט תמיד בצורה הזאת. sprechen -> du sprichst (e הופך ל-i). dass שולח לסוף."
  },
  "sz_a_past_already_ate": {
   "t": "Ich habe schon gegessen, aber ich würde gern etwas trinken.",
-  "tr": "אִיח הָאבֶּה שׁוֹן גֶגֶסֶן, אָבֶּר אִיח וִירְדֶה גֶרְן אֶטְוָאס טְרִינְקֶן",
+  "tr": "אִישׁ הָאבֶּה שׁוֹן גֶגֶסֶן, אָבֶּר אִישׁ וִירְדֶה גֶרְן אֶטְוָאס טְרִינְקֶן",
   "note": "ich würde gern = הייתי שמח, מנומס. schon = כבר. etwas = משהו, בדיבור גם was."
  },
  "sz_a_past_cooking_course": {
   "t": "Vor einem Monat habe ich einen dreimonatigen Kochkurs abgeschlossen.",
-  "tr": "פוֹר אַיינֶם מוֹנָאט הָאבֶּה אִיח אַיינֶן דְרַיימוֹנָאטִיגֶן קוֹחְקוּרְס אָבְּגֶשְׁלוֹסֶן",
+  "tr": "פוֹר אַיינֶם מוֹנָאט הָאבֶּה אִישׁ אַיינֶן דְרַיימוֹנָאטִיגֶן קוֹחְקוּרְס אָבְּגֶשְׁלוֹסֶן",
   "note": "abschließen = לסיים (קורס/לימודים): abgeschlossen. dreimonatig = של שלושה חודשים, מילה אחת. vor einem Monat = לפני חודש."
  },
  "sz_a_past_storm_power": {
@@ -522,12 +522,12 @@ LH.addItems("de", {
  },
  "sz_a_past_no_parking": {
   "t": "Ich bin zu spät zum Termin gekommen, weil ich keinen Parkplatz gefunden habe.",
-  "tr": "אִיח בִּין צוּ שְׁפֶּט צוּם טֶרְמִין גֶקוֹמֶן, וַייל אִיח קַיינֶן פָּארְקְפְּלָאץ גֶפוּנְדֶן הָאבֶּה",
+  "tr": "אִישׁ בִּין צוּ שְׁפֶּט צוּם טֶרְמִין גֶקוֹמֶן, וַייל אִישׁ קַיינֶן פָּארְקְפְּלָאץ גֶפוּנְדֶן הָאבֶּה",
   "note": "zu spät kommen = לאחר. der Termin = פגישה קבועה (רופא, עבודה). weil שולח את habe לסוף. keinen Parkplatz = Akkusativ."
  },
  "sz_a_past_went_doctor": {
   "t": "Ich bin zum Arzt gegangen, weil mir seit einer Woche der Rücken wehtut.",
-  "tr": "אִיח בִּין צוּם אַרְצְט גֶגָאנְגֶן, וַייל מִיר זַייט אַיינֶר ווֹחֶה דֶר רִיקֶן וֶהטוּט",
+  "tr": "אִישׁ בִּין צוּם אַרְצְט גֶגָאנְגֶן, וַייל מִיר זַייט אַיינֶר ווֹחֶה דֶר רִיקֶן וֶהטוּט",
   "note": "seit + הווה = 'כבר שבוע' (עדיין כואב). zum Arzt = zu dem Arzt. wehtun אחרי weil מתחבר: wehtut."
  },
  "sz_a_past_danced_wedding": {
@@ -537,12 +537,12 @@ LH.addItems("de", {
  },
  "sz_a_past_changed_mind": {
   "t": "Ich wollte das kaufen, aber dann habe ich es mir anders überlegt.",
-  "tr": "אִיח ווֹלְטֶה דָאס קָאוּפֶן, אָבֶּר דָאן הָאבֶּה אִיח אֶס מִיר אָנְדֶרְס אִיבֶּרְלֶגְט",
+  "tr": "אִישׁ ווֹלְטֶה דָאס קָאוּפֶן, אָבֶּר דָאן הָאבֶּה אִישׁ אֶס מִיר אָנְדֶרְס אִיבֶּרְלֶגְט",
   "note": "es sich anders überlegen = לשנות את הדעה, ביטוי קבוע. wollte = רציתי. überlegt בלי ge-."
  },
  "sz_a_past_great_vacation": {
   "t": "Wir hatten eine tolle Zeit im Urlaub, wir wollten gar nicht zurück.",
-  "tr": "וִיר הָאטֶן אַיינֶה טוֹלֶה צַייט אִים אוּרְלָאוּבּ, וִיר ווֹלְטֶן גָאר נִיחְט צוּרִיק",
+  "tr": "וִיר הָאטֶן אַיינֶה טוֹלֶה צַייט אִים אוּרְלָאוּבּ, וִיר ווֹלְטֶן גָאר נִישְׁט צוּרִיק",
   "note": "eine tolle Zeit haben = לבלות זמן נהדר. gar nicht = בכלל לא. wollten zurück: אחרי wollen אפשר לוותר על פועל התנועה."
  },
  "sz_a_past_ordered_pizza": {
@@ -552,7 +552,7 @@ LH.addItems("de", {
  },
  "sz_a_past_saw_teacher": {
   "t": "Ich habe heute meine alte Lehrerin im Supermarkt getroffen.",
-  "tr": "אִיח הָאבֶּה הוֹיטֶה מַיינֶה אָלְטֶה לֶרֶרִין אִים זוּפֶּרְמָארְקְט גֶטְרוֹפֶן",
+  "tr": "אִישׁ הָאבֶּה הוֹיטֶה מַיינֶה אָלְטֶה לֶרֶרִין אִים זוּפֶּרְמָארְקְט גֶטְרוֹפֶן",
   "note": "treffen = לפגוש במקרה או בתיאום: getroffen. die Lehrerin = מורה (אישה), der Lehrer = מורה (גבר). im = in dem."
  },
  "sz_a_past_sunrise_top": {
@@ -562,17 +562,17 @@ LH.addItems("de", {
  },
  "sz_a_past_built_shelf": {
   "t": "Ich habe selbst ein neues Bücherregal fürs Wohnzimmer gebaut.",
-  "tr": "אִיח הָאבֶּה זֶלְבְּסְט אַיין נוֹיֶס בִּיחֶרְרֶגָאל פִירְס ווֹנְצִימֶר גֶבָּאוּט",
+  "tr": "אִישׁ הָאבֶּה זֶלְבְּסְט אַיין נוֹיֶס בִּישֶׁרְרֶגָאל פִירְס ווֹנְצִימֶר גֶבָּאוּט",
   "note": "selbst = בעצמי, לבד. das Regal = מדף; Bücherregal = מדף ספרים. fürs = für das. bauen -> gebaut."
  },
  "sz_a_past_gave_up_door": {
   "t": "Ich habe eine halbe Stunde versucht, die Tür aufzumachen, und irgendwann aufgegeben.",
-  "tr": "אִיח הָאבֶּה אַיינֶה הָאלְבֶּה שְׁטוּנְדֶה פֶרְזוּחְט, דִי טִיר אָאוּפְצוּמָאחֶן, אוּנְט אִירְגֶנְטְוָאן אָאוּפְגֶגֶבֶּן",
+  "tr": "אִישׁ הָאבֶּה אַיינֶה הָאלְבֶּה שְׁטוּנְדֶה פֶרְזוּחְט, דִי טִיר אָאוּפְצוּמָאחֶן, אוּנְט אִירְגֶנְטְוָאן אָאוּפְגֶגֶבֶּן",
   "note": "versuchen + zu; בפועל מתפרק zu נכנס באמצע: aufzumachen. aufgeben = לוותר: aufgegeben. irgendwann = בשלב מסוים."
  },
  "sz_a_fut_learn_guitar": {
   "t": "Nächstes Jahr möchte ich Gitarre spielen lernen.",
-  "tr": "נֶחְסְטֶס יָאר מֶחְטֶה אִיח גִיטָארֶה שְׁפִּילֶן לֶרְנֶן",
+  "tr": "נֶחְסְטֶס יָאר מֶשְׁטֶה אִישׁ גִיטָארֶה שְׁפִּילֶן לֶרְנֶן",
   "note": "Gitarre spielen = לנגן בגיטרה, בלי מאמר. lernen עם מקור בלי zu: spielen lernen. nächstes Jahr בהתחלה, אז möchte לפני ich."
  },
  "sz_a_fut_move_bigger": {
@@ -582,7 +582,7 @@ LH.addItems("de", {
  },
  "sz_a_fut_visit_grandma": {
   "t": "Am Wochenende fahre ich zu meiner Oma.",
-  "tr": "אָם ווֹחֶנֶנְדֶה פָארֶה אִיח צוּ מַיינֶר אוֹמָה",
+  "tr": "אָם ווֹחֶנֶנְדֶה פָארֶה אִישׁ צוּ מַיינֶר אוֹמָה",
   "note": "fahren = לנסוע (ברכב), gehen = ללכת ברגל. zu + Dativ לאנשים: zu meiner Oma = לבקר את סבתא. die Oma = סבתא בדיבור."
  },
  "sz_a_fut_if_rains_movie": {
@@ -592,42 +592,42 @@ LH.addItems("de", {
  },
  "sz_a_fut_call_when_land": {
   "t": "Ich rufe dich an, sobald das Flugzeug gelandet ist.",
-  "tr": "אִיח רוּפֶה דִיח אָן, זוֹבָּאלְט דָאס פְלוּגְצוֹיְג גֶלָאנְדֶט אִיסְט",
+  "tr": "אִישׁ רוּפֶה דִישׁ אָן, זוֹבָּאלְט דָאס פְלוּגְצוֹיְג גֶלָאנְדֶט אִיסְט",
   "note": "anrufen = להתקשר, מתפרק ועם Akkusativ: ich rufe dich an. sobald = ברגע ש-, הפועל בסוף. landen עם sein."
  },
  "sz_a_fut_save_europe": {
   "t": "Ich plane, Geld für eine große Reise durch Europa zu sparen.",
-  "tr": "אִיח פְּלָאנֶה, גֶלְט פִיר אַיינֶה גְרוֹסֶה רַייזֶה דוּרְח אוֹירוֹפָּה צוּ שְׁפָּארֶן",
+  "tr": "אִישׁ פְּלָאנֶה, גֶלְט פִיר אַיינֶה גְרוֹסֶה רַייזֶה דוּרְשׁ אוֹירוֹפָּה צוּ שְׁפָּארֶן",
   "note": "planen + zu + מקור בסוף: zu sparen. sparen = לחסוך. durch Europa = ברחבי אירופה (durch + Akkusativ). Europa נהגה אוֹירוֹפָּה."
  },
  "sz_a_fut_finish_studies": {
   "t": "In einem Jahr bin ich mit dem Studium an der Uni fertig.",
-  "tr": "אִין אַיינֶם יָאר בִּין אִיח מִיט דֶם שְׁטוּדְיוּם אָן דֶר אוּנִי פֶרְטִיח",
+  "tr": "אִין אַיינֶם יָאר בִּין אִישׁ מִיט דֶם שְׁטוּדְיוּם אָן דֶר אוּנִי פֶרְטִישׁ",
   "note": "mit etwas fertig sein = לסיים משהו. das Studium = לימודים באוניברסיטה. in einem Jahr = בעוד שנה (in + Dativ). die Uni = האוניברסיטה בדיבור."
  },
  "sz_a_fut_eat_healthy": {
   "t": "Ab Montag fange ich an, gesünder zu essen.",
-  "tr": "אָבּ מוֹנְטָאג פָאנְגֶה אִיח אָן, גֶזִינְדֶר צוּ אֶסֶן",
+  "tr": "אָבּ מוֹנְטָאג פָאנְגֶה אִישׁ אָן, גֶזִינְדֶר צוּ אֶסֶן",
   "note": "ab Montag = מיום שני והלאה. anfangen מתפרק: fange ... an, ואחריו zu + מקור. gesünder = יותר בריא (gesund + ü)."
  },
  "sz_a_fut_paint_kitchen": {
   "t": "Nächsten Monat streichen wir die Küche in einer neuen Farbe.",
-  "tr": "נֶחְסְטֶן מוֹנָאט שְׁטְרַייחֶן וִיר דִי קִיחֶה אִין אַיינֶר נוֹיֶן פָארְבֶּה",
+  "tr": "נֶחְסְטֶן מוֹנָאט שְׁטְרַיישֶׁן וִיר דִי קִישֶׁה אִין אַיינֶר נוֹיֶן פָארְבֶּה",
   "note": "streichen = לצבוע קיר. die Küche: ü = אִי עגולה, ch רכה. nächsten Monat: Akkusativ של זמן, der Monat."
  },
  "sz_a_fut_home_by_seven": {
   "t": "Ich bin so gegen sieben zu Hause, wartet mit dem Essen auf mich.",
-  "tr": "אִיח בִּין זוֹ גֶגֶן זִיבֶּן צוּ הָאוּזֶה, וָארְטֶט מִיט דֶם אֶסֶן אוֹף מִיח",
+  "tr": "אִישׁ בִּין זוֹ גֶגֶן זִיבֶּן צוּ הָאוּזֶה, וָארְטֶט מִיט דֶם אֶסֶן אוֹף מִישׁ",
   "note": "gegen sieben = בסביבות שבע. wartet = ציווי לרבים (ihr). mit dem Essen auf jemanden warten = לחכות למישהו עם האוכל."
  },
  "sz_a_fut_never_again": {
   "t": "Diesen Fehler mache ich nie wieder.",
-  "tr": "דִיזֶן פֶלֶר מָאחֶה אִיח נִי וִידֶר",
+  "tr": "דִיזֶן פֶלֶר מָאחֶה אִישׁ נִי וִידֶר",
   "note": "nie wieder = אף פעם לא שוב. המושא בהתחלה להדגשה, והפועל עדיין במקום שני: mache ich. der Fehler -> diesen (Akkusativ)."
  },
  "sz_a_fut_help_move": {
   "t": "Keine Sorge, ich helfe dir morgen beim Umzug.",
-  "tr": "קַיינֶה זוֹרְגֶה, אִיח הֶלְפֶה דִיר מוֹרְגֶן בַּיים אוּמְצוּג",
+  "tr": "קַיינֶה זוֹרְגֶה, אִישׁ הֶלְפֶה דִיר מוֹרְגֶן בַּיים אוּמְצוּג",
   "note": "Keine Sorge = אל תדאג. helfen + Dativ: dir. der Umzug = מעבר דירה, beim Umzug = במעבר. ההווה משמש לעתיד."
  },
  "sz_a_fut_surprise_dad": {
@@ -637,52 +637,52 @@ LH.addItems("de", {
  },
  "sz_a_fut_stay_few_days": {
   "t": "Ich glaube, ich bleibe noch ein paar Tage hier.",
-  "tr": "אִיח גְלָאוּבֶּה, אִיח בְּלַייבֶּה נוֹח אַיין פָּאר טָאגֶה הִיר",
+  "tr": "אִישׁ גְלָאוּבֶּה, אִישׁ בְּלַייבֶּה נוֹח אַיין פָּאר טָאגֶה הִיר",
   "note": "noch ein paar Tage = עוד כמה ימים. אחרי ich glaube בלי dass, סדר רגיל. ⚠️ bleiben = להישאר, לא 'לעזוב'. ההווה לעתיד."
  },
  "sz_a_fut_maybe_beach": {
   "t": "Vielleicht gehen wir morgen an den Strand, wenn es warm ist.",
-  "tr": "פִילַייחְט גֶהֶן וִיר מוֹרְגֶן אָן דֶן שְׁטְרָאנְט, וֶן אֶס וָארְם אִיסְט",
+  "tr": "פִילַיישְׁט גֶהֶן וִיר מוֹרְגֶן אָן דֶן שְׁטְרָאנְט, וֶן אֶס וָארְם אִיסְט",
   "note": "an den Strand = לחוף, Akkusativ (תנועה); am Strand = בחוף. אחרי vielleicht הפועל לפני wir. es ist warm = חם."
  },
  "sz_a_fut_retire_sea": {
   "t": "Wenn ich in Rente gehe, ziehe ich ans Meer.",
-  "tr": "וֶן אִיח אִין רֶנְטֶה גֶהֶה, צִיאֶה אִיח אָנְס מֶר",
+  "tr": "וֶן אִישׁ אִין רֶנְטֶה גֶהֶה, צִיאֶה אִישׁ אָנְס מֶר",
   "note": "in Rente gehen = לצאת לפנסיה. ans Meer = an das Meer, לים (לאן). ziehen = לעבור לגור. אחרי משפט wenn הפועל ראשון."
  },
  "sz_a_fut_gift_sister": {
   "t": "Ich muss vor Freitag noch ein Geschenk für meine Schwester kaufen.",
-  "tr": "אִיח מוּס פוֹר פְרַייטָאג נוֹח אַיין גֶשֶׁנְק פִיר מַיינֶה שְׁוֶסְטֶר קָאוּפֶן",
+  "tr": "אִישׁ מוּס פוֹר פְרַייטָאג נוֹח אַיין גֶשֶׁנְק פִיר מַיינֶה שְׁוֶסְטֶר קָאוּפֶן",
   "note": "müssen + מקור בסוף: kaufen. vor Freitag = לפני יום שישי. noch = עוד (משהו שנשאר לעשות)."
  },
  "sz_a_fut_my_treat_next": {
   "t": "Nächstes Mal lade ich dich ein, keine Widerrede!",
-  "tr": "נֶחְסְטֶס מָאל לָאדֶה אִיח דִיח אַיין, קַיינֶה וִידֶרְרֶדֶה!",
+  "tr": "נֶחְסְטֶס מָאל לָאדֶה אִישׁ דִישׁ אַיין, קַיינֶה וִידֶרְרֶדֶה!",
   "note": "einladen = להזמין (על חשבוני), מתפרק: lade ... ein. bestellen = להזמין אוכל. keine Widerrede = בלי ויכוחים."
  },
  "sz_a_fut_late_roadworks": {
   "t": "Ich komme wohl etwas später, weil es eine Baustelle gibt.",
-  "tr": "אִיח קוֹמֶה ווֹל אֶטְוָאס שְׁפֶּטֶר, וַייל אֶס אַיינֶה בָּאוּשְׁטֶלֶה גִיבְּט",
+  "tr": "אִישׁ קוֹמֶה ווֹל אֶטְוָאס שְׁפֶּטֶר, וַייל אֶס אַיינֶה בָּאוּשְׁטֶלֶה גִיבְּט",
   "note": "wohl = כנראה. etwas später = קצת מאוחר. die Baustelle = עבודות בכביש/אתר בנייה. weil שולח את gibt לסוף."
  },
  "sz_a_fut_own_cafe": {
   "t": "Eines Tages möchte ich mein eigenes kleines Café aufmachen.",
-  "tr": "אַיינֶס טָאגֶס מֶחְטֶה אִיח מַיין אַייגֶנֶס קְלַיינֶס קָאפֶה אָאוּפְמָאחֶן",
+  "tr": "אַיינֶס טָאגֶס מֶשְׁטֶה אִישׁ מַיין אַייגֶנֶס קְלַיינֶס קָאפֶה אָאוּפְמָאחֶן",
   "note": "eines Tages = יום אחד (Genitiv של זמן). mein eigenes = משלי. aufmachen = לפתוח, גם עסק. המקור בסוף."
  },
  "sz_a_fut_marathon": {
   "t": "Dieses Jahr trainiere ich, um zum ersten Mal einen Marathon zu laufen.",
-  "tr": "דִיזֶס יָאר טְרֶנִירֶה אִיח, אוּם צוּם אֶרְסְטֶן מָאל אַיינֶן מָארָטוֹן צוּ לָאוּפֶן",
+  "tr": "דִיזֶס יָאר טְרֶנִירֶה אִישׁ, אוּם צוּם אֶרְסְטֶן מָאל אַיינֶן מָארָטוֹן צוּ לָאוּפֶן",
   "note": "um ... zu = כדי ל-, המקור בסוף: zu laufen. trainieren = להתאמן, נהגה טְרֶנִירֶן. der Marathon -> einen Marathon."
  },
  "sz_a_fut_send_photos": {
   "t": "Ich schicke dir heute Abend die Fotos von der Reise.",
-  "tr": "אִיח שִׁיקֶה דִיר הוֹיטֶה אָבֶּנְט דִי פוֹטוֹס פוֹן דֶר רַייזֶה",
+  "tr": "אִישׁ שִׁיקֶה דִיר הוֹיטֶה אָבֶּנְט דִי פוֹטוֹס פוֹן דֶר רַייזֶה",
   "note": "schicken = לשלוח. dir (Dativ, למי) לפני die Fotos (Akkusativ, מה). ההווה משמש לעתיד."
  },
  "sz_a_fut_no_time_tomorrow": {
   "t": "Morgen habe ich keine Zeit, also lass uns jetzt reden.",
-  "tr": "מוֹרְגֶן הָאבֶּה אִיח קַיינֶה צַייט, אָלְזוֹ לָאס אוּנְס יֶצְט רֶדֶן",
+  "tr": "מוֹרְגֶן הָאבֶּה אִישׁ קַיינֶה צַייט, אָלְזוֹ לָאס אוּנְס יֶצְט רֶדֶן",
   "note": "keine Zeit haben = אין זמן; kein שולל שם עצם, nicht שולל פועל. lass uns = בוא נ-. morgen = מחר."
  },
  "sz_a_fut_school_september": {
@@ -692,12 +692,12 @@ LH.addItems("de", {
  },
  "sz_a_fut_haircut": {
   "t": "Morgen früh gehe ich vor dem Termin zum Friseur.",
-  "tr": "מוֹרְגֶן פְרִי גֶהֶה אִיח פוֹר דֶם טֶרְמִין צוּם פְרִיזֶר",
+  "tr": "מוֹרְגֶן פְרִי גֶהֶה אִישׁ פוֹר דֶם טֶרְמִין צוּם פְרִיזֶר",
   "note": "zum Friseur gehen = ללכת להסתפר. der Friseur נהגה פְרִיזֶר (eu כמו ö). vor + Dativ: vor dem Termin. morgen früh = מחר בבוקר."
  },
  "sz_a_fut_cook_for_you": {
   "t": "Wenn du das nächste Mal kommst, koche ich dir etwas Besonderes.",
-  "tr": "וֶן דוּ דָאס נֶחְסְטֶה מָאל קוֹמְסְט, קוֹחֶה אִיח דִיר אֶטְוָאס בֶּזוֹנְדֶרֶס",
+  "tr": "וֶן דוּ דָאס נֶחְסְטֶה מָאל קוֹמְסְט, קוֹחֶה אִישׁ דִיר אֶטְוָאס בֶּזוֹנְדֶרֶס",
   "note": "etwas Besonderes = משהו מיוחד; תואר אחרי etwas באות גדולה ועם -es. אחרי משפט wenn הפועל הראשי ראשון: koche ich."
  },
  "sz_a_fut_adopt_dog": {
@@ -707,22 +707,22 @@ LH.addItems("de", {
  },
  "sz_a_fut_if_win_lottery": {
   "t": "Wenn ich im Lotto gewinne, reise ich um die ganze Welt.",
-  "tr": "וֶן אִיח אִים לוֹטוֹ גֶוִינֶה, רַייזֶה אִיח אוּם דִי גָאנְצֶה וֶלְט",
+  "tr": "וֶן אִישׁ אִים לוֹטוֹ גֶוִינֶה, רַייזֶה אִישׁ אוּם דִי גָאנְצֶה וֶלְט",
   "note": "im Lotto gewinnen = לזכות בלוטו. um die Welt reisen = לטייל מסביב לעולם. אפשר גם בדמיון: Wenn ich gewinnen würde..."
  },
  "sz_a_fut_rest_weekend": {
   "t": "Dieses Wochenende mache ich gar nichts, ich ruhe mich nur aus.",
-  "tr": "דִיזֶס ווֹחֶנֶנְדֶה מָאחֶה אִיח גָאר נִיחְטְס, אִיח רוּאֶה מִיח נוּר אָאוּס",
+  "tr": "דִיזֶס ווֹחֶנֶנְדֶה מָאחֶה אִישׁ גָאר נִישְׁטְס, אִישׁ רוּאֶה מִישׁ נוּר אָאוּס",
   "note": "sich ausruhen = לנוח, מתפרק ועם sich: ich ruhe mich aus. gar nichts = כלום בכלל. dieses Wochenende בלי מילת יחס."
  },
  "sz_a_fut_cook_like_mom": {
   "t": "Ich will lernen, so gut zu kochen wie meine Mutter.",
-  "tr": "אִיח וִיל לֶרְנֶן, זוֹ גוּט צוּ קוֹחֶן וִי מַיינֶה מוּטֶר",
+  "tr": "אִישׁ וִיל לֶרְנֶן, זוֹ גוּט צוּ קוֹחֶן וִי מַיינֶה מוּטֶר",
   "note": "so gut wie = טוב כמו. כשיש עוד מילים, lernen מקבל zu: zu kochen. ⚠️ ich will = אני רוצה, לא 'אני ארצה'."
  },
  "sz_a_fut_renew_passport": {
   "t": "Ich muss vor dem Flug meinen Reisepass verlängern.",
-  "tr": "אִיח מוּס פוֹר דֶם פְלוּג מַיינֶן רַייזֶפָּאס פֶרְלֶנְגֶרְן",
+  "tr": "אִישׁ מוּס פוֹר דֶם פְלוּג מַיינֶן רַייזֶפָּאס פֶרְלֶנְגֶרְן",
   "note": "verlängern = לחדש (מילולית 'להאריך'). der Reisepass -> meinen. müssen + מקור בסוף. vor dem Flug = לפני הטיסה."
  },
  "sz_a_fut_plant_flowers": {
@@ -737,7 +737,7 @@ LH.addItems("de", {
  },
  "sz_a_fut_pick_you_up": {
   "t": "Ich hole dich um halb neun am Bahnhof ab.",
-  "tr": "אִיח הוֹלֶה דִיח אוּם הָאלְבּ נוֹיְן אָם בָּאנְהוֹף אָבּ",
+  "tr": "אִישׁ הוֹלֶה דִישׁ אוּם הָאלְבּ נוֹיְן אָם בָּאנְהוֹף אָבּ",
   "note": "abholen = לאסוף, מתפרק: hole ... ab. ⚠️ halb neun = שמונה וחצי ('חצי לתשע')! am Bahnhof = בתחנת הרכבת."
  },
  "sz_a_fut_take_umbrella": {
@@ -747,7 +747,7 @@ LH.addItems("de", {
  },
  "sz_a_fut_ready_friday": {
   "t": "Ich verspreche dir, dass bis Freitag alles fertig ist.",
-  "tr": "אִיח פֶרְשְׁפְּרֶחֶה דִיר, דָאס בִּיס פְרַייטָאג אָלֶס פֶרְטִיח אִיסְט",
+  "tr": "אִישׁ פֶרְשְׁפְּרֶשֶׁה דִיר, דָאס בִּיס פְרַייטָאג אָלֶס פֶרְטִישׁ אִיסְט",
   "note": "bis Freitag = עד יום שישי. fertig = מוכן/גמור. dass שולח את ist לסוף, וההווה מספיק לעתיד."
  },
  "sz_a_fut_favorite_band": {
@@ -757,17 +757,17 @@ LH.addItems("de", {
  },
  "sz_a_fut_try_again": {
   "t": "Wenn es nicht klappt, versuchen wir es morgen noch mal.",
-  "tr": "וֶן אֶס נִיחְט קְלָאפְּט, פֶרְזוּחֶן וִיר אֶס מוֹרְגֶן נוֹח מָאל",
+  "tr": "וֶן אֶס נִישְׁט קְלָאפְּט, פֶרְזוּחֶן וִיר אֶס מוֹרְגֶן נוֹח מָאל",
   "note": "klappen = לעבוד/להצליח, בדיבור. es versuchen = לנסות את זה. אחרי משפט wenn הפועל ראשון: versuchen wir."
  },
  "sz_a_fut_sleep_early": {
   "t": "Heute Abend gehe ich früh schlafen, weil ich morgen um fünf aufstehe.",
-  "tr": "הוֹיטֶה אָבֶּנְט גֶהֶה אִיח פְרִי שְׁלָאפֶן, וַייל אִיח מוֹרְגֶן אוּם פִינְף אָאוּפְשְׁטֶהֶה",
+  "tr": "הוֹיטֶה אָבֶּנְט גֶהֶה אִישׁ פְרִי שְׁלָאפֶן, וַייל אִישׁ מוֹרְגֶן אוּם פִינְף אָאוּפְשְׁטֶהֶה",
   "note": "schlafen gehen = ללכת לישון. aufstehen = לקום; אחרי weil הוא מתחבר שוב: aufstehe. um fünf = בחמש."
  },
  "sz_a_fut_visit_brother": {
   "t": "Nächstes Jahr will ich meinen Bruder besuchen, der in Kanada wohnt.",
-  "tr": "נֶחְסְטֶס יָאר וִיל אִיח מַיינֶן בְּרוּדֶר בֶּזוּחֶן, דֶר אִין קָאנָאדָה ווֹנְט",
+  "tr": "נֶחְסְטֶס יָאר וִיל אִישׁ מַיינֶן בְּרוּדֶר בֶּזוּחֶן, דֶר אִין קָאנָאדָה ווֹנְט",
   "note": "der in Kanada wohnt = שגר בקנדה: der = 'ש' (כינוי זיקה), והפועל בסוף. besuchen + Akkusativ: meinen Bruder."
  },
  "sz_a_fut_grandparents_stay": {
@@ -777,22 +777,22 @@ LH.addItems("de", {
  },
  "sz_a_fut_wait_price": {
   "t": "Mit dem neuen Handy warte ich, bis der Preis runtergeht.",
-  "tr": "מִיט דֶם נוֹיֶן הֶנְדִי וָארְטֶה אִיח, בִּיס דֶר פְּרַייס רוּנְטֶרְגֶהְט",
+  "tr": "מִיט דֶם נוֹיֶן הֶנְדִי וָארְטֶה אִישׁ, בִּיס דֶר פְּרַייס רוּנְטֶרְגֶהְט",
   "note": "mit etwas warten = לחכות עם משהו. bis = עד ש-, והפועל בסוף. runtergehen = לרדת (מחיר)."
  },
  "sz_a_fut_join_gym": {
   "t": "Ich melde mich im Fitnessstudio bei mir in der Nähe an.",
-  "tr": "אִיח מֶלְדֶה מִיח אִים פִיטְנֶסְשְׁטוּדְיוֹ בַּיי מִיר אִין דֶר נֶהֶה אָן",
+  "tr": "אִישׁ מֶלְדֶה מִישׁ אִים פִיטְנֶסְשְׁטוּדְיוֹ בַּיי מִיר אִין דֶר נֶהֶה אָן",
   "note": "sich anmelden = להירשם, מתפרק: melde mich ... an. das Fitnessstudio = חדר כושר (שלוש s!). bei mir in der Nähe = ליד הבית."
  },
  "sz_a_fut_hope_picnic": {
   "t": "Ich hoffe, dass morgen die Sonne scheint, weil wir ein Picknick machen.",
-  "tr": "אִיח הוֹפֶה, דָאס מוֹרְגֶן דִי זוֹנֶה שַׁיינְט, וַייל וִיר אַיין פִּיקְנִיק מָאחֶן",
+  "tr": "אִישׁ הוֹפֶה, דָאס מוֹרְגֶן דִי זוֹנֶה שַׁיינְט, וַייל וִיר אַיין פִּיקְנִיק מָאחֶן",
   "note": "die Sonne scheint = יש שמש. dass ו-weil שולחים את הפועל לסוף. das Picknick כתוב עם ck."
  },
  "sz_a_fut_will_miss_you": {
   "t": "Ich werde dich sehr vermissen, wenn du im Ausland bist.",
-  "tr": "אִיח וֶרְדֶה דִיח זֶר פֶרְמִיסֶן, וֶן דוּ אִים אָאוּסְלָאנְט בִּיסְט",
+  "tr": "אִישׁ וֶרְדֶה דִישׁ זֶר פֶרְמִיסֶן, וֶן דוּ אִים אָאוּסְלָאנְט בִּיסְט",
   "note": "werden + מקור = עתיד מלא, כאן לרגש. vermissen + Akkusativ: dich (בלי 'אל'). im Ausland = בחו״ל."
  },
  "sz_a_fut_lunch_parents": {
@@ -802,12 +802,12 @@ LH.addItems("de", {
  },
  "sz_a_fut_local_words": {
   "t": "Vor der Reise möchte ich ein paar Wörter in der Landessprache lernen.",
-  "tr": "פוֹר דֶר רַייזֶה מֶחְטֶה אִיח אַיין פָּאר וֶרְטֶר אִין דֶר לָאנְדֶסְשְׁפְּרָאחֶה לֶרְנֶן",
+  "tr": "פוֹר דֶר רַייזֶה מֶשְׁטֶה אִישׁ אַיין פָּאר וֶרְטֶר אִין דֶר לָאנְדֶסְשְׁפְּרָאחֶה לֶרְנֶן",
   "note": "das Wort, ברבים die Wörter. die Landessprache = השפה המקומית. vor + Dativ: vor der Reise."
  },
  "sz_a_fut_tech_fridge": {
   "t": "Der Techniker kommt morgen, um den Kühlschrank zu reparieren.",
-  "tr": "דֶר טֶחְנִיקֶר קוֹמְט מוֹרְגֶן, אוּם דֶן קִילְשְׁרָאנְק צוּ רֶפָּרִירֶן",
+  "tr": "דֶר טֶשְׁנִיקֶר קוֹמְט מוֹרְגֶן, אוּם דֶן קִילְשְׁרָאנְק צוּ רֶפָּרִירֶן",
   "note": "um ... zu = כדי ל-. der Kühlschrank = מקרר (מילולית 'ארון קירור'), לכן den. ההווה kommt לעתיד."
  },
  "sz_a_fut_summer_swim": {
@@ -817,7 +817,7 @@ LH.addItems("de", {
  },
  "sz_a_fut_decide_tomorrow": {
   "t": "Ich habe mich noch nicht entschieden, ich sage dir bis morgen Bescheid.",
-  "tr": "אִיח הָאבֶּה מִיח נוֹח נִיחְט אֶנְטְשִׁידֶן, אִיח זָאגֶה דִיר בִּיס מוֹרְגֶן בֶּשַׁייט",
+  "tr": "אִישׁ הָאבֶּה מִישׁ נוֹח נִישְׁט אֶנְטְשִׁידֶן, אִישׁ זָאגֶה דִיר בִּיס מוֹרְגֶן בֶּשַׁייט",
   "note": "sich entscheiden = להחליט, עם sich: ich habe mich entschieden. noch nicht = עוד לא. Bescheid sagen = להגיד/להודיע."
  },
  "sz_a_fut_house_garden": {
@@ -832,17 +832,17 @@ LH.addItems("de", {
  },
  "sz_a_fut_six_am_train": {
   "t": "Morgen nehme ich den Zug um sechs Uhr morgens.",
-  "tr": "מוֹרְגֶן נֶמֶה אִיח דֶן צוּג אוּם זֶקְס אוּר מוֹרְגֶנְס",
+  "tr": "מוֹרְגֶן נֶמֶה אִישׁ דֶן צוּג אוּם זֶקְס אוּר מוֹרְגֶנְס",
   "note": "den Zug nehmen = לקחת רכבת. ⚠️ morgen = מחר, morgens = בבוקר. sechs נהגה זֶקְס."
  },
  "sz_a_fut_stop_sugar": {
   "t": "Ich habe beschlossen, ab nächstem Monat keinen Zucker mehr zu essen.",
-  "tr": "אִיח הָאבֶּה בֶּשְׁלוֹסֶן, אָבּ נֶחְסְטֶם מוֹנָאט קַיינֶן צוּקֶר מֶר צוּ אֶסֶן",
+  "tr": "אִישׁ הָאבֶּה בֶּשְׁלוֹסֶן, אָבּ נֶחְסְטֶם מוֹנָאט קַיינֶן צוּקֶר מֶר צוּ אֶסֶן",
   "note": "kein ... mehr = לא עוד (להפסיק). beschließen = להחליט, + zu + מקור. ab + Dativ: ab nächstem Monat."
  },
  "sz_a_fut_ten_minutes": {
   "t": "Mach dich fertig, ich bin in zehn Minuten bei dir.",
-  "tr": "מָאח דִיח פֶרְטִיח, אִיח בִּין אִין צֶהן מִינוּטֶן בַּיי דִיר",
+  "tr": "מָאח דִישׁ פֶרְטִישׁ, אִישׁ בִּין אִין צֶהן מִינוּטֶן בַּיי דִיר",
   "note": "sich fertig machen = להתכונן. in zehn Minuten = בעוד עשר דקות. ich bin bei dir = אגיע אליך (מילולית 'אהיה אצלך')."
  },
  "sz_a_fut_new_restaurant": {
@@ -857,7 +857,7 @@ LH.addItems("de", {
  },
  "sz_a_op_right_not_simple": {
   "t": "Ich glaube, du hast recht, aber so einfach ist das nicht.",
-  "tr": "אִיח גְלַאוּבֶּה, דוּ הַאסְט רֶחְט, אַבֶּר זוֹ אַיינְפַאך אִיסְט דַאס נִיחְט",
+  "tr": "אִישׁ גְלַאוּבֶּה, דוּ הַאסְט רֶשְׁט, אַבֶּר זוֹ אַיינְפַאך אִיסְט דַאס נִישְׁט",
   "note": "recht haben = להיות צודק, עם haben ולא sein. so einfach ist das nicht: מה שחשוב בא ראשון, והפועל במקום השני."
  },
  "sz_a_op_train_better": {
@@ -867,7 +867,7 @@ LH.addItems("de", {
  },
  "sz_a_op_love_song": {
   "t": "Ich liebe dieses Lied, es erinnert mich an meine Kindheit.",
-  "tr": "אִיח לִיבֶּה דִיזֶס לִיד, אֶס אֶרִינֶרְט מִיח אַן מַיינֶה קִינְדְהַייט",
+  "tr": "אִישׁ לִיבֶּה דִיזֶס לִיד, אֶס אֶרִינֶרְט מִישׁ אַן מַיינֶה קִינְדְהַייט",
   "note": "erinnern an + Akkusativ = להזכיר: es erinnert mich an... das Lied = שיר. die Kindheit = ילדות, כל מילה עם -heit היא die."
  },
  "sz_a_op_too_crowded": {
@@ -877,17 +877,17 @@ LH.addItems("de", {
  },
  "sz_a_op_book_better": {
   "t": "Ich finde, das Buch war viel besser als der Film.",
-  "tr": "אִיח פִינְדֶה, דַאס בּוּך וַאר פִיל בֶּסֶר אַלְס דֶר פִילְם",
+  "tr": "אִישׁ פִינְדֶה, דַאס בּוּך וַאר פִיל בֶּסֶר אַלְס דֶר פִילְם",
   "note": "ich finde = לדעתי (מילולית 'אני מוצא'), הכי נפוץ לדעה. viel besser = הרבה יותר טוב. als = מ- בהשוואה."
  },
  "sz_a_op_not_sure_now": {
   "t": "Ich bin nicht sicher, ob es eine gute Idee ist, jetzt zu reisen.",
-  "tr": "אִיח בִּין נִיחְט זִיחֶר, אוֹבּ אֶס אַיינֶה גוּטֶה אִידֶה אִיסְט, יֶעצְט צוּ רַייזֶן",
+  "tr": "אִישׁ בִּין נִישְׁט זִישֶׁר, אוֹבּ אֶס אַיינֶה גוּטֶה אִידֶה אִיסְט, יֶעצְט צוּ רַייזֶן",
   "note": "ob = אם (בשאלה עקיפה), והפועל ist הולך לסוף. zu + מקור בסוף: jetzt zu reisen. sicher לא משתנה לאישה."
  },
  "sz_a_op_agree_totally": {
   "t": "Ich bin ganz deiner Meinung, genau das habe ich auch gedacht.",
-  "tr": "אִיח בִּין גַאנְץ דַיינֶר מַיינוּנְג, גֶנַאוּ דַאס הַאבֶּה אִיח אַאוּך גֶדַאחְט",
+  "tr": "אִישׁ בִּין גַאנְץ דַיינֶר מַיינוּנְג, גֶנַאוּ דַאס הַאבֶּה אִישׁ אַאוּך גֶדַאחְט",
   "note": "ich bin deiner Meinung = אני מסכים איתך (מילולית 'אני מדעתך'). genau = בדיוק. denken -> gedacht, צורה לא סדירה."
  },
  "sz_a_op_depends": {
@@ -897,27 +897,27 @@ LH.addItems("de", {
  },
  "sz_a_op_prefer_village": {
   "t": "Ich wohne lieber in einem ruhigen Dorf als in einer großen Stadt.",
-  "tr": "אִיח ווֹנֶה לִיבֶּר אִין אַיינֶם רוּאִיגֶן דוֹרְף אַלְס אִין אַיינֶר גְרוֹסֶן שְׁטַאט",
+  "tr": "אִישׁ ווֹנֶה לִיבֶּר אִין אַיינֶם רוּאִיגֶן דוֹרְף אַלְס אִין אַיינֶר גְרוֹסֶן שְׁטַאט",
   "note": "פועל + lieber = להעדיף: ich wohne lieber. in + Dativ למקום: in einem Dorf (das), in einer Stadt (die)."
  },
  "sz_a_op_too_spicy": {
   "t": "Das Essen ist lecker, aber für mich ein bisschen zu scharf.",
-  "tr": "דַאס אֶסֶן אִיסְט לֶקֶר, אַבֶּר פִיר מִיח אַיין בִּיסְחֶן צוּ שַׁארְף",
+  "tr": "דַאס אֶסֶן אִיסְט לֶקֶר, אַבֶּר פִיר מִישׁ אַיין בִּיסְחֶן צוּ שַׁארְף",
   "note": "scharf = חריף (וגם חד). zu + תואר = מדי. lecker = טעים. für mich = בשבילי, für תמיד עם Akkusativ."
  },
  "sz_a_op_worth_money": {
   "t": "Es ist teuer, aber ich finde, es ist das Geld wirklich wert.",
-  "tr": "אֶס אִיסְט טוֹיֶר, אַבֶּר אִיח פִינְדֶה, אֶס אִיסְט דַאס גֶלְד וִירְקְלִיח וֶרְט",
+  "tr": "אֶס אִיסְט טוֹיֶר, אַבֶּר אִישׁ פִינְדֶה, אֶס אִיסְט דַאס גֶלְד וִירְקְלִישׁ וֶרְט",
   "note": "etwas wert sein = להיות שווה: es ist das Geld wert = זה שווה את הכסף. wirklich = באמת. teuer = יקר."
  },
  "sz_a_op_hate_queue": {
   "t": "Ich hasse es, im Supermarkt in einer langen Schlange zu warten.",
-  "tr": "אִיח הַאסֶה אֶס, אִים זוּפֶּרְמַארְקְט אִין אַיינֶר לַאנְגֶן שְׁלַאנְגֶה צוּ וַארְטֶן",
+  "tr": "אִישׁ הַאסֶה אֶס, אִים זוּפֶּרְמַארְקְט אִין אַיינֶר לַאנְגֶן שְׁלַאנְגֶה צוּ וַארְטֶן",
   "note": "die Schlange = תור (וגם נחש!). ich hasse es, ... zu + מקור = אני שונא ל-. im = in dem."
  },
  "sz_a_op_best_restaurant": {
   "t": "Das ist das beste Restaurant, in dem ich je gegessen habe.",
-  "tr": "דַאס אִיסְט דַאס בֶּסְטֶה רֶסְטוֹרַאנְט, אִין דֶם אִיח יֶה גֶגֶסֶן הַאבֶּה",
+  "tr": "דַאס אִיסְט דַאס בֶּסְטֶה רֶסְטוֹרַאנְט, אִין דֶם אִישׁ יֶה גֶגֶסֶן הַאבֶּה",
   "note": "das beste = הכי טוב. in dem = שבו, ומשפט הזיקה שולח את habe לסוף. je = אי פעם. essen -> gegessen."
  },
  "sz_a_op_lecture_long": {
@@ -927,12 +927,12 @@ LH.addItems("de", {
  },
  "sz_a_op_seems_honest": {
   "t": "Er scheint mir ein ehrlicher und zuverlässiger Mensch zu sein.",
-  "tr": "אֶר שַׁיינְט מִיר אַיין אֵירְלִיחֶר אוּנְט צוּפֶרְלֶסִיגֶר מֶנְשׁ צוּ זַיין",
+  "tr": "אֶר שַׁיינְט מִיר אַיין אֵירְלִישֶׁר אוּנְט צוּפֶרְלֶסִיגֶר מֶנְשׁ צוּ זַיין",
   "note": "scheinen ... zu sein = להיראות: er scheint mir = הוא נראה לי. ehrlich = ישר, zuverlässig = אמין. der Mensch = בן אדם."
  },
  "sz_a_op_why_think_so": {
   "t": "Warum denkst du so? Erklär mir deine Sicht.",
-  "tr": "וַארוּם דֶנְקְסְט דוּ זוֹ? אֶרְקְלֶער מִיר דַיינֶה זִיחְט",
+  "tr": "וַארוּם דֶנְקְסְט דוּ זוֹ? אֶרְקְלֶער מִיר דַיינֶה זִישְׁט",
   "note": "warum = למה. erklär mir = תסביר לי, ציווי ל-du בלי du. die Sicht = נקודת המבט, לכן deine."
  },
  "sz_a_op_matter_taste": {
@@ -942,7 +942,7 @@ LH.addItems("de", {
  },
  "sz_a_op_rather_home": {
   "t": "Ich würde heute Abend lieber zu Hause bleiben, ich bin müde.",
-  "tr": "אִיח וִירְדֶה הוֹיטֶה אַאבֶּנְד לִיבֶּר צוּ הַאוּזֶה בְּלַייבֶּן, אִיח בִּין מִידֶה",
+  "tr": "אִישׁ וִירְדֶה הוֹיטֶה אַאבֶּנְד לִיבֶּר צוּ הַאוּזֶה בְּלַייבֶּן, אִישׁ בִּין מִידֶה",
   "note": "würde ... lieber = הייתי מעדיף, והמקור bleiben בסוף. zu Hause = בבית. müde לא משתנה לאישה."
  },
  "sz_a_op_too_cold": {
@@ -952,17 +952,17 @@ LH.addItems("de", {
  },
  "sz_a_op_easier_thought": {
   "t": "Diese Sprache ist leichter, als ich gedacht habe.",
-  "tr": "דִיזֶה שְׁפְּרַאחֶה אִיסְט לַייחְטֶר, אַלְס אִיח גֶדַאחְט הַאבֶּה",
+  "tr": "דִיזֶה שְׁפְּרַאחֶה אִיסְט לַיישְׁטֶר, אַלְס אִישׁ גֶדַאחְט הַאבֶּה",
   "note": "leichter als = קל יותר מ-. als ich gedacht habe = ממה שחשבתי, als שולח את habe לסוף. die Sprache = שפה."
  },
  "sz_a_op_harder_looks": {
   "t": "Es sieht leicht aus, aber eigentlich ist es sehr schwer.",
-  "tr": "אֶס זִיט לַייחְט אַאוּס, אַבֶּר אַייגֶנְטְלִיח אִיסְט אֶס זֵיר שְׁוֵור",
+  "tr": "אֶס זִיט לַיישְׁט אַאוּס, אַבֶּר אַייגֶנְטְלִישׁ אִיסְט אֶס זֵיר שְׁוֵור",
   "note": "aussehen = להיראות, מתפרק: es sieht ... aus. eigentlich = בעצם. schwer = קשה (וגם כבד)."
  },
  "sz_a_op_walking_health": {
   "t": "Ich glaube, jeden Tag spazieren zu gehen ist sehr gesund.",
-  "tr": "אִיח גְלַאוּבֶּה, יֶעדֶן טַאג שְׁפַּצִירֶן צוּ גֵיין אִיסְט זֵיר גֶזוּנְד",
+  "tr": "אִישׁ גְלַאוּבֶּה, יֶעדֶן טַאג שְׁפַּצִירֶן צוּ גֵיין אִיסְט זֵיר גֶזוּנְד",
   "note": "spazieren gehen = ללכת לטייל, הליכה להנאה. gesund = בריא, טוב לבריאות. jeden Tag = כל יום, Akkusativ."
  },
  "sz_a_op_kids_phones": {
@@ -972,12 +972,12 @@ LH.addItems("de", {
  },
  "sz_a_op_beautiful_view": {
   "t": "Was für eine schöne Aussicht! So etwas habe ich noch nie gesehen.",
-  "tr": "וַאס פִיר אַיינֶה שֶׁנֶה אַאוּסְזִיחְט! זוֹ אֶטְוַאס הַאבֶּה אִיח נוֹך נִי גֶזֵיאֶן",
+  "tr": "וַאס פִיר אַיינֶה שֶׁנֶה אַאוּסְזִישְׁט! זוֹ אֶטְוַאס הַאבֶּה אִישׁ נוֹך נִי גֶזֵיאֶן",
   "note": "was für ein(e)...! = איזה...! die Aussicht = נוף. noch nie = אף פעם עוד לא. so etwas = דבר כזה."
  },
  "sz_a_op_not_my_style": {
   "t": "Das Hemd ist schön, aber nicht wirklich mein Stil.",
-  "tr": "דַאס הֶמְד אִיסְט שֶׁן, אַבֶּר נִיחְט וִירְקְלִיח מַיין שְׁטִיל",
+  "tr": "דַאס הֶמְד אִיסְט שֶׁן, אַבֶּר נִישְׁט וִירְקְלִישׁ מַיין שְׁטִיל",
   "note": "das Hemd = חולצה מכופתרת, das T-Shirt = חולצת טי. nicht wirklich = לא ממש. der Stil, וה-St נשמע שְׁט."
  },
  "sz_a_op_autumn_favorite": {
@@ -987,27 +987,27 @@ LH.addItems("de", {
  },
  "sz_a_op_great_plan": {
   "t": "Das klingt nach einem super Plan, ich komme mit.",
-  "tr": "דַאס קְלִינְגְט נַאך אַיינֶם זוּפֶּר פְּלַאן, אִיח קוֹמֶה מִיט",
+  "tr": "דַאס קְלִינְגְט נַאך אַיינֶם זוּפֶּר פְּלַאן, אִישׁ קוֹמֶה מִיט",
   "note": "das klingt nach... = זה נשמע כמו. mitkommen = לבוא איתכם, מתפרק: ich komme mit. super לא משתנה."
  },
  "sz_a_op_was_mistake": {
   "t": "Ich finde, das war ein Fehler, aber jeder macht mal Fehler.",
-  "tr": "אִיח פִינְדֶה, דַאס וַאר אַיין פֵילֶר, אַבֶּר יֶעדֶר מַאכְט מַאל פֵילֶר",
+  "tr": "אִישׁ פִינְדֶה, דַאס וַאר אַיין פֵילֶר, אַבֶּר יֶעדֶר מַאכְט מַאל פֵילֶר",
   "note": "einen Fehler machen = לטעות (מילולית 'לעשות טעות'). der Fehler, ברבים בלי שינוי. mal = מדי פעם, בדיבור."
  },
  "sz_a_op_should_apologize": {
   "t": "Ich habe das Gefühl, du solltest sie anrufen und dich entschuldigen.",
-  "tr": "אִיח הַאבֶּה דַאס גֶפִיל, דוּ זוֹלְטֶסְט זִי אַנְרוּפֶן אוּנְט דִיח אֶנְטְשׁוּלְדִיגֶן",
+  "tr": "אִישׁ הַאבֶּה דַאס גֶפִיל, דוּ זוֹלְטֶסְט זִי אַנְרוּפֶן אוּנְט דִישׁ אֶנְטְשׁוּלְדִיגֶן",
   "note": "du solltest = היית צריך, עצה עדינה. sich entschuldigen = להתנצל, עם dich. sie anrufen = להתקשר אליה, Akkusativ."
  },
  "sz_a_op_if_i_were_you": {
   "t": "An deiner Stelle würde ich noch ein bisschen warten.",
-  "tr": "אַן דַיינֶר שְׁטֶלֶה וִירְדֶה אִיח נוֹך אַיין בִּיסְחֶן וַארְטֶן",
+  "tr": "אַן דַיינֶר שְׁטֶלֶה וִירְדֶה אִישׁ נוֹך אַיין בִּיסְחֶן וַארְטֶן",
   "note": "an deiner Stelle = במקומך, הדרך הקבועה לייעץ. würde ich + מקור בסוף = הייתי... noch ein bisschen = עוד קצת."
  },
  "sz_a_op_no_noisy_places": {
   "t": "Ich mag keine Orte mit viel Lärm und vielen Leuten.",
-  "tr": "אִיח מַאג קַיינֶה אוֹרְטֶה מִיט פִיל לֶרְם אוּנְט פִילֶן לוֹיטֶן",
+  "tr": "אִישׁ מַאג קַיינֶה אוֹרְטֶה מִיט פִיל לֶרְם אוּנְט פִילֶן לוֹיטֶן",
   "note": "kein = לא + שם עצם: ich mag keine Orte. der Lärm = רעש. mit + Dativ ברבים מוסיף n: mit vielen Leuten."
  },
  "sz_a_op_best_coffee": {
@@ -1017,7 +1017,7 @@ LH.addItems("de", {
  },
  "sz_a_op_strange_weather": {
   "t": "Das Wetter ist dieses Jahr echt komisch, im Winter ist es warm.",
-  "tr": "דַאס וֶטֶר אִיסְט דִיזֶס יַאר אֶחְט קוֹמִישׁ, אִים וִינְטֶר אִיסְט אֶס וַארְם",
+  "tr": "דַאס וֶטֶר אִיסְט דִיזֶס יַאר אֶשְׁט קוֹמִישׁ, אִים וִינְטֶר אִיסְט אֶס וַארְם",
   "note": "komisch = מוזר (וגם מצחיק). echt = ממש, בדיבור. dieses Jahr = השנה. im Winter = בחורף."
  },
  "sz_a_op_people_friendly": {
@@ -1027,47 +1027,47 @@ LH.addItems("de", {
  },
  "sz_a_op_sad_movie": {
   "t": "Der Film war so traurig, dass ich am Ende geweint habe.",
-  "tr": "דֶר פִילְם וַאר זוֹ טְרַאוּרִיג, דַאס אִיח אַם אֶנְדֶה גֶוַיינְט הַאבֶּה",
+  "tr": "דֶר פִילְם וַאר זוֹ טְרַאוּרִישׁ, דַאס אִישׁ אַם אֶנְדֶה גֶוַיינְט הַאבֶּה",
   "note": "so ... dass = כל כך ... ש, ו-dass שולח את habe לסוף. weinen -> geweint = בכיתי. am Ende = בסוף."
  },
  "sz_a_op_funny_series": {
   "t": "Diese Serie ist so lustig, die musst du dir anschauen.",
-  "tr": "דִיזֶה זֵירְיֶה אִיסְט זוֹ לוּסְטִיג, דִי מוּסְט דוּ דִיר אַנְשַׁאוּאֶן",
+  "tr": "דִיזֶה זֵירְיֶה אִיסְט זוֹ לוּסְטִישׁ, דִי מוּסְט דוּ דִיר אַנְשַׁאוּאֶן",
   "note": "lustig = מצחיק. du musst = אתה חייב, והמקור בסוף. sich etwas anschauen = לצפות במשהו. die = אותה, בדיבור."
  },
  "sz_a_op_waste_time": {
   "t": "Ich finde, die Besprechung war reine Zeitverschwendung.",
-  "tr": "אִיח פִינְדֶה, דִי בֶּשְׁפְּרֶחוּנְג וַאר רַיינֶה צַייטְפֶרְשְׁוֶנְדוּנְג",
+  "tr": "אִישׁ פִינְדֶה, דִי בֶּשְׁפְּרֶשׁוּנְג וַאר רַיינֶה צַייטְפֶרְשְׁוֶנְדוּנְג",
   "note": "die Zeitverschwendung = בזבוז זמן, מילה אחת. die Besprechung = פגישה בעבודה. rein = סתם, טהור. -ung תמיד die."
  },
  "sz_a_op_could_be_better": {
   "t": "Es ist nicht schlecht, aber es könnte viel besser sein.",
-  "tr": "אֶס אִיסְט נִיחְט שְׁלֶחְט, אַבֶּר אֶס קֶנְטֶה פִיל בֶּסֶר זַיין",
+  "tr": "אֶס אִיסְט נִישְׁט שְׁלֶשְׁט, אַבֶּר אֶס קֶנְטֶה פִיל בֶּסֶר זַיין",
   "note": "könnte = יכול היה, Konjunktiv של können, והמקור sein בסוף. nicht schlecht = לא רע. viel besser = הרבה יותר טוב."
  },
  "sz_a_op_against": {
   "t": "Ich bin gegen diese Idee, weil sie zu gefährlich ist.",
-  "tr": "אִיח בִּין גֵיגֶן דִיזֶה אִידֶה, וַייל זִי צוּ גֶפֶערְלִיח אִיסְט",
+  "tr": "אִישׁ בִּין גֵיגֶן דִיזֶה אִידֶה, וַייל זִי צוּ גֶפֶערְלִישׁ אִיסְט",
   "note": "gegen = נגד, עם Akkusativ. weil = כי, ושולח את ist לסוף. die Idee נקבה, לכן sie. gefährlich = מסוכן."
  },
  "sz_a_op_in_favor": {
   "t": "Ich bin dafür, lass es uns probieren und schauen, was passiert.",
-  "tr": "אִיח בִּין דַאפִיר, לַאס אֶס אוּנְס פְּרוֹבִּירֶן אוּנְט שַׁאוּאֶן, וַאס פַּאסִירְט",
+  "tr": "אִישׁ בִּין דַאפִיר, לַאס אֶס אוּנְס פְּרוֹבִּירֶן אוּנְט שַׁאוּאֶן, וַאס פַּאסִירְט",
   "note": "dafür sein = להיות בעד, dagegen = נגד. lass uns = בוא נ-. probieren = לנסות. passieren = לקרות."
  },
  "sz_a_op_not_fair": {
   "t": "Es ist nicht fair, dass nur ich die ganze Arbeit mache.",
-  "tr": "אֶס אִיסְט נִיחְט פֶער, דַאס נוּר אִיח דִי גַאנְצֶה אַרְבַּייט מַאחֶה",
+  "tr": "אֶס אִיסְט נִישְׁט פֶער, דַאס נוּר אִישׁ דִי גַאנְצֶה אַרְבַּייט מַאחֶה",
   "note": "fair = הוגן, מאנגלית ונשמע פֶער. dass שולח את mache לסוף. die ganze Arbeit = כל העבודה. nur ich = רק אני."
  },
  "sz_a_op_family_most": {
   "t": "Für mich ist die Familie das Wichtigste im Leben.",
-  "tr": "פִיר מִיח אִיסְט דִי פַמִילְיֶה דַאס וִיחְטִיגְסְטֶה אִים לֵיבֶּן",
+  "tr": "פִיר מִישׁ אִיסְט דִי פַמִילְיֶה דַאס וִישְׁטִיגְסְטֶה אִים לֵיבֶּן",
   "note": "das Wichtigste = הדבר הכי חשוב, תואר שהפך לשם עצם עם אות גדולה. im Leben = בחיים. die Familie = משפחה."
  },
  "sz_a_op_money_not_all": {
   "t": "Geld ist nicht alles, man muss das Leben auch genießen.",
-  "tr": "גֶלְד אִיסְט נִיחְט אַלֶס, מַאן מוּס דַאס לֵיבֶּן אַאוּך גֶנִיסֶן",
+  "tr": "גֶלְד אִיסְט נִישְׁט אַלֶס, מַאן מוּס דַאס לֵיבֶּן אַאוּך גֶנִיסֶן",
   "note": "das Geld = כסף, ביחיד. man muss = צריך (כללי). genießen = ליהנות, עם Akkusativ ישיר: das Leben genießen."
  },
  "sz_a_op_language_fun": {
@@ -1087,22 +1087,22 @@ LH.addItems("de", {
  },
  "sz_a_op_hotel_service": {
   "t": "Ich war positiv überrascht vom tollen Service im Hotel.",
-  "tr": "אִיח וַאר פּוֹזִיטִיף אִיבֶּרַאשְׁט פוֹם טוֹלֶן סֶרְוִויס אִים הוֹטֶל",
+  "tr": "אִישׁ וַאר פּוֹזִיטִיף אִיבֶּרַאשְׁט פוֹם טוֹלֶן סֶרְוִויס אִים הוֹטֶל",
   "note": "positiv überrascht = מופתע לטובה, לא משתנה לאישה. vom = von dem. der Service נשמע באנגלית. toll = מעולה."
  },
  "sz_a_op_disappointed": {
   "t": "Ich war vom Essen ein bisschen enttäuscht, ich hatte mehr erwartet.",
-  "tr": "אִיח וַאר פוֹם אֶסֶן אַיין בִּיסְחֶן אֶנְטוֹישְׁט, אִיח הַאטֶה מֵיר אֶרְוַארְטֶט",
+  "tr": "אִישׁ וַאר פוֹם אֶסֶן אַיין בִּיסְחֶן אֶנְטוֹישְׁט, אִישׁ הַאטֶה מֵיר אֶרְוַארְטֶט",
   "note": "enttäuscht von = מאוכזב מ-. ich hatte erwartet = ציפיתי (קודם לכן), עבר מוקדם. mehr = יותר."
  },
  "sz_a_op_not_bad_idea": {
   "t": "Das ist gar keine schlechte Idee, lass uns darüber nachdenken.",
-  "tr": "דַאס אִיסְט גַאר קַיינֶה שְׁלֶחְטֶה אִידֶה, לַאס אוּנְס דַארִיבֶּר נַאחְדֶנְקֶן",
+  "tr": "דַאס אִיסְט גַאר קַיינֶה שְׁלֶשְׁטֶה אִידֶה, לַאס אוּנְס דַארִיבֶּר נַאחְדֶנְקֶן",
   "note": "gar kein = בכלל לא. nachdenken über = לחשוב על, darüber = על זה. lass uns = בוא נ-."
  },
  "sz_a_op_too_far_walk": {
   "t": "Ich glaube, das ist zu weit, um zu Fuß zu gehen.",
-  "tr": "אִיח גְלַאוּבֶּה, דַאס אִיסְט צוּ וַייט, אוּם צוּ פוּס צוּ גֵיין",
+  "tr": "אִישׁ גְלַאוּבֶּה, דַאס אִיסְט צוּ וַייט, אוּם צוּ פוּס צוּ גֵיין",
   "note": "zu Fuß = ברגל. zu weit, um ... zu = רחוק מדי בשביל ל-. weit = רחוק. ה-zu הראשון = מדי, השני לפני המקור."
  },
  "sz_a_op_must_try_cake": {
@@ -1112,39 +1112,39 @@ LH.addItems("de", {
  },
  "sz_a_op_cheaper_online": {
   "t": "Ich finde, im Internet ist es billiger als im Laden.",
-  "tr": "אִיח פִינְדֶה, אִים אִינְטֶרְנֶט אִיסְט אֶס בִּילִיגֶר אַלְס אִים לַאדֶן",
+  "tr": "אִישׁ פִינְדֶה, אִים אִינְטֶרְנֶט אִיסְט אֶס בִּילִיגֶר אַלְס אִים לַאדֶן",
   "note": "billig = זול, billiger als = זול יותר מ-. der Laden = חנות. im Internet = באינטרנט, im = in dem."
  },
  "sz_a_op_rule_pointless": {
   "t": "Diese Regel finde ich ein bisschen überflüssig und unlogisch.",
-  "tr": "דִיזֶה רֵיגֶל פִינְדֶה אִיח אַיין בִּיסְחֶן אִיבֶּרְפְלִיסִיג אוּנְט אוּנְלוֹגִישׁ",
+  "tr": "דִיזֶה רֵיגֶל פִינְדֶה אִישׁ אַיין בִּיסְחֶן אִיבֶּרְפְלִיסִישׁ אוּנְט אוּנְלוֹגִישׁ",
   "note": "die Regel = כלל. überflüssig = מיותר. un- הופך למילה ההפוכה: unlogisch. diese Regel בהתחלה, אז finde ich."
  },
  "sz_a_op_hard_choose": {
   "t": "Beide Möglichkeiten sind gut, ich kann mich schwer entscheiden.",
-  "tr": "בַּיידֶה מֶגְלִיחְקַייטֶן זִינְד גוּט, אִיח קַאן מִיח שְׁוֵור אֶנְטְשַׁיידֶן",
+  "tr": "בַּיידֶה מֶגְלִישְׁקַייטֶן זִינְד גוּט, אִישׁ קַאן מִישׁ שְׁוֵור אֶנְטְשַׁיידֶן",
   "note": "beide = שתיהן/שניהם. sich entscheiden = לבחור, להחליט, עם mich. die Möglichkeit = אפשרות, -keit תמיד die."
  },
  "sz_a_op_fed_up_rain": {
   "t": "Ehrlich gesagt habe ich langsam genug von diesem Regen.",
-  "tr": "אֵירְלִיח גֶזַאגְט הַאבֶּה אִיח לַאנְגְזַאם גֶנוּג פוֹן דִיזֶם רֵיגֶן",
+  "tr": "אֵירְלִישׁ גֶזַאגְט הַאבֶּה אִישׁ לַאנְגְזַאם גֶנוּג פוֹן דִיזֶם רֵיגֶן",
   "note": "genug haben von = נמאס מ-. ehrlich gesagt = בכנות. langsam = כבר, אט אט. der Regen, ו-von + Dativ: diesem."
  }
 });
 LH.addItems("de", {
  "sz_a_op_proud_of_you": {
   "t": "Ich bin so stolz auf dich für das, was du gemacht hast.",
-  "tr": "אִיח בִּין זוֹ שְׁטוֹלְץ אָאוּף דִּיח פִיר דַּאס, וַאס דוּ גֶמַאכְט הַאסְט",
+  "tr": "אִישׁ בִּין זוֹ שְׁטוֹלְץ אָאוּף דִּישׁ פִיר דַּאס, וַאס דוּ גֶמַאכְט הַאסְט",
   "note": "stolz auf + אקוזטיב: stolz auf dich = גאה בך. was du gemacht hast = מה שעשית, הפועל בסוף."
  },
  "sz_a_op_hope_works": {
   "t": "Ich hoffe, dass es klappt, denn wir haben keinen anderen Plan.",
-  "tr": "אִיח הוֹפֶה, דַּאס אֶס קְלַאפְּט, דֶּן וִיר הָאבֶּן קַיינֶן אַנְדֶרֶן פְּלָאן",
+  "tr": "אִישׁ הוֹפֶה, דַּאס אֶס קְלַאפְּט, דֶּן וִיר הָאבֶּן קַיינֶן אַנְדֶרֶן פְּלָאן",
   "note": "dass שולח את הפועל לסוף: dass es klappt. denn = כי, בלי שינוי סדר. keinen = אין (der Plan, אקוזטיב)."
  },
  "sz_a_fam_siblings": {
   "t": "Ich habe zwei Brüder und eine kleine Schwester.",
-  "tr": "אִיח הָאבֶּה צְוַיי בְּרִידֶר אוּנְט אַיינֶה קְלַיינֶה שְׁוֶסְטֶר",
+  "tr": "אִישׁ הָאבֶּה צְוַיי בְּרִידֶר אוּנְט אַיינֶה קְלַיינֶה שְׁוֶסְטֶר",
   "note": "der Bruder, ברבים die Brüder (עם אומלאוט). die Schwester = אחות. Geschwister = אחים ואחיות יחד."
  },
  "sz_a_fam_brother_abroad": {
@@ -1154,17 +1154,17 @@ LH.addItems("de", {
  },
  "sz_a_fam_parents_married": {
   "t": "Meine Eltern sind seit fünfunddreißig Jahren verheiratet.",
-  "tr": "מַיינֶה אֶלְטֶרְן זִינְט זַייט פִינְפוּנְטְדְרַייסִיח יָארֶן פֶרְהַייְרָאטֶט",
+  "tr": "מַיינֶה אֶלְטֶרְן זִינְט זַייט פִינְפוּנְטְדְרַייסִישׁ יָארֶן פֶרְהַייְרָאטֶט",
   "note": "seit + דאטיב + הווה = כבר: seit Jahren. במספרים האחדות לפני העשרות: fünfunddreißig = חמש-ו-שלושים."
  },
  "sz_a_fam_grandpa_stories": {
   "t": "Mein Opa erzählt immer lustige Geschichten aus seiner Kindheit.",
-  "tr": "מַיין אוֹפָּה אֶרְצֶלְט אִימֶר לוּסְטִיגֶה גֶשִׁיחְטֶן אָאוּס זַיינֶר קִינְדְהַייט",
+  "tr": "מַיין אוֹפָּה אֶרְצֶלְט אִימֶר לוּסְטִיגֶה גֶשִׁישְׁטֶן אָאוּס זַיינֶר קִינְדְהַייט",
   "note": "erzählen = לספר. die Geschichte = סיפור (וגם היסטוריה). aus + דאטיב: aus seiner Kindheit. Opa = סבא בדיבור."
  },
  "sz_a_fam_look_like_mom": {
   "t": "Alle sagen, dass ich meiner Mutter sehr ähnlich sehe.",
-  "tr": "אַלֶה זָאגֶן, דַּאס אִיח מַיינֶר מוּטֶר זֶיר אֶנְלִיח זֶהֶה",
+  "tr": "אַלֶה זָאגֶן, דַּאס אִישׁ מַיינֶר מוּטֶר זֶיר אֶנְלִישׁ זֶהֶה",
   "note": "jemandem ähnlich sehen = להיות דומה ל-, עם דאטיב: meiner Mutter. אחרי dass הפועל sehe עובר לסוף."
  },
  "sz_a_fam_sister_doctor": {
@@ -1194,7 +1194,7 @@ LH.addItems("de", {
  },
  "sz_a_fam_dad_swim": {
   "t": "Mein Vater hat mir das Schwimmen beigebracht, als ich klein war.",
-  "tr": "מַיין פָאטֶר הַאט מִיר דַּאס שְׁוִימֶן בַּייגֶבְּרַאכְט, אַלְס אִיח קְלַיין וַאר",
+  "tr": "מַיין פָאטֶר הַאט מִיר דַּאס שְׁוִימֶן בַּייגֶבְּרַאכְט, אַלְס אִישׁ קְלַיין וַאר",
   "note": "beibringen = ללמד, את מי בדאטיב: mir. als = כש- בעבר, הפועל war בסוף."
  },
  "sz_a_fam_first_steps": {
@@ -1209,7 +1209,7 @@ LH.addItems("de", {
  },
  "sz_a_fam_made_up": {
   "t": "Ich habe mich gestern mit meinem Bruder gestritten, aber heute haben wir uns schon wieder vertragen.",
-  "tr": "אִיח הָאבֶּה מִיח גֶסְטֶרְן מִיט מַיינֶם בְּרוּדֶר גֶשְׁטְרִיטֶן, אָבֶּר הוֹיטֶה הָאבֶּן וִיר אוּנְס שׁוֹן וִידֶר פֶרְטְרָאגֶן",
+  "tr": "אִישׁ הָאבֶּה מִישׁ גֶסְטֶרְן מִיט מַיינֶם בְּרוּדֶר גֶשְׁטְרִיטֶן, אָבֶּר הוֹיטֶה הָאבֶּן וִיר אוּנְס שׁוֹן וִידֶר פֶרְטְרָאגֶן",
   "note": "sich streiten = לריב, sich vertragen = להשלים: פעלים חוזרים עם mich/uns. אחרי heute הפועל haben בא לפני wir."
  },
  "sz_a_fam_friend_first_grade": {
@@ -1219,7 +1219,7 @@ LH.addItems("de", {
  },
  "sz_a_fam_meet_girlfriend": {
   "t": "Ich möchte dir meine Freundin vorstellen, sie ist wunderbar.",
-  "tr": "אִיח מֶכְטֶה דִּיר מַיינֶה פְרוֹינְדִין פוֹרְשְׁטֶלֶן, זִי אִיסְט ווּנְדֶרְבָּאר",
+  "tr": "אִישׁ מֶשְׁטֶה דִּיר מַיינֶה פְרוֹינְדִין פוֹרְשְׁטֶלֶן, זִי אִיסְט ווּנְדֶרְבָּאר",
   "note": "jemandem jemanden vorstellen = להכיר (dir בדאטיב). meine Freundin = בת הזוג שלי; סתם חברה: eine Freundin von mir."
  },
  "sz_a_fam_broke_up": {
@@ -1229,7 +1229,7 @@ LH.addItems("de", {
  },
  "sz_a_fam_sister_engaged": {
   "t": "Meine Schwester hat sich letzte Woche verlobt, und die ganze Familie freut sich.",
-  "tr": "מַיינֶה שְׁוֶסְטֶר הַאט זִיח לֶצְטֶה ווֹחֶה פֶרְלוֹבְּט, אוּנְט דִּי גַאנְצֶה פַמִילְיֶה פְרוֹיְט זִיח",
+  "tr": "מַיינֶה שְׁוֶסְטֶר הַאט זִישׁ לֶצְטֶה ווֹחֶה פֶרְלוֹבְּט, אוּנְט דִּי גַאנְצֶה פַמִילְיֶה פְרוֹיְט זִישׁ",
   "note": "sich verloben = להתארס, sich freuen = לשמוח: שניהם עם sich. letzte Woche = בשבוע שעבר, בלי מילת יחס."
  },
  "sz_a_fam_baby_girl": {
@@ -1239,7 +1239,7 @@ LH.addItems("de", {
  },
  "sz_a_fam_miss_grandma": {
   "t": "Ich vermisse meine verstorbene Oma sehr.",
-  "tr": "אִיח פֶרְמִיסֶה מַיינֶה פֶרְשְׁטוֹרְבֶּנֶה אוֹמָה זֶיר",
+  "tr": "אִישׁ פֶרְמִיסֶה מַיינֶה פֶרְשְׁטוֹרְבֶּנֶה אוֹמָה זֶיר",
   "note": "vermissen = להתגעגע, עם מושא ישיר: ich vermisse sie. verstorben = שנפטרה (מנומס). אפשר גם: Sie fehlt mir."
  },
  "sz_a_fam_strict_parents": {
@@ -1249,7 +1249,7 @@ LH.addItems("de", {
  },
  "sz_a_fam_call_daily": {
   "t": "Ich rufe meine Eltern fast jeden Tag an.",
-  "tr": "אִיח רוּפֶה מַיינֶה אֶלְטֶרְן פַאסְט יֶדֶן טָאג אַן",
+  "tr": "אִישׁ רוּפֶה מַיינֶה אֶלְטֶרְן פַאסְט יֶדֶן טָאג אַן",
   "note": "anrufen = להתקשר, פועל מתפרק: ich rufe ... an. מתקשרים למישהו באקוזטיב: meine Eltern anrufen."
  },
  "sz_a_fam_neighbors_close": {
@@ -1259,37 +1259,37 @@ LH.addItems("de", {
  },
  "sz_a_fam_like_brother": {
   "t": "Ich vertraue ihm total, er ist wie ein Bruder für mich.",
-  "tr": "אִיח פֶרְטְרָאוּאֶה אִים טוֹטָאל, אֶר אִיסְט וִי אַיין בְּרוּדֶר פִיר מִיח",
+  "tr": "אִישׁ פֶרְטְרָאוּאֶה אִים טוֹטָאל, אֶר אִיסְט וִי אַיין בְּרוּדֶר פִיר מִישׁ",
   "note": "vertrauen + דאטיב: ich vertraue ihm = אני סומך עליו. für + אקוזטיב: für mich = בשבילי."
  },
  "sz_a_fam_funny_uncle": {
   "t": "Mein Onkel ist der lustigste Mensch, den ich kenne.",
-  "tr": "מַיין אוֹנְקֶל אִיסְט דֶר לוּסְטִיגְסְטֶה מֶנְשׁ, דֶּן אִיח קֶנֶה",
+  "tr": "מַיין אוֹנְקֶל אִיסְט דֶר לוּסְטִיגְסְטֶה מֶנְשׁ, דֶּן אִישׁ קֶנֶה",
   "note": "der lustigste = הכי מצחיק (סיומת -ste). den ich kenne = שאני מכיר, הפועל בסוף."
  },
  "sz_a_fam_twin_sisters": {
   "t": "Meine Schwestern sind Zwillinge, und ich kann sie nicht immer auseinanderhalten.",
-  "tr": "מַיינֶה שְׁוֶסְטֶרְן זִינְט צְוִילִינְגֶה, אוּנְט אִיח קַאן זִי נִיחְט אִימֶר אָאוּסַיינַאנְדֶרְהַאלְטֶן",
+  "tr": "מַיינֶה שְׁוֶסְטֶרְן זִינְט צְוִילִינְגֶה, אוּנְט אִישׁ קַאן זִי נִישְׁט אִימֶר אָאוּסַיינַאנְדֶרְהַאלְטֶן",
   "note": "der Zwilling = תאום, ברבים die Zwillinge גם לבנות. auseinanderhalten = להבדיל בין, אחרי kann בסוף."
  },
  "sz_a_fam_only_child": {
   "t": "Ich bin Einzelkind, deshalb wollte ich immer einen Bruder.",
-  "tr": "אִיח בִּין אַיינְצֶלְקִינְט, דֶּסְהַאלְבּ ווֹלְטֶה אִיח אִימֶר אַיינֶן בְּרוּדֶר",
+  "tr": "אִישׁ בִּין אַיינְצֶלְקִינְט, דֶּסְהַאלְבּ ווֹלְטֶה אִישׁ אִימֶר אַיינֶן בְּרוּדֶר",
   "note": "Einzelkind = ילד יחיד, בלי ein, וגם לבת. אחרי deshalb (לכן) הפועל wollte בא לפני ich."
  },
  "sz_a_fam_youngest": {
   "t": "Ich bin der Jüngste in der Familie, deshalb verwöhnen mich alle.",
-  "tr": "אִיח בִּין דֶר יִינְגְסְטֶה אִין דֶר פַמִילְיֶה, דֶּסְהַאלְבּ פֶרְוֶנֶן מִיח אַלֶה",
+  "tr": "אִישׁ בִּין דֶר יִינְגְסְטֶה אִין דֶר פַמִילְיֶה, דֶּסְהַאלְבּ פֶרְוֶנֶן מִישׁ אַלֶה",
   "note": "der Jüngste = הצעיר; לבת: die Jüngste. verwöhnen = לפנק. אחרי deshalb בא הפועל."
  },
  "sz_a_fam_kids_bedtime": {
   "t": "Ich muss los, weil ich die Kinder ins Bett bringe.",
-  "tr": "אִיח מוּס לוֹס, וַייל אִיח דִּי קִינְדֶר אִינְס בֶּט בְּרִינְגֶה",
+  "tr": "אִישׁ מוּס לוֹס, וַייל אִישׁ דִּי קִינְדֶר אִינְס בֶּט בְּרִינְגֶה",
   "note": "ich muss los = אני צריך ללכת (מדובר). weil שולח את הפועל לסוף. ins Bett bringen = להשכיב לישון."
  },
  "sz_a_fam_wife_cooks": {
   "t": "Meine Frau kocht am besten auf der ganzen Welt, aber sag das nicht meiner Mutter.",
-  "tr": "מַיינֶה פְרָאוּ קוֹחְט אַם בֶּסְטֶן אָאוּף דֶר גַאנְצֶן וֶלְט, אָבֶּר זָאג דַּאס נִיחְט מַיינֶר מוּטֶר",
+  "tr": "מַיינֶה פְרָאוּ קוֹחְט אַם בֶּסְטֶן אָאוּף דֶר גַאנְצֶן וֶלְט, אָבֶּר זָאג דַּאס נִישְׁט מַיינֶר מוּטֶר",
   "note": "am besten = הכי טוב (gut, besser, am besten). sag = ציווי ל-du. meiner Mutter = לאמא שלי (דאטיב)."
  },
  "sz_a_fam_husband_late": {
@@ -1304,7 +1304,7 @@ LH.addItems("de", {
  },
  "sz_a_fam_cousins_trip": {
   "t": "Jeden Sommer treffen sich alle Cousins und Cousinen zu einem gemeinsamen Ausflug.",
-  "tr": "יֶדֶן זוֹמֶר טְרֶפֶן זִיח אַלֶה קוּזֶנְס אוּנְט קוּזִינֶן צוּ אַיינֶם גֶמַיינְזָאמֶן אָאוּסְפְלוּג",
+  "tr": "יֶדֶן זוֹמֶר טְרֶפֶן זִישׁ אַלֶה קוּזֶנְס אוּנְט קוּזִינֶן צוּ אַיינֶם גֶמַיינְזָאמֶן אָאוּסְפְלוּג",
   "note": "sich treffen = להיפגש. jeden Sommer = כל קיץ, ואחריו הפועל. der Ausflug = טיול יום."
  },
  "sz_a_fam_grew_apart": {
@@ -1314,22 +1314,22 @@ LH.addItems("de", {
  },
  "sz_a_fam_son_new_friend": {
   "t": "Mein Sohn hat in der Klasse einen neuen Freund gefunden und ist überglücklich.",
-  "tr": "מַיין זוֹן הַאט אִין דֶר קְלַאסֶה אַיינֶן נוֹיֶן פְרוֹינְט גֶפוּנְדֶן אוּנְט אִיסְט אִיבֶּרְגְלִיקְלִיח",
+  "tr": "מַיין זוֹן הַאט אִין דֶר קְלַאסֶה אַיינֶן נוֹיֶן פְרוֹינְט גֶפוּנְדֶן אוּנְט אִיסְט אִיבֶּרְגְלִיקְלִישׁ",
   "note": "finden – gefunden = מצא. einen neuen Freund = אקוזטיב זכר. überglücklich = מאושר מאוד."
  },
  "sz_a_fam_dad_retired": {
   "t": "Mein Vater ist in Rente gegangen und kümmert sich jetzt um den Garten.",
-  "tr": "מַיין פָאטֶר אִיסְט אִין רֶנְטֶה גֶגַאנְגֶן אוּנְט קִימֶרְט זִיח יֶצְט אוּם דֶּן גַארְטֶן",
+  "tr": "מַיין פָאטֶר אִיסְט אִין רֶנְטֶה גֶגַאנְגֶן אוּנְט קִימֶרְט זִישׁ יֶצְט אוּם דֶּן גַארְטֶן",
   "note": "in Rente gehen = לצאת לפנסיה, עבר עם sein. sich kümmern um = לטפל ב-, עם אקוזטיב."
  },
  "sz_a_fam_mom_worries": {
   "t": "Meine Mutter macht sich immer Sorgen, wenn ich spät nach Hause komme.",
-  "tr": "מַיינֶה מוּטֶר מַאכְט זִיח אִימֶר זוֹרְגֶן, וֶן אִיח שְׁפֶּט נָאח הָאוּזֶה קוֹמֶה",
+  "tr": "מַיינֶה מוּטֶר מַאכְט זִישׁ אִימֶר זוֹרְגֶן, וֶן אִישׁ שְׁפֶּט נָאח הָאוּזֶה קוֹמֶה",
   "note": "sich Sorgen machen = לדאוג. wenn = כש- (בכל פעם), הפועל komme בסוף. nach Hause = הביתה."
  },
  "sz_a_fam_promised_mom": {
   "t": "Ich habe meiner Mutter versprochen, dass ich morgen zum Abendessen komme.",
-  "tr": "אִיח הָאבֶּה מַיינֶר מוּטֶר פֶרְשְׁפְּרוֹחֶן, דַּאס אִיח מוֹרְגֶן צוּם אָבֶּנְטְאֶסֶן קוֹמֶה",
+  "tr": "אִישׁ הָאבֶּה מַיינֶר מוּטֶר פֶרְשְׁפְּרוֹחֶן, דַּאס אִישׁ מוֹרְגֶן צוּם אָבֶּנְטְאֶסֶן קוֹמֶה",
   "note": "versprechen + דאטיב: meiner Mutter. dass שולח את komme לסוף. עתיד בדיבור = הווה + morgen."
  },
  "sz_a_fam_brother_in_law": {
@@ -1344,7 +1344,7 @@ LH.addItems("de", {
  },
  "sz_a_fam_kids_remote": {
   "t": "Die Kinder streiten sich ständig um die Fernbedienung.",
-  "tr": "דִּי קִינְדֶר שְׁטְרַייטֶן זִיח שְׁטֶנְדִיח אוּם דִּי פֶרְנְבֶּדִינוּנְג",
+  "tr": "דִּי קִינְדֶר שְׁטְרַייטֶן זִישׁ שְׁטֶנְדִישׁ אוּם דִּי פֶרְנְבֶּדִינוּנְג",
   "note": "sich streiten um = לריב על. ständig = כל הזמן. die Fernbedienung = השלט (מילולית: הפעלה מרחוק)."
  },
  "sz_a_fam_grandchildren": {
@@ -1354,7 +1354,7 @@ LH.addItems("de", {
  },
  "sz_a_fam_how_met": {
   "t": "Wie habt ihr euch kennengelernt? Ich höre solche Geschichten gern.",
-  "tr": "וִי הַאבְּט אִיר אוֹיח קֶנֶנְגֶלֶרְנְט? אִיח הֶרֶה זוֹלְחֶה גֶשִׁיחְטֶן גֶרְן",
+  "tr": "וִי הַאבְּט אִיר אוֹישׁ קֶנֶנְגֶלֶרְנְט? אִישׁ הֶרֶה זוֹלְשֶׁה גֶשִׁישְׁטֶן גֶרְן",
   "note": "ihr = אתם, euch = אתכם. sich kennenlernen = להכיר. gern אחרי פועל = אוהב: ich höre gern = אני אוהב לשמוע."
  },
  "sz_a_fam_seven_years": {
@@ -1364,7 +1364,7 @@ LH.addItems("de", {
  },
  "sz_a_fam_anniversary": {
   "t": "Morgen ist unser Hochzeitstag, und ich plane eine Überraschung.",
-  "tr": "מוֹרְגֶן אִיסְט אוּנְזֶר הוֹחְצַייטְסְטָאג, אוּנְט אִיח פְּלָאנֶה אַיינֶה אִיבֶּרְרַאשׁוּנְג",
+  "tr": "מוֹרְגֶן אִיסְט אוּנְזֶר הוֹחְצַייטְסְטָאג, אוּנְט אִישׁ פְּלָאנֶה אַיינֶה אִיבֶּרְרַאשׁוּנְג",
   "note": "der Hochzeitstag = יום הנישואים (Hochzeit + Tag, מילה אחת מחוברת). die Überraschung = הפתעה. planen = לתכנן."
  },
  "sz_a_fam_friend_moved": {
@@ -1374,22 +1374,22 @@ LH.addItems("de", {
  },
  "sz_a_fam_grow_fast": {
   "t": "Die Kinder werden so schnell groß, das ist unglaublich.",
-  "tr": "דִּי קִינְדֶר וֶרְדֶן זוֹ שְׁנֶל גְרוֹס, דַּאס אִיסְט אוּנְגְלָאוּבְּלִיח",
+  "tr": "דִּי קִינְדֶר וֶרְדֶן זוֹ שְׁנֶל גְרוֹס, דַּאס אִיסְט אוּנְגְלָאוּבְּלִישׁ",
   "note": "groß werden = לגדול (מילולית: להיעשות גדול). unglaublich = לא ייאמן. schnell = מהר."
  },
  "sz_a_fam_homework_help": {
   "t": "Jeden Abend helfe ich meiner Tochter bei den Hausaufgaben.",
-  "tr": "יֶדֶן אָבֶּנְט הֶלְפֶה אִיח מַיינֶר טוֹחְטֶר בַּיי דֶּן הָאוּסְאָאוּפְגָאבֶּן",
+  "tr": "יֶדֶן אָבֶּנְט הֶלְפֶה אִישׁ מַיינֶר טוֹחְטֶר בַּיי דֶּן הָאוּסְאָאוּפְגָאבֶּן",
   "note": "helfen + דאטיב: meiner Tochter. helfen bei = לעזור ב-. die Hausaufgaben = שיעורי בית. jeden Abend ואז הפועל."
  },
  "sz_a_fam_music_from_dad": {
   "t": "Die Liebe zur Musik habe ich von meinem Vater.",
-  "tr": "דִּי לִיבֶּה צוּר מוּזִיק הָאבֶּה אִיח פוֹן מַיינֶם פָאטֶר",
+  "tr": "דִּי לִיבֶּה צוּר מוּזִיק הָאבֶּה אִישׁ פוֹן מַיינֶם פָאטֶר",
   "note": "die Liebe zu = האהבה ל-, zur = zu der. המשפט מתחיל במושא, והפועל habe נשאר במקום השני."
  },
  "sz_a_fam_holidays_family": {
   "t": "Die Feiertage verbringe ich immer am liebsten mit der Familie.",
-  "tr": "דִּי פַייֶרְטָאגֶה פֶרְבְּרִינְגֶה אִיח אִימֶר אַם לִיבְּסְטֶן מִיט דֶר פַמִילְיֶה",
+  "tr": "דִּי פַייֶרְטָאגֶה פֶרְבְּרִינְגֶה אִישׁ אִימֶר אַם לִיבְּסְטֶן מִיט דֶר פַמִילְיֶה",
   "note": "am liebsten = הכי אוהב, מעדיף (gern, lieber, am liebsten). verbringen = לבלות זמן. die Feiertage = החגים."
  },
  "sz_a_fam_dog_family": {
@@ -1404,7 +1404,7 @@ LH.addItems("de", {
  },
  "sz_a_fam_now_uncle": {
   "t": "Ich bin jetzt Onkel, denn meine Schwester hat heute Morgen einen Sohn bekommen.",
-  "tr": "אִיח בִּין יֶצְט אוֹנְקֶל, דֶּן מַיינֶה שְׁוֶסְטֶר הַאט הוֹיטֶה מוֹרְגֶן אַיינֶן זוֹן בֶּקוֹמֶן",
+  "tr": "אִישׁ בִּין יֶצְט אוֹנְקֶל, דֶּן מַיינֶה שְׁוֶסְטֶר הַאט הוֹיטֶה מוֹרְגֶן אַיינֶן זוֹן בֶּקוֹמֶן",
   "note": "Onkel בלי ein (תפקיד). heute Morgen = הבוקר. einen Sohn bekommen = ללדת בן. לאישה: Tante."
  },
  "sz_a_fam_respect_elders": {
@@ -1424,7 +1424,7 @@ LH.addItems("de", {
  },
  "sz_a_home_coffee_first": {
   "t": "Jeden Morgen trinke ich einen Kaffee, bevor ich irgendetwas anderes mache.",
-  "tr": "יֶדֶן מוֹרְגֶן טְרִינְקֶה אִיח אַיינֶן קַאפֶה, בֶּפוֹר אִיח אִירְגֶנְטְאֶטְוַאס אַנְדֶרֶס מַאחֶה",
+  "tr": "יֶדֶן מוֹרְגֶן טְרִינְקֶה אִישׁ אַיינֶן קַאפֶה, בֶּפוֹר אִישׁ אִירְגֶנְטְאֶטְוַאס אַנְדֶרֶס מַאחֶה",
   "note": "bevor = לפני ש-, שולח את mache לסוף. אחרי jeden Morgen הפועל trinke בא לפני ich."
  },
  "sz_a_home_trash_full": {
@@ -1434,7 +1434,7 @@ LH.addItems("de", {
  },
  "sz_a_home_dishes_turn": {
   "t": "Heute bist du mit dem Abwasch dran, ich habe gestern gespült.",
-  "tr": "הוֹיטֶה בִּיסְט דוּ מִיט דֶם אַבְּוַאשׁ דְּרַאן, אִיח הָאבֶּה גֶסְטֶרְן גֶשְׁפִּילְט",
+  "tr": "הוֹיטֶה בִּיסְט דוּ מִיט דֶם אַבְּוַאשׁ דְּרַאן, אִישׁ הָאבֶּה גֶסְטֶרְן גֶשְׁפִּילְט",
   "note": "du bist dran = תורך. spülen = לשטוף כלים, der Abwasch = הכלים. Perfekt: habe ... gespült."
  },
  "sz_a_home_fridge_empty": {
@@ -1444,22 +1444,22 @@ LH.addItems("de", {
  },
  "sz_a_home_laundry": {
   "t": "Ich wasche die Wäsche, und du hängst sie auf.",
-  "tr": "אִיח וַאשֶׁה דִּי וֶשֶׁה, אוּנְט דוּ הֶנְגְסְט זִי אָאוּף",
+  "tr": "אִישׁ וַאשֶׁה דִּי וֶשֶׁה, אוּנְט דוּ הֶנְגְסְט זִי אָאוּף",
   "note": "die Wäsche = הכביסה. aufhängen = לתלות, מתפרק: du hängst sie auf. ההווה משמש גם לעתיד."
  },
  "sz_a_home_heating_broken": {
   "t": "Die Heizung funktioniert nicht, und nachts ist es zu Hause sehr kalt.",
-  "tr": "דִּי הַייצוּנְג פוּנְקְצְיוֹנִירְט נִיחְט, אוּנְט נַאחְטְס אִיסְט אֶס צוּ הָאוּזֶה זֶיר קַאלְט",
+  "tr": "דִּי הַייצוּנְג פוּנְקְצְיוֹנִירְט נִישְׁט, אוּנְט נַאחְטְס אִיסְט אֶס צוּ הָאוּזֶה זֶיר קַאלְט",
   "note": "es ist kalt = קר (תמיד עם es). nachts = בלילה. zu Hause = בבית; nach Hause = הביתה."
  },
  "sz_a_home_tap_dripping": {
   "t": "Der Wasserhahn in der Küche tropft schon seit einer Woche, wir brauchen einen Klempner.",
-  "tr": "דֶר וַאסֶרְהָאן אִין דֶר קִיחֶה טְרוֹפְּפְט שׁוֹן זַייט אַיינֶר ווֹחֶה, וִיר בְּרָאוּחֶן אַיינֶן קְלֶמְפְּנֶר",
+  "tr": "דֶר וַאסֶרְהָאן אִין דֶר קִישֶׁה טְרוֹפְּפְט שׁוֹן זַייט אַיינֶר ווֹחֶה, וִיר בְּרָאוּחֶן אַיינֶן קְלֶמְפְּנֶר",
   "note": "seit + הווה = כבר: tropft seit einer Woche. der Wasserhahn = ברז. der Klempner = שרברב."
  },
  "sz_a_home_lights_off": {
   "t": "Vergiss nicht, das Licht auszumachen, wenn du aus dem Zimmer gehst.",
-  "tr": "פֶרְגִיס נִיחְט, דַּאס לִיחְט אָאוּסְצוּמַאחֶן, וֶן דוּ אָאוּס דֶם צִימֶר גֶהְסְט",
+  "tr": "פֶרְגִיס נִישְׁט, דַּאס לִישְׁט אָאוּסְצוּמַאחֶן, וֶן דוּ אָאוּס דֶם צִימֶר גֶהְסְט",
   "note": "ausmachen = לכבות; zu נכנס באמצע: auszumachen. vergiss = ציווי ל-du. wenn = כש-, הפועל gehst בסוף."
  },
  "sz_a_home_baby_sleeping": {
@@ -1469,7 +1469,7 @@ LH.addItems("de", {
  },
  "sz_a_home_vacuum_cat": {
   "t": "Ich sauge jeden Tag das Wohnzimmer, wegen der Katzenhaare.",
-  "tr": "אִיח זָאוּגֶה יֶדֶן טָאג דַּאס ווֹנְצִימֶר, וֶגֶן דֶר קַאצֶנְהָארֶה",
+  "tr": "אִישׁ זָאוּגֶה יֶדֶן טָאג דַּאס ווֹנְצִימֶר, וֶגֶן דֶר קַאצֶנְהָארֶה",
   "note": "saugen = לשאוב אבק. wegen + גניטיב = בגלל: wegen der Katzenhaare. das Wohnzimmer = סלון."
  },
  "sz_a_home_dinner_wish": {
@@ -1479,12 +1479,12 @@ LH.addItems("de", {
  },
  "sz_a_home_set_table": {
   "t": "Kannst du den Tisch decken? Das Essen ist fast fertig.",
-  "tr": "קַאנְסְט דוּ דֶּן טִישׁ דֶּקֶן? דַּאס אֶסֶן אִיסְט פַאסְט פֶרְטִיח",
+  "tr": "קַאנְסְט דוּ דֶּן טִישׁ דֶּקֶן? דַּאס אֶסֶן אִיסְט פַאסְט פֶרְטִישׁ",
   "note": "den Tisch decken = לערוך את השולחן. fertig = מוכן. kannst du = אתה יכול (בקשה מנומסת)."
  },
  "sz_a_home_water_plants": {
   "t": "Gieß bitte die Blumen, während ich im Urlaub bin.",
-  "tr": "גִיס בִּיטֶה דִּי בְּלוּמֶן, וֶרֶנְט אִיח אִים אוּרְלָאוּבּ בִּין",
+  "tr": "גִיס בִּיטֶה דִּי בְּלוּמֶן, וֶרֶנְט אִישׁ אִים אוּרְלָאוּבּ בִּין",
   "note": "gießen = להשקות. während = בזמן ש-, הפועל bin בסוף. im Urlaub = בחופשה. die Blumen = פרחים, גם עציצים."
  },
  "sz_a_home_upstairs_noise": {
@@ -1509,32 +1509,32 @@ LH.addItems("de", {
  },
  "sz_a_home_internet_slow": {
   "t": "Das Internet zu Hause ist heute total langsam, ich kann nicht arbeiten.",
-  "tr": "דַּאס אִינְטֶרְנֶט צוּ הָאוּזֶה אִיסְט הוֹיטֶה טוֹטָאל לַאנְגְזָאם, אִיח קַאן נִיחְט אַרְבַּייטֶן",
+  "tr": "דַּאס אִינְטֶרְנֶט צוּ הָאוּזֶה אִיסְט הוֹיטֶה טוֹטָאל לַאנְגְזָאם, אִישׁ קַאן נִישְׁט אַרְבַּייטֶן",
   "note": "langsam = איטי. ich kann nicht + מקור בסוף. total = ממש, בדיבור."
  },
  "sz_a_home_car_keys": {
   "t": "Wo hast du die Autoschlüssel hingelegt? Ich finde sie nicht.",
-  "tr": "ווֹ הַאסְט דוּ דִּי אָאוּטוֹשְׁלִיסֶל הִינְגֶלֶגְט? אִיח פִינְדֶה זִי נִיחְט",
+  "tr": "ווֹ הַאסְט דוּ דִּי אָאוּטוֹשְׁלִיסֶל הִינְגֶלֶגְט? אִישׁ פִינְדֶה זִי נִישְׁט",
   "note": "hinlegen = לשים. der Schlüssel, ברבים die Schlüssel, לכן sie = אותם. nicht בסוף."
  },
  "sz_a_home_make_bed": {
   "t": "Jeden Morgen mache ich mein Bett, bevor ich aus dem Haus gehe.",
-  "tr": "יֶדֶן מוֹרְגֶן מַאחֶה אִיח מַיין בֶּט, בֶּפוֹר אִיח אָאוּס דֶם הָאוּס גֶהֶה",
+  "tr": "יֶדֶן מוֹרְגֶן מַאחֶה אִישׁ מַיין בֶּט, בֶּפוֹר אִישׁ אָאוּס דֶם הָאוּס גֶהֶה",
   "note": "das Bett machen = לסדר את המיטה. bevor שולח gehe לסוף. aus dem Haus gehen = לצאת מהבית."
  },
  "sz_a_home_shower_then_eat": {
   "t": "Ich gehe kurz duschen, und danach essen wir.",
-  "tr": "אִיח גֶהֶה קוּרְץ דּוּשֶׁן, אוּנְט דָּאנָאח אֶסֶן וִיר",
+  "tr": "אִישׁ גֶהֶה קוּרְץ דּוּשֶׁן, אוּנְט דָּאנָאח אֶסֶן וִיר",
   "note": "gehen + מקור = הולך ל-: duschen gehen. danach = אחר כך, ואחריו הפועל essen לפני wir."
  },
  "sz_a_home_bus_seven": {
   "t": "Ich fahre jeden Tag mit dem Bus um sieben zur Arbeit.",
-  "tr": "אִיח פָארֶה יֶדֶן טָאג מִיט דֶם בּוּס אוּם זִיבֶּן צוּר אַרְבַּייט",
+  "tr": "אִישׁ פָארֶה יֶדֶן טָאג מִיט דֶם בּוּס אוּם זִיבֶּן צוּר אַרְבַּייט",
   "note": "fahren mit + דאטיב = לנסוע ב-: mit dem Bus. um sieben = בשבע. zur Arbeit = לעבודה."
  },
  "sz_a_home_walk_dog": {
   "t": "Ich gehe zweimal am Tag mit dem Hund raus.",
-  "tr": "אִיח גֶהֶה צְוַיימַאל אַם טָאג מִיט דֶם הוּנְט רָאוּס",
+  "tr": "אִישׁ גֶהֶה צְוַיימַאל אַם טָאג מִיט דֶם הוּנְט רָאוּס",
   "note": "mit dem Hund rausgehen = להוציא את הכלב. zweimal am Tag = פעמיים ביום. mit + דאטיב."
  },
  "sz_a_home_clean_together": {
@@ -1554,12 +1554,12 @@ LH.addItems("de", {
  },
  "sz_a_home_alarm_failed": {
   "t": "Der Wecker hat nicht geklingelt, und ich bin zu spät zur Arbeit gekommen.",
-  "tr": "דֶר וֶקֶר הַאט נִיחְט גֶקְלִינְגֶלְט, אוּנְט אִיח בִּין צוּ שְׁפֶּט צוּר אַרְבַּייט גֶקוֹמֶן",
+  "tr": "דֶר וֶקֶר הַאט נִישְׁט גֶקְלִינְגֶלְט, אוּנְט אִישׁ בִּין צוּ שְׁפֶּט צוּר אַרְבַּייט גֶקוֹמֶן",
   "note": "der Wecker = שעון מעורר. zu spät kommen = לאחר, עבר עם sein. klingeln = לצלצל."
  },
  "sz_a_home_power_out": {
   "t": "Im ganzen Gebäude ist der Strom ausgefallen, also geht der Aufzug nicht.",
-  "tr": "אִים גַאנְצֶן גֶבּוֹידֶה אִיסְט דֶר שְׁטְרוֹם אָאוּסְגֶפַאלֶן, אַלְזוֹ גֶהְט דֶר אָאוּפְצוּג נִיחְט",
+  "tr": "אִים גַאנְצֶן גֶבּוֹידֶה אִיסְט דֶר שְׁטְרוֹם אָאוּסְגֶפַאלֶן, אַלְזוֹ גֶהְט דֶר אָאוּפְצוּג נִישְׁט",
   "note": "der Strom fällt aus = יש הפסקת חשמל. der Aufzug geht nicht = המעלית לא עובדת. אחרי also בא הפועל."
  },
  "sz_a_home_elevator_stuck": {
@@ -1569,37 +1569,37 @@ LH.addItems("de", {
  },
  "sz_a_home_shopping_list": {
   "t": "Schreib eine Einkaufsliste, damit wir nichts vergessen.",
-  "tr": "שְׁרַייבּ אַיינֶה אַיינְקָאוּפְסְלִיסְטֶה, דַּאמִיט וִיר נִיחְטְס פֶרְגֶסֶן",
+  "tr": "שְׁרַייבּ אַיינֶה אַיינְקָאוּפְסְלִיסְטֶה, דַּאמִיט וִיר נִישְׁטְס פֶרְגֶסֶן",
   "note": "damit = כדי ש-, הפועל vergessen בסוף. nichts = כלום, בלי שלילה נוספת (לא 'nicht nichts'). schreib = ציווי."
  },
  "sz_a_home_milk_bread": {
   "t": "Kauf bitte auf dem Heimweg Milch und Brot.",
-  "tr": "קָאוּף בִּיטֶה אָאוּף דֶם הַיימְוֶג מִילְח אוּנְט בְּרוֹט",
+  "tr": "קָאוּף בִּיטֶה אָאוּף דֶם הַיימְוֶג מִילְשׁ אוּנְט בְּרוֹט",
   "note": "auf dem Heimweg = בדרך הביתה. kauf = ציווי ל-du. Milch ו-Brot בלי ארטיקל, כמות לא מוגדרת."
  },
  "sz_a_home_food_ready": {
   "t": "Das Essen ist fertig, kommt an den Tisch, bevor es kalt wird!",
-  "tr": "דַּאס אֶסֶן אִיסְט פֶרְטִיח, קוֹמְט אַן דֶּן טִישׁ, בֶּפוֹר אֶס קַאלְט וִירְט!",
+  "tr": "דַּאס אֶסֶן אִיסְט פֶרְטִישׁ, קוֹמְט אַן דֶּן טִישׁ, בֶּפוֹר אֶס קַאלְט וִירְט!",
   "note": "kommt = ציווי לרבים (ihr). an den Tisch = לשולחן (אקוזטיב לכיוון). kalt werden = להתקרר."
  },
  "sz_a_home_tv_lower": {
   "t": "Mach den Fernseher ein bisschen leiser, ich versuche zu schlafen.",
-  "tr": "מַאח דֶּן פֶרְנְזֶהֶר אַיין בִּיסְחֶן לַייזֶר, אִיח פֶרְזוּחֶה צוּ שְׁלָאפֶן",
+  "tr": "מַאח דֶּן פֶרְנְזֶהֶר אַיין בִּיסְחֶן לַייזֶר, אִישׁ פֶרְזוּחֶה צוּ שְׁלָאפֶן",
   "note": "leiser machen = להנמיך (leise = שקט, leiser = שקט יותר). ein bisschen = קצת. versuchen zu + מקור."
  },
  "sz_a_home_opened_window": {
   "t": "Ich habe das Fenster aufgemacht, weil es im Zimmer sehr warm ist.",
-  "tr": "אִיח הָאבֶּה דַּאס פֶנְסְטֶר אָאוּפְגֶמַאכְט, וַייל אֶס אִים צִימֶר זֶיר וַארְם אִיסְט",
+  "tr": "אִישׁ הָאבֶּה דַּאס פֶנְסְטֶר אָאוּפְגֶמַאכְט, וַייל אֶס אִים צִימֶר זֶיר וַארְם אִיסְט",
   "note": "aufmachen = לפתוח, בעבר: aufgemacht (ge באמצע). weil שולח את ist לסוף."
  },
  "sz_a_home_read_before_bed": {
   "t": "Abends lese ich gern ein Buch vor dem Schlafen.",
-  "tr": "אָבֶּנְטְס לֶזֶה אִיח גֶרְן אַיין בּוּח פוֹר דֶם שְׁלָאפֶן",
+  "tr": "אָבֶּנְטְס לֶזֶה אִישׁ גֶרְן אַיין בּוּח פוֹר דֶם שְׁלָאפֶן",
   "note": "abends = בערב (בכל ערב). gern = אוהב לעשות. vor dem Schlafen = לפני השינה: פועל כשם עצם, באות גדולה."
  },
  "sz_a_home_cook_week": {
   "t": "Am Sonntag koche ich Essen für die ganze Woche.",
-  "tr": "אַם זוֹנְטָאג קוֹחֶה אִיח אֶסֶן פִיר דִּי גַאנְצֶה ווֹחֶה",
+  "tr": "אַם זוֹנְטָאג קוֹחֶה אִישׁ אֶסֶן פִיר דִּי גַאנְצֶה ווֹחֶה",
   "note": "Sonntag = יום ראשון, יום המנוחה בגרמניה. am + יום. für + אקוזטיב: für die ganze Woche."
  },
  "sz_a_home_recycling": {
@@ -1619,37 +1619,37 @@ LH.addItems("de", {
  },
  "sz_a_home_garden_dayoff": {
   "t": "An meinem freien Tag arbeite ich morgens gern im Garten.",
-  "tr": "אַן מַיינֶם פְרַייֶן טָאג אַרְבַּייטֶה אִיח מוֹרְגֶנְס גֶרְן אִים גַארְטֶן",
+  "tr": "אַן מַיינֶם פְרַייֶן טָאג אַרְבַּייטֶה אִישׁ מוֹרְגֶנְס גֶרְן אִים גַארְטֶן",
   "note": "an + דאטיב ליום: an meinem freien Tag. morgens = בבוקר. gern = אוהב. im Garten = בגינה."
  },
  "sz_a_home_air_con": {
   "t": "Können wir die Klimaanlage anmachen? Ich sterbe vor Hitze.",
-  "tr": "קֶנֶן וִיר דִּי קְלִימָאאַנְלָאגֶה אַנְמַאחֶן? אִיח שְׁטֶרְבֶּה פוֹר הִיצֶה",
+  "tr": "קֶנֶן וִיר דִּי קְלִימָאאַנְלָאגֶה אַנְמַאחֶן? אִישׁ שְׁטֶרְבֶּה פוֹר הִיצֶה",
   "note": "anmachen = להדליק, אחרי können בסוף. die Klimaanlage = מזגן. vor Hitze sterben = למות מחום, כמו בעברית."
  },
  "sz_a_home_kids_breakfast": {
   "t": "Ich mache den Kindern Frühstück, bevor sie zur Schule gehen.",
-  "tr": "אִיח מַאחֶה דֶּן קִינְדֶרְן פְרִישְׁטִיק, בֶּפוֹר זִי צוּר שׁוּלֶה גֶהֶן",
+  "tr": "אִישׁ מַאחֶה דֶּן קִינְדֶרְן פְרִישְׁטִיק, בֶּפוֹר זִי צוּר שׁוּלֶה גֶהֶן",
   "note": "den Kindern = לילדים (דאטיב רבים, מוסיפים n). das Frühstück = ארוחת בוקר. bevor שולח gehen לסוף."
  },
  "sz_a_home_sandwich_table": {
   "t": "Vergiss nicht das Sandwich, das ich dir gemacht habe, es liegt auf dem Tisch.",
-  "tr": "פֶרְגִיס נִיחְט דַּאס סֶנְדְוִיטְשׁ, דַּאס אִיח דִּיר גֶמַאכְט הָאבֶּה, אֶס לִיגְט אָאוּף דֶם טִישׁ",
+  "tr": "פֶרְגִיס נִישְׁט דַּאס סֶנְדְוִיטְשׁ, דַּאס אִישׁ דִּיר גֶמַאכְט הָאבֶּה, אֶס לִיגְט אָאוּף דֶם טִישׁ",
   "note": "das ich dir gemacht habe = שהכנתי לך: das = ש-, הפועל בסוף. liegen = מונח. auf dem Tisch = דאטיב (מיקום)."
  },
  "sz_a_home_house_messy": {
   "t": "Bei mir ist totales Chaos, weil ich keine Zeit zum Putzen hatte.",
-  "tr": "בַּיי מִיר אִיסְט טוֹטָאלֶס קָאאוֹס, וַייל אִיח קַיינֶה צַייט צוּם פּוּצֶן הַאטֶה",
+  "tr": "בַּיי מִיר אִיסְט טוֹטָאלֶס קָאאוֹס, וַייל אִישׁ קַיינֶה צַייט צוּם פּוּצֶן הַאטֶה",
   "note": "bei mir = אצלי בבית. keine Zeit zum Putzen = אין זמן לנקות. weil שולח את hatte לסוף. Chaos נקרא קָא-אוֹס."
  },
  "sz_a_home_cant_find_remote": {
   "t": "Ich finde die Fernbedienung nicht, hast du sie zufällig gesehen?",
-  "tr": "אִיח פִינְדֶה דִּי פֶרְנְבֶּדִינוּנְג נִיחְט, הַאסְט דוּ זִי צוּפֶלִיח גֶזֶהֶן?",
+  "tr": "אִישׁ פִינְדֶה דִּי פֶרְנְבֶּדִינוּנְג נִישְׁט, הַאסְט דוּ זִי צוּפֶלִישׁ גֶזֶהֶן?",
   "note": "die Fernbedienung נקבה, לכן sie = אותו. zufällig = במקרה. nicht בא אחרי המושא."
  },
  "sz_a_home_moving_packing": {
   "t": "Wir ziehen nächsten Monat um, und noch ist nichts gepackt.",
-  "tr": "וִיר צִיהֶן נֶכְסְטֶן מוֹנַאט אוּם, אוּנְט נוֹח אִיסְט נִיחְטְס גֶפַּאקְט",
+  "tr": "וִיר צִיהֶן נֶכְסְטֶן מוֹנַאט אוּם, אוּנְט נוֹח אִיסְט נִישְׁטְס גֶפַּאקְט",
   "note": "umziehen = לעבור דירה, מתפרק: wir ziehen ... um. noch nichts = עוד כלום. gepackt = ארוז."
  },
  "sz_a_home_landlord_boiler": {
@@ -1674,12 +1674,12 @@ LH.addItems("de", {
  },
  "sz_a_home_iron_shirt": {
   "t": "Ich muss vor dem Termin noch ein Hemd bügeln.",
-  "tr": "אִיח מוּס פוֹר דֶם טֶרְמִין נוֹח אַיין הֶמְט בִּיגֶלְן",
+  "tr": "אִישׁ מוּס פוֹר דֶם טֶרְמִין נוֹח אַיין הֶמְט בִּיגֶלְן",
   "note": "bügeln = לגהץ, בסוף אחרי muss. der Termin = פגישה קבועה. das Hemd = חולצה מכופתרת."
  },
  "sz_a_home_electric_bill": {
   "t": "Ich muss die Stromrechnung bis Ende des Monats bezahlen.",
-  "tr": "אִיח מוּס דִּי שְׁטְרוֹמְרֶחְנוּנְג בִּיס אֶנְדֶה דֶס מוֹנַאטְס בֶּצָאלֶן",
+  "tr": "אִישׁ מוּס דִּי שְׁטְרוֹמְרֶשְׁנוּנְג בִּיס אֶנְדֶה דֶס מוֹנַאטְס בֶּצָאלֶן",
   "note": "die Stromrechnung = חשבון חשמל (Strom + Rechnung). bis Ende des Monats = עד סוף החודש (גניטיב)."
  },
  "sz_a_home_spider": {
@@ -1689,127 +1689,127 @@ LH.addItems("de", {
  },
  "sz_a_home_smells_good": {
   "t": "Was riecht hier so gut? Was kochst du?",
-  "tr": "וַאס רִיחְט הִיר זוֹ גוּט? וַאס קוֹחְסְט דוּ?",
+  "tr": "וַאס רִישְׁט הִיר זוֹ גוּט? וַאס קוֹחְסְט דוּ?",
   "note": "riechen = להריח. בשאלה עם was הפועל במקום השני: was kochst du. kochen = לבשל."
  },
  "sz_a_home_sleep_in": {
   "t": "Am Wochenende schlafe ich lange und habe es nirgendwo eilig.",
-  "tr": "אַם ווֹחֶנְאֶנְדֶה שְׁלָאפֶה אִיח לַאנְגֶה אוּנְט הָאבֶּה אֶס נִירְגֶנְטְווֹ אַיילִיח",
+  "tr": "אַם ווֹחֶנְאֶנְדֶה שְׁלָאפֶה אִישׁ לַאנְגֶה אוּנְט הָאבֶּה אֶס נִירְגֶנְטְווֹ אַיילִישׁ",
   "note": "lange schlafen = לישון עד מאוחר. es eilig haben = למהר. nirgendwo = לשום מקום."
  },
  "sz_a_home_long_day_sofa": {
   "t": "Nach einem langen Tag will ich nur noch auf dem Sofa sitzen.",
-  "tr": "נָאח אַיינֶם לַאנְגֶן טָאג וִיל אִיח נוּר נוֹח אָאוּף דֶם זוֹפָה זִיצֶן",
+  "tr": "נָאח אַיינֶם לַאנְגֶן טָאג וִיל אִישׁ נוּר נוֹח אָאוּף דֶם זוֹפָה זִיצֶן",
   "note": "nach + דאטיב: nach einem langen Tag. will = רוצה (wollen). nur noch = רק, כבר כלום חוץ מזה. sitzen בסוף."
  },
  "sz_a_feel_good_news": {
   "t": "Ich bin heute so glücklich, ich habe gute Nachrichten bekommen.",
-  "tr": "אִיח בִּין הוֹיטֶה זוֹ גְלִיקְלִיח, אִיח הָאבֶּה גוּטֶה נַאחְרִיחְטֶן בֶּקוֹמֶן",
+  "tr": "אִישׁ בִּין הוֹיטֶה זוֹ גְלִיקְלִישׁ, אִישׁ הָאבֶּה גוּטֶה נַאחְרִישְׁטֶן בֶּקוֹמֶן",
   "note": "glücklich = שמח, מאושר. die Nachricht = הודעה; ברבים die Nachrichten = חדשות. bekommen = לקבל (לא become!)."
  },
  "sz_a_feel_friend_leaving": {
   "t": "Ich bin ein bisschen traurig, weil mein Freund morgen abreist.",
-  "tr": "אִיח בִּין אַיין בִּיסְחֶן טְרָאוּרִיח, וַייל מַיין פְרוֹינְט מוֹרְגֶן אַבְּרַייסְט",
+  "tr": "אִישׁ בִּין אַיין בִּיסְחֶן טְרָאוּרִישׁ, וַייל מַיין פְרוֹינְט מוֹרְגֶן אַבְּרַייסְט",
   "note": "traurig = עצוב. abreisen = לנסוע מכאן, פועל מתפרק; אחרי weil הוא בסוף ומחובר: abreist."
  },
  "sz_a_feel_too_much_todo": {
   "t": "Ich bin total gestresst, ich habe zu viel zu tun.",
-  "tr": "אִיח בִּין טוֹטָאל גֶשְׁטְרֶסְט, אִיח הָאבֶּה צוּ פִיל צוּ טוּן",
+  "tr": "אִישׁ בִּין טוֹטָאל גֶשְׁטְרֶסְט, אִישׁ הָאבֶּה צוּ פִיל צוּ טוּן",
   "note": "gestresst = לחוץ. zu viel = יותר מדי. zu tun haben = יש לעשות. zu מופיע פעמיים, בשני מובנים."
  },
  "sz_a_feel_scared_dark": {
   "t": "Als ich klein war, hatte ich große Angst vor der Dunkelheit.",
-  "tr": "אַלְס אִיח קְלַיין וַאר, הַאטֶה אִיח גְרוֹסֶה אַנְגְסְט פוֹר דֶר דוּנְקֶלְהַייט",
+  "tr": "אַלְס אִישׁ קְלַיין וַאר, הַאטֶה אִישׁ גְרוֹסֶה אַנְגְסְט פוֹר דֶר דוּנְקֶלְהַייט",
   "note": "Angst haben vor + דאטיב = לפחד מ-. als = כש- בעבר; אחרי משפט ה-als הפועל hatte בא ראשון."
  },
  "sz_a_feel_afraid_flying": {
   "t": "Ich habe Flugangst, deshalb nehme ich immer den Zug.",
-  "tr": "אִיח הָאבֶּה פְלוּגְאַנְגְסְט, דֶּסְהַאלְבּ נֶמֶה אִיח אִימֶר דֶּן צוּג",
+  "tr": "אִישׁ הָאבֶּה פְלוּגְאַנְגְסְט, דֶּסְהַאלְבּ נֶמֶה אִישׁ אִימֶר דֶּן צוּג",
   "note": "die Flugangst = פחד טיסה, מילה אחת. den Zug nehmen = לנסוע ברכבת. אחרי deshalb הפועל לפני ich."
  },
  "sz_a_feel_angry_lied": {
   "t": "Ich bin sauer auf ihn, weil er mich angelogen hat.",
-  "tr": "אִיח בִּין זָאוּאֶר אָאוּף אִין, וַייל אֶר מִיח אַנְגֶלוֹגֶן הַאט",
+  "tr": "אִישׁ בִּין זָאוּאֶר אָאוּף אִין, וַייל אֶר מִישׁ אַנְגֶלוֹגֶן הַאט",
   "note": "sauer auf + אקוזטיב = כועס על (מילולית: חמוץ). jemanden anlügen = לשקר למישהו: mich באקוזטיב."
  },
  "sz_a_feel_jealous_car": {
   "t": "Ich war ein bisschen neidisch, als ich sein neues Auto gesehen habe.",
-  "tr": "אִיח וַאר אַיין בִּיסְחֶן נַיידִישׁ, אַלְס אִיח זַיין נוֹיֶס אָאוּטוֹ גֶזֶהֶן הָאבֶּה",
+  "tr": "אִישׁ וַאר אַיין בִּיסְחֶן נַיידִישׁ, אַלְס אִישׁ זַיין נוֹיֶס אָאוּטוֹ גֶזֶהֶן הָאבֶּה",
   "note": "neidisch = מקנא בדברים; eifersüchtig = קנאה בזוגיות. als שולח את הפועל לסוף."
  },
  "sz_a_feel_embarrassed": {
   "t": "Es war mir total peinlich, als ich vor allen hingefallen bin.",
-  "tr": "אֶס וַאר מִיר טוֹטָאל פַּיינְלִיח, אַלְס אִיח פוֹר אַלֶן הִינְגֶפַאלֶן בִּין",
+  "tr": "אֶס וַאר מִיר טוֹטָאל פַּיינְלִישׁ, אַלְס אִישׁ פוֹר אַלֶן הִינְגֶפַאלֶן בִּין",
   "note": "es ist mir peinlich = אני מתבייש (עם mir). hinfallen = ליפול, עבר עם sein. vor allen = מול כולם."
  },
  "sz_a_feel_proud_myself": {
   "t": "Ich bin stolz auf mich, weil ich es endlich geschafft habe.",
-  "tr": "אִיח בִּין שְׁטוֹלְץ אָאוּף מִיח, וַייל אִיח אֶס אֶנְדְלִיח גֶשַׁאפְט הָאבֶּה",
+  "tr": "אִישׁ בִּין שְׁטוֹלְץ אָאוּף מִישׁ, וַייל אִישׁ אֶס אֶנְדְלִישׁ גֶשַׁאפְט הָאבֶּה",
   "note": "stolz auf mich = גאה בעצמי. es schaffen = להצליח. endlich = סוף סוף. אחרי weil הפועל העזר habe בסוף."
  },
  "sz_a_feel_lonely_new_city": {
   "t": "Seit ich in eine neue Stadt gezogen bin, fühle ich mich ein bisschen einsam.",
-  "tr": "זַייט אִיח אִין אַיינֶה נוֹיֶה שְׁטַאט גֶצוֹגֶן בִּין, פִילֶה אִיח מִיח אַיין בִּיסְחֶן אַיינְזָאם",
+  "tr": "זַייט אִישׁ אִין אַיינֶה נוֹיֶה שְׁטַאט גֶצוֹגֶן בִּין, פִילֶה אִישׁ מִישׁ אַיין בִּיסְחֶן אַיינְזָאם",
   "note": "seit = מאז ש-, הפועל בסוף. sich fühlen = להרגיש, חוזר: ich fühle mich. einsam = בודד."
  },
  "sz_a_feel_bored": {
   "t": "Mir ist langweilig, lass uns was Spannendes machen.",
-  "tr": "מִיר אִיסְט לַאנְגְוַיילִיח, לַאס אוּנְס וַאס שְׁפַּאנֶנְדֶס מַאחֶן",
+  "tr": "מִיר אִיסְט לַאנְגְוַיילִישׁ, לַאס אוּנְס וַאס שְׁפַּאנֶנְדֶס מַאחֶן",
   "note": "mir ist langweilig = משעמם לי, עם mir (ich bin langweilig = אני משעמם!). lass uns = בוא נ-."
  },
  "sz_a_feel_excited_trip": {
   "t": "Ich freue mich sehr auf die Reise nächste Woche.",
-  "tr": "אִיח פְרוֹיֶה מִיח זֶיר אָאוּף דִּי רַייזֶה נֶכְסְטֶה ווֹחֶה",
+  "tr": "אִישׁ פְרוֹיֶה מִישׁ זֶיר אָאוּף דִּי רַייזֶה נֶכְסְטֶה ווֹחֶה",
   "note": "sich freuen auf = לצפות בשמחה למשהו שיבוא. sich freuen über = לשמוח על מה שכבר קרה. die Reise = טיול, נסיעה."
  },
  "sz_a_feel_relief_passport": {
   "t": "Was für eine Erleichterung, ich dachte, ich hätte meinen Pass verloren.",
-  "tr": "וַאס פִיר אַיינֶה אֶרְלַייחְטֶרוּנְג, אִיח דַּאחְטֶה, אִיח הֶטֶה מַיינֶן פַּאס פֶרְלוֹרֶן",
+  "tr": "וַאס פִיר אַיינֶה אֶרְלַיישְׁטֶרוּנְג, אִישׁ דַּאחְטֶה, אִישׁ הֶטֶה מַיינֶן פַּאס פֶרְלוֹרֶן",
   "note": "was für eine = איזו. die Erleichterung = הקלה. ich hätte verloren = (חשבתי) שאיבדתי, Konjunktiv. der Pass = דרכון."
  },
  "sz_a_feel_calm_sea": {
   "t": "Am Meer fühle ich mich immer ruhig und entspannt.",
-  "tr": "אַם מֶיר פִילֶה אִיח מִיח אִימֶר רוּאִיח אוּנְט אֶנְטְשְׁפַּאנְט",
+  "tr": "אַם מֶיר פִילֶה אִישׁ מִישׁ אִימֶר רוּאִישׁ אוּנְט אֶנְטְשְׁפַּאנְט",
   "note": "am Meer = ליד הים. sich fühlen + תואר = להרגיש. entspannt = רגוע. התואר לא משתנה אחרי הפועל."
  },
  "sz_a_feel_heart_racing": {
   "t": "Ich bin vor dem Vorstellungsgespräch nervös, mein Herz schlägt ganz schnell.",
-  "tr": "אִיח בִּין פוֹר דֶם פוֹרְשְׁטֶלוּנְגְסְגֶשְׁפְּרֶח נֶרְוֶס, מַיין הֶרְץ שְׁלֶגְט גַאנְץ שְׁנֶל",
+  "tr": "אִישׁ בִּין פוֹר דֶם פוֹרְשְׁטֶלוּנְגְסְגֶשְׁפְּרֶשׁ נֶרְוֶס, מַיין הֶרְץ שְׁלֶגְט גַאנְץ שְׁנֶל",
   "note": "das Vorstellungsgespräch = ראיון עבודה. nervös = לחוץ, מתרגש. schlagen = לדפוק: es schlägt (אומלאוט)."
  },
  "sz_a_feel_grateful": {
   "t": "Ich bin dir so dankbar für alles, was du für mich getan hast.",
-  "tr": "אִיח בִּין דִּיר זוֹ דַּאנְקְבָּאר פִיר אַלֶס, וַאס דוּ פִיר מִיח גֶטָאן הַאסְט",
+  "tr": "אִישׁ בִּין דִּיר זוֹ דַּאנְקְבָּאר פִיר אַלֶס, וַאס דוּ פִיר מִישׁ גֶטָאן הַאסְט",
   "note": "jemandem dankbar sein = להיות אסיר תודה, עם דאטיב: dir. alles, was = כל מה ש-. getan = עשית (tun)."
  },
  "sz_a_feel_confused": {
   "t": "Ich bin verwirrt, ich verstehe nicht, was hier passiert ist.",
-  "tr": "אִיח בִּין פֶרְוִירְט, אִיח פֶרְשְׁטֶהֶה נִיחְט, וַאס הִיר פַּאסִירְט אִיסְט",
+  "tr": "אִישׁ בִּין פֶרְוִירְט, אִישׁ פֶרְשְׁטֶהֶה נִישְׁט, וַאס הִיר פַּאסִירְט אִיסְט",
   "note": "verwirrt = מבולבל. was hier passiert ist = מה קרה פה: בשאלה עקיפה הפועל בסוף. passieren בעבר עם sein."
  },
  "sz_a_feel_hurt_words": {
   "t": "Was er gestern gesagt hat, hat mich echt verletzt.",
-  "tr": "וַאס אֶר גֶסְטֶרְן גֶזָאגְט הַאט, הַאט מִיח אֶחְט פֶרְלֶצְט",
+  "tr": "וַאס אֶר גֶסְטֶרְן גֶזָאגְט הַאט, הַאט מִישׁ אֶשְׁט פֶרְלֶצְט",
   "note": "was er gesagt hat = מה שהוא אמר, ואז hat שוב כפועל הראשי. verletzen = לפגוע. echt = ממש, בדיבור."
  },
  "sz_a_feel_falling_love": {
   "t": "Ich glaube, ich fange an, mich in sie zu verlieben.",
-  "tr": "אִיח גְלָאוּבֶּה, אִיח פַאנְגֶה אַן, מִיח אִין זִי צוּ פֶרְלִיבֶּן",
+  "tr": "אִישׁ גְלָאוּבֶּה, אִישׁ פַאנְגֶה אַן, מִישׁ אִין זִי צוּ פֶרְלִיבֶּן",
   "note": "sich verlieben in + אקוזטיב = להתאהב ב-. anfangen = להתחיל, מתפרק: ich fange an ... zu."
  },
  "sz_a_feel_missed_you": {
   "t": "Ich habe dich sehr vermisst, während du weg warst.",
-  "tr": "אִיח הָאבֶּה דִּיח זֶיר פֶרְמִיסְט, וֶרֶנְט דוּ וֶג וַארְסְט",
+  "tr": "אִישׁ הָאבֶּה דִּישׁ זֶיר פֶרְמִיסְט, וֶרֶנְט דוּ וֶג וַארְסְט",
   "note": "vermissen = להתגעגע, ישר באקוזטיב: dich (בלי 'אל'). weg sein = לא להיות פה. während שולח warst לסוף."
  },
  "sz_a_feel_patient_limit": {
   "t": "Ich bin ein geduldiger Mensch, aber auch ich habe meine Grenzen.",
-  "tr": "אִיח בִּין אַיין גֶדוּלְדִיגֶר מֶנְשׁ, אָבֶּר אָאוּח אִיח הָאבֶּה מַיינֶה גְרֶנְצֶן",
+  "tr": "אִישׁ בִּין אַיין גֶדוּלְדִיגֶר מֶנְשׁ, אָבֶּר אָאוּח אִישׁ הָאבֶּה מַיינֶה גְרֶנְצֶן",
   "note": "geduldig = סבלני. der Mensch = בן אדם. die Grenze = גבול, בביטוי הזה ברבים: meine Grenzen."
  },
  "sz_a_feel_shy_charming": {
   "t": "Er ist ein bisschen schüchtern, aber wenn man ihn kennt, ist er total charmant.",
-  "tr": "אֶר אִיסְט אַיין בִּיסְחֶן שִׁיחְטֶרְן, אָבֶּר וֶן מַאן אִין קֶנְט, אִיסְט אֶר טוֹטָאל שַׁארְמַאנְט",
+  "tr": "אֶר אִיסְט אַיין בִּיסְחֶן שִׁישְׁטֶרְן, אָבֶּר וֶן מַאן אִין קֶנְט, אִיסְט אֶר טוֹטָאל שַׁארְמַאנְט",
   "note": "schüchtern = ביישן. wenn man ihn kennt = כשמכירים אותו (man). אחרי משפט ה-wenn הפועל ist ראשון."
  },
  "sz_a_feel_stubborn_sister": {
@@ -1824,32 +1824,32 @@ LH.addItems("de", {
  },
  "sz_a_feel_lazy_today": {
   "t": "Heute bin ich faul, ich habe zu nichts Lust.",
-  "tr": "הוֹיטֶה בִּין אִיח פָאוּל, אִיח הָאבֶּה צוּ נִיחְטְס לוּסְט",
+  "tr": "הוֹיטֶה בִּין אִישׁ פָאוּל, אִישׁ הָאבֶּה צוּ נִישְׁטְס לוּסְט",
   "note": "faul = עצלן (וגם רקוב!). zu nichts Lust haben = אין כוח לכלום. אחרי heute הפועל bin לפני ich."
  },
  "sz_a_feel_optimist": {
   "t": "Ich bin Optimist, ich glaube, dass alles gut wird.",
-  "tr": "אִיח בִּין אוֹפְּטִימִיסְט, אִיח גְלָאוּבֶּה, דַּאס אַלֶס גוּט וִירְט",
+  "tr": "אִישׁ בִּין אוֹפְּטִימִיסְט, אִישׁ גְלָאוּבֶּה, דַּאס אַלֶס גוּט וִירְט",
   "note": "Optimist בלי ein; לאישה: Optimistin. alles wird gut = הכל יסתדר. dass שולח wird לסוף."
  },
  "sz_a_feel_worried_mom": {
   "t": "Ich mache mir Sorgen um meine Mutter, es geht ihr nicht gut.",
-  "tr": "אִיח מַאחֶה מִיר זוֹרְגֶן אוּם מַיינֶה מוּטֶר, אֶס גֶהְט אִיר נִיחְט גוּט",
+  "tr": "אִישׁ מַאחֶה מִיר זוֹרְגֶן אוּם מַיינֶה מוּטֶר, אֶס גֶהְט אִיר נִישְׁט גוּט",
   "note": "sich Sorgen machen um = לדאוג ל-. es geht ihr nicht gut = היא לא מרגישה טוב, עם דאטיב ihr."
  },
  "sz_a_feel_hate_liars": {
   "t": "Ich kann Leute nicht ausstehen, die ständig lügen.",
-  "tr": "אִיח קַאן לוֹיטֶה נִיחְט אָאוּסְשְׁטֶהֶן, דִּי שְׁטֶנְדִיח לִיגֶן",
+  "tr": "אִישׁ קַאן לוֹיטֶה נִישְׁט אָאוּסְשְׁטֶהֶן, דִּי שְׁטֶנְדִישׁ לִיגֶן",
   "note": "nicht ausstehen können = לא לסבול. die Leute = אנשים. die ständig lügen = שמשקרים: die = ש-, הפועל בסוף."
  },
  "sz_a_feel_sense_humor": {
   "t": "Er hat einen tollen Humor, er bringt mich immer zum Lachen.",
-  "tr": "אֶר הַאט אַיינֶן טוֹלֶן הוּמוֹר, אֶר בְּרִינְגְט מִיח אִימֶר צוּם לַאחֶן",
+  "tr": "אֶר הַאט אַיינֶן טוֹלֶן הוּמוֹר, אֶר בְּרִינְגְט מִישׁ אִימֶר צוּם לַאחֶן",
   "note": "Humor haben = שיש חוש הומור. jemanden zum Lachen bringen = להצחיק. toll = מעולה."
  },
  "sz_a_feel_sensitive": {
   "t": "Ich bin sehr sensibel und weine bei jedem traurigen Film.",
-  "tr": "אִיח בִּין זֶיר זֶנְזִיבֶּל אוּנְט וַיינֶה בַּיי יֶדֶם טְרָאוּרִיגֶן פִילְם",
+  "tr": "אִישׁ בִּין זֶיר זֶנְזִיבֶּל אוּנְט וַיינֶה בַּיי יֶדֶם טְרָאוּרִיגֶן פִילְם",
   "note": "sensibel = רגיש (sensitiv זה לא היומיומי). weinen = לבכות. bei jedem Film = בכל סרט (דאטיב)."
  },
  "sz_a_feel_truth_better": {
@@ -1859,42 +1859,42 @@ LH.addItems("de", {
  },
  "sz_a_feel_curious_end": {
   "t": "Ich bin gespannt, was am Ende der Geschichte passiert.",
-  "tr": "אִיח בִּין גֶשְׁפַּאנְט, וַאס אַם אֶנְדֶה דֶר גֶשִׁיחְטֶה פַּאסִירְט",
+  "tr": "אִישׁ בִּין גֶשְׁפַּאנְט, וַאס אַם אֶנְדֶה דֶר גֶשִׁישְׁטֶה פַּאסִירְט",
   "note": "gespannt sein = לחכות בסקרנות לדעת; neugierig = סקרן באופן כללי. was ... passiert: הפועל בסוף."
  },
  "sz_a_feel_tired_waiting": {
   "t": "Ich habe es satt zu warten, ich gehe nach Hause.",
-  "tr": "אִיח הָאבֶּה אֶס זַאט צוּ וַארְטֶן, אִיח גֶהֶה נָאח הָאוּזֶה",
+  "tr": "אִישׁ הָאבֶּה אֶס זַאט צוּ וַארְטֶן, אִישׁ גֶהֶה נָאח הָאוּזֶה",
   "note": "etwas satt haben = נמאס (מילולית: שבע ממנו). zu warten = לחכות. nach Hause = הביתה."
  },
  "sz_a_feel_shock_surprise": {
   "t": "Ich war total geschockt, als alle „Überraschung!“ gerufen haben.",
-  "tr": "אִיח וַאר טוֹטָאל גֶשׁוֹקְט, אַלְס אַלֶה „אִיבֶּרְרַאשׁוּנְג!“ גֶרוּפֶן הָאבֶּן",
+  "tr": "אִישׁ וַאר טוֹטָאל גֶשׁוֹקְט, אַלְס אַלֶה „אִיבֶּרְרַאשׁוּנְג!“ גֶרוּפֶן הָאבֶּן",
   "note": "geschockt = בהלם. rufen = לצעוק, לקרוא. als = כש- בעבר, haben בסוף. בגרמנית המרכאות נפתחות למטה: „ “."
  },
  "sz_a_feel_better_talked": {
   "t": "Nachdem wir geredet haben, fühle ich mich viel besser.",
-  "tr": "נָאחְדֶם וִיר גֶרֶדֶט הָאבֶּן, פִילֶה אִיח מִיח פִיל בֶּסֶר",
+  "tr": "נָאחְדֶם וִיר גֶרֶדֶט הָאבֶּן, פִילֶה אִישׁ מִישׁ פִיל בֶּסֶר",
   "note": "nachdem = אחרי ש-, הפועל בסוף, ואז fühle ראשון. viel besser = הרבה יותר טוב. reden = לדבר."
  },
  "sz_a_feel_no_mood_out": {
   "t": "Ich habe heute Abend keine Lust auszugehen, ich bleibe zu Hause.",
-  "tr": "אִיח הָאבֶּה הוֹיטֶה אָבֶּנְט קַיינֶה לוּסְט אָאוּסְצוּגֶהֶן, אִיח בְּלַייבֶּה צוּ הָאוּזֶה",
+  "tr": "אִישׁ הָאבֶּה הוֹיטֶה אָבֶּנְט קַיינֶה לוּסְט אָאוּסְצוּגֶהֶן, אִישׁ בְּלַייבֶּה צוּ הָאוּזֶה",
   "note": "keine Lust haben = אין חשק. ausgehen = לצאת לבלות, עם zu באמצע: auszugehen. bleiben = להישאר."
  },
  "sz_a_feel_great_mood": {
   "t": "Ich habe super Laune, lass uns tanzen gehen!",
-  "tr": "אִיח הָאבֶּה זוּפֶּר לָאוּנֶה, לַאס אוּנְס טַאנְצֶן גֶהֶן!",
+  "tr": "אִישׁ הָאבֶּה זוּפֶּר לָאוּנֶה, לַאס אוּנְס טַאנְצֶן גֶהֶן!",
   "note": "die Laune = מצב רוח: gute Laune haben. lass uns = בוא נ-. tanzen gehen = לצאת לרקוד."
  },
  "sz_a_feel_regret_truth": {
   "t": "Ich bereue, dass ich ihm nicht die Wahrheit gesagt habe.",
-  "tr": "אִיח בֶּרוֹיֶה, דַּאס אִיח אִים נִיחְט דִּי וָארְהַייט גֶזָאגְט הָאבֶּה",
+  "tr": "אִישׁ בֶּרוֹיֶה, דַּאס אִישׁ אִים נִישְׁט דִּי וָארְהַייט גֶזָאגְט הָאבֶּה",
   "note": "bereuen = להתחרט. dass ... gesagt habe: הפועל העזר בסוף. ihm = לו (דאטיב)."
  },
  "sz_a_feel_forgave": {
   "t": "Ich habe ihm verziehen, weil jeder Fehler macht.",
-  "tr": "אִיח הָאבֶּה אִים פֶרְצִיהֶן, וַייל יֶדֶר פֶלֶר מַאכְט",
+  "tr": "אִישׁ הָאבֶּה אִים פֶרְצִיהֶן, וַייל יֶדֶר פֶלֶר מַאכְט",
   "note": "verzeihen + דאטיב = לסלוח ל-: ihm. jeder = כל אחד, ביחיד: jeder macht. Fehler machen = לעשות טעויות."
  },
  "sz_a_feel_good_heart": {
@@ -1904,82 +1904,82 @@ LH.addItems("de", {
  },
  "sz_a_feel_quick_temper": {
   "t": "Er regt sich schnell auf, aber er beruhigt sich auch schnell wieder.",
-  "tr": "אֶר רֶגְט זִיח שְׁנֶל אָאוּף, אָבֶּר אֶר בֶּרוּאִיגְט זִיח אָאוּח שְׁנֶל וִידֶר",
+  "tr": "אֶר רֶגְט זִישׁ שְׁנֶל אָאוּף, אָבֶּר אֶר בֶּרוּאִיגְט זִישׁ אָאוּח שְׁנֶל וִידֶר",
   "note": "sich aufregen = להתעצבן (מתפרק), sich beruhigen = להירגע. שניהם חוזרים עם sich."
  },
  "sz_a_feel_exercise_calm": {
   "t": "Wenn ich Sport mache, fühle ich mich weniger gestresst.",
-  "tr": "וֶן אִיח שְׁפּוֹרְט מַאחֶה, פִילֶה אִיח מִיח וֶנִיגֶר גֶשְׁטְרֶסְט",
+  "tr": "וֶן אִישׁ שְׁפּוֹרְט מַאחֶה, פִילֶה אִישׁ מִישׁ וֶנִיגֶר גֶשְׁטְרֶסְט",
   "note": "Sport machen = להתאמן. wenn = כש-, הפועל בסוף, ואז fühle ראשון. weniger = פחות."
  },
  "sz_a_feel_insecure_crowd": {
   "t": "Manchmal bin ich unsicher, wenn ich vor Leuten spreche.",
-  "tr": "מַאנְחְמַאל בִּין אִיח אוּנְזִיחֶר, וֶן אִיח פוֹר לוֹיטֶן שְׁפְּרֶחֶה",
+  "tr": "מַאנְשְׁמַאל בִּין אִישׁ אוּנְזִישֶׁר, וֶן אִישׁ פוֹר לוֹיטֶן שְׁפְּרֶשֶׁה",
   "note": "unsicher = לא בטוח בעצמי. vor Leuten = מול אנשים (דאטיב). sprechen: sp בהתחלה = שְׁפּ."
  },
  "sz_a_feel_confident_ready": {
   "t": "Heute fühle ich mich selbstbewusst, ich bin bereit.",
-  "tr": "הוֹיטֶה פִילֶה אִיח מִיח זֶלְבְּסְטְבֶּווּסְט, אִיח בִּין בֶּרַייט",
+  "tr": "הוֹיטֶה פִילֶה אִישׁ מִישׁ זֶלְבְּסְטְבֶּווּסְט, אִישׁ בִּין בֶּרַייט",
   "note": "selbstbewusst = בטוח בעצמו, מילה אחת. bereit = מוכן. אחרי heute הפועל fühle לפני ich."
  },
  "sz_a_feel_miss_moms_food": {
   "t": "Ich vermisse Mamas Essen, nichts kommt da ran.",
-  "tr": "אִיח פֶרְמִיסֶה מַאמַאס אֶסֶן, נִיחְטְס קוֹמְט דָּא רַאן",
+  "tr": "אִישׁ פֶרְמִיסֶה מַאמַאס אֶסֶן, נִישְׁטְס קוֹמְט דָּא רַאן",
   "note": "Mamas Essen = האוכל של אמא: s של שייכות, בלי גרש. nichts kommt da ran = שום דבר לא משתווה לזה."
  },
  "sz_a_feel_dog_barked": {
   "t": "Ich habe mich erschrocken, als der Hund angefangen hat, mich anzubellen.",
-  "tr": "אִיח הָאבֶּה מִיח אֶרְשְׁרוֹקֶן, אַלְס דֶר הוּנְט אַנְגֶפַאנְגֶן הַאט, מִיח אַנְצוּבֶּלֶן",
+  "tr": "אִישׁ הָאבֶּה מִישׁ אֶרְשְׁרוֹקֶן, אַלְס דֶר הוּנְט אַנְגֶפַאנְגֶן הַאט, מִישׁ אַנְצוּבֶּלֶן",
   "note": "sich erschrecken = להיבהל. anbellen = לנבוח על, עם zu באמצע: anzubellen. anfangen zu = להתחיל ל-."
  },
  "sz_a_feel_show_cancelled": {
   "t": "Ich war total enttäuscht, als das Konzert abgesagt wurde.",
-  "tr": "אִיח וַאר טוֹטָאל אֶנְטְטוֹישְׁט, אַלְס דַּאס קוֹנְצֶרְט אַבְּגֶזָאגְט ווּרְדֶה",
+  "tr": "אִישׁ וַאר טוֹטָאל אֶנְטְטוֹישְׁט, אַלְס דַּאס קוֹנְצֶרְט אַבְּגֶזָאגְט ווּרְדֶה",
   "note": "enttäuscht = מאוכזב, מבואס. absagen = לבטל; סביל: abgesagt wurde = בוטל. das Konzert = הופעה."
  },
  "sz_a_feel_need_alone": {
   "t": "Ich brauche ein bisschen Zeit für mich, um über alles nachzudenken.",
-  "tr": "אִיח בְּרָאוּחֶה אַיין בִּיסְחֶן צַייט פִיר מִיח, אוּם אִיבֶּר אַלֶס נָאחְצוּדֶנְקֶן",
+  "tr": "אִישׁ בְּרָאוּחֶה אַיין בִּיסְחֶן צַייט פִיר מִישׁ, אוּם אִיבֶּר אַלֶס נָאחְצוּדֶנְקֶן",
   "note": "Zeit für mich = זמן לבד. um ... zu + מקור = כדי ל-. nachdenken über = לחשוב על, zu באמצע."
  },
  "sz_a_feel_responsible": {
   "t": "Er ist sehr verantwortungsvoll, man kann sich bei allem auf ihn verlassen.",
-  "tr": "אֶר אִיסְט זֶיר פֶרְאַנְטְווֹרְטוּנְגְסְפוֹל, מַאן קַאן זִיח בַּיי אַלֶם אָאוּף אִין פֶרְלַאסֶן",
+  "tr": "אֶר אִיסְט זֶיר פֶרְאַנְטְווֹרְטוּנְגְסְפוֹל, מַאן קַאן זִישׁ בַּיי אַלֶם אָאוּף אִין פֶרְלַאסֶן",
   "note": "verantwortungsvoll = אחראי. sich verlassen auf + אקוזטיב = לסמוך על: auf ihn. man kann = אפשר."
  },
  "sz_a_feel_polite_kid": {
   "t": "Ihr Kind ist sehr höflich, Kompliment!",
-  "tr": "אִיר קִינְט אִיסְט זֶיר הֶפְלִיח, קוֹמְפְּלִימֶנְט!",
+  "tr": "אִיר קִינְט אִיסְט זֶיר הֶפְלִישׁ, קוֹמְפְּלִימֶנְט!",
   "note": "höflich = מנומס. Ihr Kind = הילד שלך בפנייה מנומסת (Sie, באות גדולה); לחבר: dein Kind. Kompliment! = כל הכבוד."
  },
  "sz_a_feel_cheer_up": {
   "t": "Sei nicht traurig, morgen wird ein besserer Tag.",
-  "tr": "זַיי נִיחְט טְרָאוּרִיח, מוֹרְגֶן וִירְט אַיין בֶּסֶרֶר טָאג",
+  "tr": "זַיי נִישְׁט טְרָאוּרִישׁ, מוֹרְגֶן וִירְט אַיין בֶּסֶרֶר טָאג",
   "note": "sei = ציווי של sein ל-du. werden = יהיה, ייעשה: morgen wird. ein besserer Tag = יום יותר טוב."
  },
  "sz_a_feel_ok_to_cry": {
   "t": "Es ist okay zu weinen, ich bin für dich da.",
-  "tr": "אֶס אִיסְט אוֹקֶיי צוּ וַיינֶן, אִיח בִּין פִיר דִּיח דָּא",
+  "tr": "אֶס אִיסְט אוֹקֶיי צוּ וַיינֶן, אִישׁ בִּין פִיר דִּישׁ דָּא",
   "note": "es ist okay zu + מקור = זה בסדר ל-. für dich da sein = להיות פה בשבילך."
  },
  "sz_a_feel_parents_proud": {
   "t": "Meine Eltern waren sehr stolz, als ich mein Studium abgeschlossen habe.",
-  "tr": "מַיינֶה אֶלְטֶרְן וָארֶן זֶיר שְׁטוֹלְץ, אַלְס אִיח מַיין שְׁטוּדְיוּם אַבְּגֶשְׁלוֹסֶן הָאבֶּה",
+  "tr": "מַיינֶה אֶלְטֶרְן וָארֶן זֶיר שְׁטוֹלְץ, אַלְס אִישׁ מַיין שְׁטוּדְיוּם אַבְּגֶשְׁלוֹסֶן הָאבֶּה",
   "note": "das Studium abschließen = לסיים לימודים. als שולח habe לסוף. waren = היו."
  },
  "sz_a_feel_like_home": {
   "t": "Bei diesen Freunden fühle ich mich wie zu Hause.",
-  "tr": "בַּיי דִּיזֶן פְרוֹינְדֶן פִילֶה אִיח מִיח וִי צוּ הָאוּזֶה",
+  "tr": "בַּיי דִּיזֶן פְרוֹינְדֶן פִילֶה אִישׁ מִישׁ וִי צוּ הָאוּזֶה",
   "note": "sich wie zu Hause fühlen = להרגיש כמו בבית. bei diesen Freunden = דאטיב רבים, מוסיפים n."
  },
  "sz_a_feel_easygoing": {
   "t": "Ich bin ganz entspannt, mir ist egal, wo wir essen.",
-  "tr": "אִיח בִּין גַאנְץ אֶנְטְשְׁפַּאנְט, מִיר אִיסְט אֶגָאל, ווֹ וִיר אֶסֶן",
+  "tr": "אִישׁ בִּין גַאנְץ אֶנְטְשְׁפַּאנְט, מִיר אִיסְט אֶגָאל, ווֹ וִיר אֶסֶן",
   "note": "mir ist egal = לא אכפת לי, עם mir. wo wir essen = איפה נאכל: הפועל בסוף. entspannt = זורם, רגוע."
  },
  "sz_a_feel_why_angry": {
   "t": "Warum bist du sauer auf mich? Ich habe nichts Falsches gemacht.",
-  "tr": "וָארוּם בִּיסְט דוּ זָאוּאֶר אָאוּף מִיח? אִיח הָאבֶּה נִיחְטְס פַאלְשֶׁס גֶמַאכְט",
+  "tr": "וָארוּם בִּיסְט דוּ זָאוּאֶר אָאוּף מִישׁ? אִישׁ הָאבֶּה נִישְׁטְס פַאלְשֶׁס גֶמַאכְט",
   "note": "sauer auf mich = כועס עליי. nichts Falsches = שום דבר רע: תואר אחרי nichts באות גדולה עם -es."
  },
  "sz_a_story_guess_what": {
@@ -1989,32 +1989,32 @@ LH.addItems("de", {
  },
  "sz_a_story_sudden_hail": {
   "t": "Als ich die Straße entlangging, fing es plötzlich an zu hageln.",
-  "tr": "אַלְס אִיח דִי שְׁטְרָאסֶה אֶנְטְלַאנְגגִינְג, פִינְג אֶס פְּלֶצְלִיח אַן צוּ הָאגֶלְן",
+  "tr": "אַלְס אִישׁ דִי שְׁטְרָאסֶה אֶנְטְלַאנְגגִינְג, פִינְג אֶס פְּלֶצְלִישׁ אַן צוּ הָאגֶלְן",
   "note": "als = כש... (פעם אחת בעבר), והפועל בסוף. anfangen = להתחיל (מתפרק: fing ... an). es hagelt = יורד ברד, תמיד עם es."
  },
  "sz_a_story_car_stuck": {
   "t": "Das Auto ist mitten auf der Straße stehen geblieben, und ich wusste nicht, was ich machen sollte.",
-  "tr": "דַאס אָאוּטוֹ אִיסְט מִיטֶן אָאוּף דֶר שְׁטְרָאסֶה שְׁטֵיאֶן גֶבְּלִיבֶּן, אוּנְט אִיח ווּסְטֶה נִיחְט, וַאס אִיח מַאחֶן זוֹלְטֶה",
+  "tr": "דַאס אָאוּטוֹ אִיסְט מִיטֶן אָאוּף דֶר שְׁטְרָאסֶה שְׁטֵיאֶן גֶבְּלִיבֶּן, אוּנְט אִישׁ ווּסְטֶה נִישְׁט, וַאס אִישׁ מַאחֶן זוֹלְטֶה",
   "note": "stehen bleiben = להיתקע, לעצור (עם sein). mitten auf = באמצע. ich wusste nicht = לא ידעתי (Präteritum של wissen)."
  },
  "sz_a_story_famous_actor": {
   "t": "Gestern habe ich in einem Café bei uns um die Ecke einen berühmten Schauspieler gesehen.",
-  "tr": "גֶסְטֶרְן הָאבֶּה אִיח אִין אַיינֶם קַאפֶה בַּיי אוּנְס אוּם דִי אֶקֶה אַיינֶן בֶּרִימְטֶן שָׁאוּשְׁפִּילֶר גֶזֵיאֶן",
+  "tr": "גֶסְטֶרְן הָאבֶּה אִישׁ אִין אַיינֶם קַאפֶה בַּיי אוּנְס אוּם דִי אֶקֶה אַיינֶן בֶּרִימְטֶן שָׁאוּשְׁפִּילֶר גֶזֵיאֶן",
   "note": "der Schauspieler = שחקן; שחקנית: die Schauspielerin. um die Ecke = ממש קרוב (מעבר לפינה). אחרי gestern בא הפועל habe ורק אז ich."
  },
  "sz_a_story_phone_sea": {
   "t": "Mein Handy ist ins Meer gefallen, als ich den Sonnenuntergang fotografiert habe.",
-  "tr": "מַיין הֶנְדִי אִיסְט אִינְס מֵיר גֶפַאלֶן, אַלְס אִיח דֶן זוֹנֶנְאוּנְטֶרְגַאנְג פוֹטוֹגְרַאפִירְט הָאבֶּה",
+  "tr": "מַיין הֶנְדִי אִיסְט אִינְס מֵיר גֶפַאלֶן, אַלְס אִישׁ דֶן זוֹנֶנְאוּנְטֶרְגַאנְג פוֹטוֹגְרַאפִירְט הָאבֶּה",
   "note": "das Handy = טלפון נייד. fallen עם sein: ist gefallen. ins = in das (לאן, אקוזטיב). der Sonnenuntergang = שקיעה."
  },
  "sz_a_story_locked_out": {
   "t": "Ich habe mich ausgesperrt und zwei Stunden auf den Nachbarn gewartet.",
-  "tr": "אִיח הָאבֶּה מִיח אָאוּסְגֶשְׁפֶּרְט אוּנְט צְווַיי שְׁטוּנְדֶן אָאוּף דֶן נַאחְבַּארְן גֶוָוארְטֶט",
+  "tr": "אִישׁ הָאבֶּה מִישׁ אָאוּסְגֶשְׁפֶּרְט אוּנְט צְווַיי שְׁטוּנְדֶן אָאוּף דֶן נַאחְבַּארְן גֶוָוארְטֶט",
   "note": "sich aussperren = לנעול את עצמך בחוץ. warten auf + אקוזטיב = לחכות ל. der Nachbar -> den Nachbarn. שכנה: die Nachbarin."
  },
  "sz_a_story_managers_room": {
   "t": "An meinem ersten Tag in der neuen Firma bin ich aus Versehen ins Büro vom Chef gegangen.",
-  "tr": "אַן מַיינֶם אֶרְסְטֶן טָאק אִין דֶר נוֹיֶען פִירְמָה בִּין אִיח אָאוּס פֶרְזֵיאֶן אִינְס בִּירוֹ פוֹם שֶׁף גֶגַאנְגֶן",
+  "tr": "אַן מַיינֶם אֶרְסְטֶן טָאק אִין דֶר נוֹיֶען פִירְמָה בִּין אִישׁ אָאוּס פֶרְזֵיאֶן אִינְס בִּירוֹ פוֹם שֶׁף גֶגַאנְגֶן",
   "note": "aus Versehen = בטעות. die Firma = מקום העבודה. der Chef = הבוס; die Chefin = הבוסית. gehen עם sein: bin gegangen."
  },
  "sz_a_story_rain_wedding": {
@@ -2029,12 +2029,12 @@ LH.addItems("de", {
  },
  "sz_a_story_wrong_train": {
   "t": "Ich bin in den falschen Zug gestiegen und in einer anderen Stadt gelandet.",
-  "tr": "אִיח בִּין אִין דֶן פַאלְשֶׁן צוּק גֶשְׁטִיגֶן אוּנְט אִין אַיינֶר אַנְדֶרֶן שְׁטַאט גֶלַאנְדֶט",
+  "tr": "אִישׁ בִּין אִין דֶן פַאלְשֶׁן צוּק גֶשְׁטִיגֶן אוּנְט אִין אַיינֶר אַנְדֶרֶן שְׁטַאט גֶלַאנְדֶט",
   "note": "in den Zug steigen = לעלות לרכבת (אקוזטיב, לאן). falsch = לא נכון. landen = לנחות, ובדיבור גם ״להגיע בסוף ל״. שני הפעלים עם sein."
  },
  "sz_a_story_son_lost_mall": {
   "t": "Mein Sohn hat sich im Einkaufszentrum verlaufen, aber ein Wachmann hat ihn gefunden.",
-  "tr": "מַיין זוֹן הַאט זִיח אִים אַיינְקָאוּפְסְצֶנְטְרוּם פֶרְלָאוּפֶן, אָבֶּר אַיין וַאחְמַאן הַאט אִין גֶפוּנְדֶן",
+  "tr": "מַיין זוֹן הַאט זִישׁ אִים אַיינְקָאוּפְסְצֶנְטְרוּם פֶרְלָאוּפֶן, אָבֶּר אַיין וַאחְמַאן הַאט אִין גֶפוּנְדֶן",
   "note": "sich verlaufen = ללכת לאיבוד. das Einkaufszentrum = קניון (קניות + מרכז במילה אחת). ihn = אותו (אקוזטיב של er)."
  },
  "sz_a_story_flight_delay": {
@@ -2044,17 +2044,17 @@ LH.addItems("de", {
  },
  "sz_a_story_school_friend": {
   "t": "Am Flughafen bin ich zufällig einem Freund aus der Grundschule begegnet.",
-  "tr": "אַם פְלוּגְהָאפֶן בִּין אִיח צוּפֶלִיח אַיינֶם פְרוֹינְט אָאוּס דֶר גְרוּנְטְשׁוּלֶה בֶּגֵגְנֶט",
+  "tr": "אַם פְלוּגְהָאפֶן בִּין אִישׁ צוּפֶלִישׁ אַיינֶם פְרוֹינְט אָאוּס דֶר גְרוּנְטְשׁוּלֶה בֶּגֵגְנֶט",
   "note": "begegnen + דאטיב = להיתקל ב (עם sein): einem Freund. zufällig = במקרה. die Grundschule = בית ספר יסודי. חברה: einer Freundin."
  },
  "sz_a_story_food_burned": {
   "t": "Ich habe telefoniert, das Essen auf dem Herd vergessen, und alles ist angebrannt.",
-  "tr": "אִיח הָאבֶּה טֶלֶפוֹנִירְט, דַאס אֶסֶן אָאוּף דֶם הֵרְט פֶרְגֶסֶן, אוּנְט אַלֶס אִיסְט אַנְגֶבְּרַאנְט",
+  "tr": "אִישׁ הָאבֶּה טֶלֶפוֹנִירְט, דַאס אֶסֶן אָאוּף דֶם הֵרְט פֶרְגֶסֶן, אוּנְט אַלֶס אִיסְט אַנְגֶבְּרַאנְט",
   "note": "telefonieren = לדבר בטלפון (פועל אחד). der Herd = הכיריים (״על האש״). anbrennen = להישרף (אוכל), עם sein."
  },
  "sz_a_story_won_first": {
   "t": "Ich habe an einem Wettbewerb teilgenommen und den ersten Platz gewonnen.",
-  "tr": "אִיח הָאבֶּה אַן אַיינֶם וֶטְבֶּוֶרְפּ טַיילְגֶנוֹמֶן אוּנְט דֶן אֶרְסְטֶן פְּלַאץ גֶווֹנֶן",
+  "tr": "אִישׁ הָאבֶּה אַן אַיינֶם וֶטְבֶּוֶרְפּ טַיילְגֶנוֹמֶן אוּנְט דֶן אֶרְסְטֶן פְּלַאץ גֶווֹנֶן",
   "note": "teilnehmen an + דאטיב = להשתתף ב (מתפרק: teilgenommen). der Wettbewerb = תחרות. gewinnen = לזכות, לנצח: gewonnen."
  },
  "sz_a_story_flat_tire": {
@@ -2069,27 +2069,27 @@ LH.addItems("de", {
  },
  "sz_a_story_candles_dinner": {
   "t": "Mitten beim Abendessen ist der Strom ausgefallen, also haben wir bei Kerzenlicht gegessen.",
-  "tr": "מִיטֶן בַּיים אָבֶּנְטְאֶסֶן אִיסְט דֶר שְׁטְרוֹם אָאוּסְגֶפַאלֶן, אַלְזוֹ הָאבֶּן וִיר בַּיי קֶרְצֶנְלִיחְט גֶגֶסֶן",
+  "tr": "מִיטֶן בַּיים אָבֶּנְטְאֶסֶן אִיסְט דֶר שְׁטְרוֹם אָאוּסְגֶפַאלֶן, אַלְזוֹ הָאבֶּן וִיר בַּיי קֶרְצֶנְלִישְׁט גֶגֶסֶן",
   "note": "der Strom ist ausgefallen = החשמל נפל (ausfallen עם sein). bei Kerzenlicht = לאור נרות. also = אז (לא ״גם״ כמו באנגלית)."
  },
  "sz_a_story_bird_inside": {
   "t": "Ein Vogel ist durchs Fenster ins Wohnzimmer geflogen und wollte nicht mehr raus.",
-  "tr": "אַיין פוֹגֶל אִיסְט דוּרְחְס פֶנְסְטֶר אִינְס ווֹנְצִימֶר גֶפְלוֹגֶן אוּנְט ווֹלְטֶה נִיחְט מֵיר רָאוּס",
+  "tr": "אַיין פוֹגֶל אִיסְט דוּרְחְס פֶנְסְטֶר אִינְס ווֹנְצִימֶר גֶפְלוֹגֶן אוּנְט ווֹלְטֶה נִישְׁט מֵיר רָאוּס",
   "note": "der Vogel = ציפור (V נשמעת F). fliegen עם sein = לעוף. durchs = durch das. raus = החוצה (קיצור של heraus)."
  },
  "sz_a_story_wrong_door": {
   "t": "Ich habe an der falschen Tür geklingelt, und eine alte Dame hat mich zum Tee eingeladen.",
-  "tr": "אִיח הָאבֶּה אַן דֶר פַאלְשֶׁן טִיר גֶקְלִינְגֶלְט, אוּנְט אַיינֶה אַלְטֶה דָאמֶה הַאט מִיח צוּם טֵי אַיינְגֶלָאדֶן",
+  "tr": "אִישׁ הָאבֶּה אַן דֶר פַאלְשֶׁן טִיר גֶקְלִינְגֶלְט, אוּנְט אַיינֶה אַלְטֶה דָאמֶה הַאט מִישׁ צוּם טֵי אַיינְגֶלָאדֶן",
   "note": "an der Tür klingeln = לצלצל בדלת. einladen zu = להזמין ל (מתפרק: eingeladen). eine alte Dame = גברת מבוגרת, מנומס יותר מ-eine alte Frau."
  },
  "sz_a_story_last_tickets": {
   "t": "Als wir an der Kasse ankamen, waren genau noch zwei Karten übrig.",
-  "tr": "אַלְס וִיר אַן דֶר קַאסֶה אַנְקָאמֶן, וָוארֶן גֶנָאוּ נוֹח צְווַיי קַארְטֶן אִיבְּרִיח",
+  "tr": "אַלְס וִיר אַן דֶר קַאסֶה אַנְקָאמֶן, וָוארֶן גֶנָאוּ נוֹח צְווַיי קַארְטֶן אִיבְּרִישׁ",
   "note": "übrig sein = להישאר (מה שנותר). die Karte = כרטיס (גם מפה, גלויה). ankommen מתפרק, אבל אחרי als הוא מתחבר בסוף: ankamen."
  },
  "sz_a_story_slept_bus": {
   "t": "Ich bin im Bus eingeschlafen und an der Endstation aufgewacht.",
-  "tr": "אִיח בִּין אִים בּוּס אַיינְגֶשְׁלָאפֶן אוּנְט אַן דֶר אֶנְטְשְׁטַאצְיוֹן אָאוּפְגֶוַואחְט",
+  "tr": "אִישׁ בִּין אִים בּוּס אַיינְגֶשְׁלָאפֶן אוּנְט אַן דֶר אֶנְטְשְׁטַאצְיוֹן אָאוּפְגֶוַואחְט",
   "note": "einschlafen = להירדם, aufwachen = להתעורר: שניהם מתפרקים ועם sein. die Endstation = התחנה האחרונה."
  },
  "sz_a_story_brother_surprise": {
@@ -2104,32 +2104,32 @@ LH.addItems("de", {
  },
  "sz_a_story_coat_money": {
   "t": "Ich habe Geld in der Tasche von einem Mantel gefunden, den ich ein Jahr lang nicht getragen hatte.",
-  "tr": "אִיח הָאבֶּה גֶלְט אִין דֶר טַאשֶׁה פוֹן אַיינֶם מַאנְטֶל גֶפוּנְדֶן, דֶן אִיח אַיין יָאר לַאנְג נִיחְט גֶטְרָאגֶן הַאטֶה",
+  "tr": "אִישׁ הָאבֶּה גֶלְט אִין דֶר טַאשֶׁה פוֹן אַיינֶם מַאנְטֶל גֶפוּנְדֶן, דֶן אִישׁ אַיין יָאר לַאנְג נִישְׁט גֶטְרָאגֶן הַאטֶה",
   "note": "das Geld = כסף (יחיד). die Tasche = כיס, וגם תיק. den ich ... = שאותו (משפט זיקה, הפועל בסוף). tragen = ללבוש, וגם לסחוב."
  },
  "sz_a_story_dog_shoe": {
   "t": "Der Hund hat mir den neuen Schuh angefressen, während ich geschlafen habe.",
-  "tr": "דֶר הוּנְט הַאט מִיר דֶן נוֹיֶען שׁוּ אַנְגֶפְרֶסֶן, וֶורֶנְט אִיח גֶשְׁלָאפֶן הָאבֶּה",
+  "tr": "דֶר הוּנְט הַאט מִיר דֶן נוֹיֶען שׁוּ אַנְגֶפְרֶסֶן, וֶורֶנְט אִישׁ גֶשְׁלָאפֶן הָאבֶּה",
   "note": "mir = לי (דאטיב: מי שנפגע). fressen = לאכול אצל חיות (אנשים: essen). während = בזמן ש, הפועל בסוף."
  },
  "sz_a_story_wrong_name": {
   "t": "Ich habe ihn den ganzen Abend beim falschen Namen genannt, und keiner hat mich korrigiert.",
-  "tr": "אִיח הָאבֶּה אִין דֶן גַאנְצֶן אָבֶּנְט בַּיים פַאלְשֶׁן נָאמֶן גֶנַאנְט, אוּנְט קַיינֶר הַאט מִיח קוֹרִיגִירְט",
+  "tr": "אִישׁ הָאבֶּה אִין דֶן גַאנְצֶן אָבֶּנְט בַּיים פַאלְשֶׁן נָאמֶן גֶנַאנְט, אוּנְט קַיינֶר הַאט מִישׁ קוֹרִיגִירְט",
   "note": "jemanden beim Namen nennen = לקרוא למישהו בשמו. den ganzen Abend = כל הערב (אקוזטיב של זמן). keiner = אף אחד, בלי nicht נוסף."
  },
  "sz_a_story_loud_noise": {
   "t": "Wir saßen ganz ruhig da, und plötzlich haben wir ein lautes Geräusch gehört.",
-  "tr": "וִיר זָאסֶן גַאנְץ רוּאִיח דָא, אוּנְט פְּלֶצְלִיח הָאבֶּן וִיר אַיין לָאוּטֶס גֶרוֹישׁ גֶהֶרְט",
+  "tr": "וִיר זָאסֶן גַאנְץ רוּאִישׁ דָא, אוּנְט פְּלֶצְלִישׁ הָאבֶּן וִיר אַיין לָאוּטֶס גֶרוֹישׁ גֶהֶרְט",
   "note": "wir saßen = ישבנו (Präteritum של sitzen). das Geräusch = רעש. plötzlich = פתאום, ואחריו הפועל לפני wir."
  },
  "sz_a_story_became_clear": {
   "t": "Am Anfang habe ich gar nichts verstanden, aber dann wurde alles klar.",
-  "tr": "אַם אַנְפַאנְג הָאבֶּה אִיח גָאר נִיחְטְס פֶרְשְׁטַאנְדֶן, אָבֶּר דַאן ווּרְדֶה אַלֶס קְלָאר",
+  "tr": "אַם אַנְפַאנְג הָאבֶּה אִישׁ גָאר נִישְׁטְס פֶרְשְׁטַאנְדֶן, אָבֶּר דַאן ווּרְדֶה אַלֶס קְלָאר",
   "note": "am Anfang = בהתחלה. gar nichts = שום דבר בכלל. wurde = נהיה (Präteritum של werden)."
  },
  "sz_a_story_happy_end": {
   "t": "Am Ende ist alles gut ausgegangen, und alle sind glücklich nach Hause gegangen.",
-  "tr": "אַם אֶנְדֶה אִיסְט אַלֶס גוּט אָאוּסְגֶגַאנְגֶן, אוּנְט אַלֶה זִינְט גְלִיקְלִיח נָאח הָאוּזֶה גֶגַאנְגֶן",
+  "tr": "אַם אֶנְדֶה אִיסְט אַלֶס גוּט אָאוּסְגֶגַאנְגֶן, אוּנְט אַלֶה זִינְט גְלִיקְלִישׁ נָאח הָאוּזֶה גֶגַאנְגֶן",
   "note": "gut ausgehen = להיגמר טוב (עם sein). nach Hause = הביתה (לאן); zu Hause = בבית. glücklich = שמח, מאושר."
  },
  "sz_a_story_italy_pasta": {
@@ -2139,17 +2139,17 @@ LH.addItems("de", {
  },
  "sz_a_story_caught_copying": {
   "t": "Einmal hat mich der Lehrer beim Abschreiben in einer Prüfung erwischt, und ich habe mich furchtbar geschämt.",
-  "tr": "אַיינְמָאל הַאט מִיח דֶר לֵרֶר בַּיים אַבְּשְׁרַייבֶּן אִין אַיינֶר פְּרִיפוּנְג אֶרְוִישְׁט, אוּנְט אִיח הָאבֶּה מִיח פוּרְחְטְבָּאר גֶשֵׁמְט",
+  "tr": "אַיינְמָאל הַאט מִישׁ דֶר לֵרֶר בַּיים אַבְּשְׁרַייבֶּן אִין אַיינֶר פְּרִיפוּנְג אֶרְוִישְׁט, אוּנְט אִישׁ הָאבֶּה מִישׁ פוּרְשְׁטְבָּאר גֶשֵׁמְט",
   "note": "erwischen = לתפוס על חם. beim Abschreiben = בזמן העתקה (beim + פועל כשם עצם). sich schämen = להתבייש. המורה: die Lehrerin."
  },
  "sz_a_story_broke_arm": {
   "t": "Mit zehn habe ich mir beim Klettern auf einen Baum den Arm gebrochen.",
-  "tr": "מִיט צֵין הָאבֶּה אִיח מִיר בַּיים קְלֶטֶרְן אָאוּף אַיינֶן בָּאוּם דֶן אַרְם גֶבְּרוֹחֶן",
+  "tr": "מִיט צֵין הָאבֶּה אִישׁ מִיר בַּיים קְלֶטֶרְן אָאוּף אַיינֶן בָּאוּם דֶן אַרְם גֶבְּרוֹחֶן",
   "note": "mit zehn = בגיל עשר. sich den Arm brechen = לשבור את היד (mir, לא mein). der Arm = זרוע/יד; die Hand = כף היד."
  },
  "sz_a_story_race_rain": {
   "t": "Ich bin das ganze Rennen im Regen gelaufen, aber ich bin ins Ziel gekommen.",
-  "tr": "אִיח בִּין דַאס גַאנְצֶה רֶנֶן אִים רֵגֶן גֶלָאוּפֶן, אָבֶּר אִיח בִּין אִינְס צִיל גֶקוֹמֶן",
+  "tr": "אִישׁ בִּין דַאס גַאנְצֶה רֶנֶן אִים רֵגֶן גֶלָאוּפֶן, אָבֶּר אִישׁ בִּין אִינְס צִיל גֶקוֹמֶן",
   "note": "laufen = לרוץ (וגם ללכת), עם sein. das Rennen = מרוץ. ins Ziel kommen = להגיע לקו הסיום. im Regen = בגשם."
  },
  "sz_a_story_neighbor_jump": {
@@ -2159,17 +2159,17 @@ LH.addItems("de", {
  },
  "sz_a_story_wrong_bill": {
   "t": "Im Restaurant haben sie uns die Rechnung von einem anderen Tisch gebracht.",
-  "tr": "אִים רֶסְטוֹרַאנְג הָאבֶּן זִי אוּנְס דִי רֶחְנוּנְג פוֹן אַיינֶם אַנְדֶרֶן טִישׁ גֶבְּרַאחְט",
+  "tr": "אִים רֶסְטוֹרַאנְג הָאבֶּן זִי אוּנְס דִי רֶשְׁנוּנְג פוֹן אַיינֶם אַנְדֶרֶן טִישׁ גֶבְּרַאחְט",
   "note": "die Rechnung = החשבון. sie haben gebracht = הביאו (sie כללי, ״הם״). bringen -> gebracht (לא סדיר). der Tisch = שולחן."
  },
  "sz_a_story_got_job_call": {
   "t": "Ich war gerade aus der Dusche gekommen, als sie angerufen haben, um mir zu sagen, dass ich den Job habe.",
-  "tr": "אִיח וָואר גֶרָאדֶה אָאוּס דֶר דוּשֶׁה גֶקוֹמֶן, אַלְס זִי אַנְגֶרוּפֶן הָאבֶּן, אוּם מִיר צוּ זָאגֶן, דַאס אִיח דֶן ג'וֹבּ הָאבֶּה",
+  "tr": "אִישׁ וָואר גֶרָאדֶה אָאוּס דֶר דוּשֶׁה גֶקוֹמֶן, אַלְס זִי אַנְגֶרוּפֶן הָאבֶּן, אוּם מִיר צוּ זָאגֶן, דַאס אִישׁ דֶן ג'וֹבּ הָאבֶּה",
   "note": "gerade = זה עתה. anrufen = להתקשר (מתפרק: angerufen). um ... zu = כדי ל. der Job = עבודה (מאנגלית, נהגה ג׳וב)."
  },
  "sz_a_story_no_spoilers": {
   "t": "Ich verrate dir das Ende nicht, aber es ist echt überraschend.",
-  "tr": "אִיח פֶרְרָאטֶה דִיר דַאס אֶנְדֶה נִיחְט, אָבֶּר אֶס אִיסְט אֶחְט אִיבֶּרַאשֶׁנְט",
+  "tr": "אִישׁ פֶרְרָאטֶה דִיר דַאס אֶנְדֶה נִישְׁט, אָבֶּר אֶס אִיסְט אֶשְׁט אִיבֶּרַאשֶׁנְט",
   "note": "verraten = לגלות סוד (וגם לבגוד). das Ende = הסוף. nicht בא בסוף המשפט. echt = ממש (דיבור)."
  },
  "sz_a_story_grandpa_ship": {
@@ -2179,12 +2179,12 @@ LH.addItems("de", {
  },
  "sz_a_story_missed_stop": {
   "t": "Ich war mit dem Handy beschäftigt und habe meine Haltestelle verpasst.",
-  "tr": "אִיח וָואר מִיט דֶם הֶנְדִי בֶּשֶׁפְטִיגְט אוּנְט הָאבֶּה מַיינֶה הַאלְטֶשְׁטֶלֶה פֶרְפַּאסְט",
+  "tr": "אִישׁ וָואר מִיט דֶם הֶנְדִי בֶּשֶׁפְטִיגְט אוּנְט הָאבֶּה מַיינֶה הַאלְטֶשְׁטֶלֶה פֶרְפַּאסְט",
   "note": "beschäftigt mit = עסוק ב. verpassen = לפספס. die Haltestelle = תחנה (אוטובוס, חשמלית). אישה: אותו משפט."
  },
  "sz_a_story_washed_phone": {
   "t": "Ich habe die Hose mit dem Handy in der Tasche gewaschen.",
-  "tr": "אִיח הָאבֶּה דִי הוֹזֶה מִיט דֶם הֶנְדִי אִין דֶר טַאשֶׁה גֶוַואשֶׁן",
+  "tr": "אִישׁ הָאבֶּה דִי הוֹזֶה מִיט דֶם הֶנְדִי אִין דֶר טַאשֶׁה גֶוַואשֶׁן",
   "note": "die Hose = מכנסיים (בגרמנית ביחיד!). waschen = לכבס: gewaschen. in der Tasche = בכיס."
  },
  "sz_a_story_first_tooth": {
@@ -2194,12 +2194,12 @@ LH.addItems("de", {
  },
  "sz_a_story_met_on_train": {
   "t": "Ich habe meinen besten Freund vor zehn Jahren im Zug kennengelernt.",
-  "tr": "אִיח הָאבֶּה מַיינֶן בֶּסְטֶן פְרוֹינְט פוֹר צֵין יָארֶן אִים צוּק קֶנֶנְגֶלֶרְנְט",
+  "tr": "אִישׁ הָאבֶּה מַיינֶן בֶּסְטֶן פְרוֹינְט פוֹר צֵין יָארֶן אִים צוּק קֶנֶנְגֶלֶרְנְט",
   "note": "kennenlernen = להכיר לראשונה. vor zehn Jahren = לפני עשר שנים (vor + דאטיב). חברה: meine beste Freundin."
  },
  "sz_a_story_on_stage": {
   "t": "Beim Konzert hat mich der Sänger eingeladen, mit ihm auf die Bühne zu kommen.",
-  "tr": "בַּיים קוֹנְצֶרְט הַאט מִיח דֶר זֶנְגֶר אַיינְגֶלָאדֶן, מִיט אִים אָאוּף דִי בִּינֶה צוּ קוֹמֶן",
+  "tr": "בַּיים קוֹנְצֶרְט הַאט מִישׁ דֶר זֶנְגֶר אַיינְגֶלָאדֶן, מִיט אִים אָאוּף דִי בִּינֶה צוּ קוֹמֶן",
   "note": "der Sänger = זמר; die Sängerin = זמרת. die Bühne = במה. auf die Bühne = לבמה (אקוזטיב, לאן)."
  },
  "sz_a_story_tree_fell": {
@@ -2209,27 +2209,27 @@ LH.addItems("de", {
  },
  "sz_a_story_friend_paid": {
   "t": "Ich hatte mein Portemonnaie vergessen, also hat ein Freund im Café für mich bezahlt.",
-  "tr": "אִיח הַאטֶה מַיין פּוֹרְטְמוֹנֵי פֶרְגֶסֶן, אַלְזוֹ הַאט אַיין פְרוֹינְט אִים קַאפֶה פִיר מִיח בֶּצָאלְט",
+  "tr": "אִישׁ הַאטֶה מַיין פּוֹרְטְמוֹנֵי פֶרְגֶסֶן, אַלְזוֹ הַאט אַיין פְרוֹינְט אִים קַאפֶה פִיר מִישׁ בֶּצָאלְט",
   "note": "das Portemonnaie = ארנק (מצרפתית, נהגה פורטמונה). für mich = בשבילי (für + אקוזטיב). bezahlen = לשלם."
  },
  "sz_a_story_stuck_elevator": {
   "t": "Ich saß eine halbe Stunde mit zwei Fremden im Aufzug fest.",
-  "tr": "אִיח זָאס אַיינֶה הַאלְבֶּה שְׁטוּנְדֶה מִיט צְווַיי פְרֶמְדֶן אִים אָאוּפְצוּק פֶסְט",
+  "tr": "אִישׁ זָאס אַיינֶה הַאלְבֶּה שְׁטוּנְדֶה מִיט צְווַיי פְרֶמְדֶן אִים אָאוּפְצוּק פֶסְט",
   "note": "festsitzen = להיתקע (מתפרק: saß ... fest). der Aufzug = מעלית (גם der Fahrstuhl). eine halbe Stunde = חצי שעה."
  },
  "sz_a_story_she_said_yes": {
   "t": "Ich habe sie gefragt, ob sie mich heiraten will, und sie hat Ja gesagt.",
-  "tr": "אִיח הָאבֶּה זִי גֶפְרָאגְט, אוֹפּ זִי מִיח הַיירָאטֶן וִויל, אוּנְט זִי הַאט יָא גֶזָאגְט",
+  "tr": "אִישׁ הָאבֶּה זִי גֶפְרָאגְט, אוֹפּ זִי מִישׁ הַיירָאטֶן וִויל, אוּנְט זִי הַאט יָא גֶזָאגְט",
   "note": "ob = אם (בשאלה עקיפה, לא wenn). jemanden heiraten = להתחתן עם מישהו (אקוזטיב, בלי mit). Ja sagen = להגיד כן."
  },
  "sz_a_story_kids_wall": {
   "t": "Die Kinder haben die Wand im Wohnzimmer bemalt, während ich telefoniert habe.",
-  "tr": "דִי קִינְדֶר הָאבֶּן דִי וַאנְט אִים ווֹנְצִימֶר בֶּמָאלְט, וֶורֶנְט אִיח טֶלֶפוֹנִירְט הָאבֶּה",
+  "tr": "דִי קִינְדֶר הָאבֶּן דִי וַאנְט אִים ווֹנְצִימֶר בֶּמָאלְט, וֶורֶנְט אִישׁ טֶלֶפוֹנִירְט הָאבֶּה",
   "note": "bemalen = לצייר/לצבוע על משהו. die Wand = קיר בתוך הבית; die Mauer = חומה. während = בזמן ש, הפועל בסוף."
  },
  "sz_a_story_unknown_dish": {
   "t": "Ich habe ein Gericht bestellt, ohne zu wissen, was es ist, und es war ausgezeichnet.",
-  "tr": "אִיח הָאבֶּה אַיין גֶרִיחְט בֶּשְׁטֶלְט, אוֹנֶה צוּ וִויסֶן, וַואס אֶס אִיסְט, אוּנְט אֶס וָואר אָאוּסְגֶצַייחְנֶט",
+  "tr": "אִישׁ הָאבֶּה אַיין גֶרִישְׁט בֶּשְׁטֶלְט, אוֹנֶה צוּ וִויסֶן, וַואס אֶס אִיסְט, אוּנְט אֶס וָואר אָאוּסְגֶצַיישְׁנֶט",
   "note": "das Gericht = מנה (וגם בית משפט!). bestellen = להזמין. ohne zu wissen = בלי לדעת. ausgezeichnet = מצוין."
  },
  "sz_a_story_he_told_me": {
@@ -2239,12 +2239,12 @@ LH.addItems("de", {
  },
  "sz_a_story_night_scream": {
   "t": "Mitten in der Nacht habe ich einen Schrei gehört, aber es war nur eine Katze.",
-  "tr": "מִיטֶן אִין דֶר נַאחְט הָאבֶּה אִיח אַיינֶן שְׁרַיי גֶהֶרְט, אָבֶּר אֶס וָואר נוּר אַיינֶה קַאצֶה",
+  "tr": "מִיטֶן אִין דֶר נַאחְט הָאבֶּה אִישׁ אַיינֶן שְׁרַיי גֶהֶרְט, אָבֶּר אֶס וָואר נוּר אַיינֶה קַאצֶה",
   "note": "mitten in der Nacht = באמצע הלילה. der Schrei = צעקה (schreien = לצעוק). es war nur = זה היה רק."
  },
  "sz_a_story_checked_gas": {
   "t": "Bevor ich aus dem Haus gegangen bin, habe ich dreimal kontrolliert, ob das Gas zu ist.",
-  "tr": "בֶּפוֹר אִיח אָאוּס דֶם הָאוּס גֶגַאנְגֶן בִּין, הָאבֶּה אִיח דְרַיימָאל קוֹנְטְרוֹלִירְט, אוֹפּ דַאס גָאס צוּ אִיסְט",
+  "tr": "בֶּפוֹר אִישׁ אָאוּס דֶם הָאוּס גֶגַאנְגֶן בִּין, הָאבֶּה אִישׁ דְרַיימָאל קוֹנְטְרוֹלִירְט, אוֹפּ דַאס גָאס צוּ אִיסְט",
   "note": "bevor = לפני ש (הפועל בסוף). dreimal = שלוש פעמים (מילה אחת). ob = אם (שאלה עקיפה). zu = סגור (דיבור)."
  },
  "sz_a_story_stadium_jumped": {
@@ -2259,7 +2259,7 @@ LH.addItems("de", {
  },
  "sz_a_story_amazing_day": {
   "t": "Wir dachten, der Tag wird langweilig, aber er war fantastisch.",
-  "tr": "וִיר דַאחְטֶן, דֶר טָאק וִירְט לַאנְגְוַויילִיח, אָבֶּר אֶר וָואר פַנְטַאסְטִישׁ",
+  "tr": "וִיר דַאחְטֶן, דֶר טָאק וִירְט לַאנְגְוַויילִישׁ, אָבֶּר אֶר וָואר פַנְטַאסְטִישׁ",
   "note": "dachten = חשבנו (Präteritum של denken). langweilig = משעמם. der Tag -> er (״הוא״ לפי המין הדקדוקי)."
  }
 });

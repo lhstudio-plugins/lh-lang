@@ -82,7 +82,7 @@ LH.addItems("de", {
  },
  "wz_baking_tray": {
   "t": "das Backblech",
-  "tr": "דַאס בַּאקְבְּלֶח",
+  "tr": "דַאס בַּאקְבְּלֶשׁ",
   "tip": "Blech = פח. תבנית לעוגה: die Backform."
  },
  "wz_chopsticks": {
@@ -141,8 +141,8 @@ LH.addItems("de", {
  },
  "wz_vinegar": {
   "t": "der Essig",
-  "tr": "דֶר אֶסִיח",
-  "tip": "ig בסוף מילה נשמע אִיח."
+  "tr": "דֶר אֶסִישׁ",
+  "tip": "ig בסוף מילה נשמע אִישׁ."
  },
  "wz_ketchup": {
   "t": "der Ketchup",
@@ -357,7 +357,7 @@ LH.addItems("de", {
  },
  "wz_architect": {
   "t": "der Architekt",
-  "tr": "דֶר אַרְחִיטֶקְט",
+  "tr": "דֶר אַרְשִׁיטֶקְט",
   "tip": "ch כאן = ח רכה. אישה: die Architektin."
  },
  "wz_actor": {
@@ -377,7 +377,7 @@ LH.addItems("de", {
  },
  "wz_judge": {
   "t": "der Richter",
-  "tr": "דֶר רִיחְטֶר",
+  "tr": "דֶר רִישְׁטֶר",
   "tip": "ch אחרי i = ח רכה. אישה: die Richterin."
  },
  "wz_postman": {
@@ -489,7 +489,7 @@ LH.addItems("de", {
  },
  "wz_drawing": {
   "t": "die Zeichnung",
-  "tr": "דִי צַייחְנוּנְג",
+  "tr": "דִי צַיישְׁנוּנְג",
   "tip": "z = צ, ei = אַיי. לצייר: zeichnen."
  },
  "wz_piano": {
@@ -533,7 +533,7 @@ LH.addItems("de", {
  },
  "wz_referee": {
   "t": "der Schiedsrichter",
-  "tr": "דֶר שִׁיטְסְרִיחְטֶר",
+  "tr": "דֶר שִׁיטְסְרִישְׁטֶר",
   "tip": "Richter = שופט. בדיבור: der Schiri. אישה: die Schiedsrichterin."
  },
  "wz_goal": {
@@ -618,7 +618,7 @@ LH.addItems("de", {
  },
  "wz_prescription": {
   "t": "das ärztliche Rezept",
-  "tr": "דַאס אֶרְצְטְלִיחֶה רֶצֶפְּט",
+  "tr": "דַאס אֶרְצְטְלִישֶׁה רֶצֶפְּט",
   "tip": "בדיבור פשוט das Rezept, שזה גם מתכון."
  },
  "wz_plaster": {
@@ -728,7 +728,7 @@ LH.addItems("de", {
  },
  "wz_to_vomit": {
   "t": "sich übergeben",
-  "tr": "זִיח אִיבֶּרְגֵיבֶּן",
+  "tr": "זִישׁ אִיבֶּרְגֵיבֶּן",
   "tip": "פועל חוזר: ich übergebe mich. בדיבור: kotzen."
  },
  "wz_to_sneeze": {
@@ -738,7 +738,7 @@ LH.addItems("de", {
  },
  "wz_to_recover": {
   "t": "sich erholen",
-  "tr": "זִיח אֶרְהוֹלֶן",
+  "tr": "זִישׁ אֶרְהוֹלֶן",
   "tip": "פועל חוזר. החלמה מהירה: Gute Besserung!"
  },
  "wz_to_breathe": {
@@ -968,7 +968,7 @@ LH.addItems("de", {
  },
  "wz_tissues": {
   "t": "die Taschentücher",
-  "tr": "דִי טַאשֶׁנְטִיחֶר",
+  "tr": "דִי טַאשֶׁנְטִישֶׁר",
   "tip": "מילולית: מטפחות כיס. בדיבור: Tempos (שם מותג)."
  },
  "wz_lipstick": {
@@ -987,7 +987,7 @@ LH.addItems("de", {
  },
  "wz_weight": {
   "t": "das Gewicht",
-  "tr": "דַאס גֶוִיחְט",
+  "tr": "דַאס גֶוִישְׁט",
   "tip": "ch אחרי i = ח רכה."
  },
  "wz_to_try_on": {
@@ -1047,7 +1047,7 @@ LH.addItems("de", {
  },
  "wz_invoice": {
   "t": "die Rechnung",
-  "tr": "דִי רֶחְנוּנְג",
+  "tr": "דִי רֶשְׁנוּנְג",
   "tip": "גם החשבון במסעדה: Die Rechnung, bitte!"
  },
  "wz_budget": {
@@ -1102,7 +1102,7 @@ LH.addItems("de", {
  },
  "wz_to_borrow": {
   "t": "sich leihen",
-  "tr": "זִיח לַייאֶן",
+  "tr": "זִישׁ לַייאֶן",
   "tip": "Kann ich mir Geld leihen? = אפשר ללוות כסף?"
  },
  "wz_to_lend": {
@@ -1172,7 +1172,7 @@ LH.addItems("de", {
  },
  "wz_message": {
   "t": "die Nachricht",
-  "tr": "דִי נַאחְרִיחְט",
+  "tr": "דִי נַאחְרִישְׁט",
   "tip": "ch אחרי a = ח גרונית, אחרי i = ח רכה."
  },
  "wz_video": {
@@ -1206,7 +1206,7 @@ LH.addItems("de", {
  },
  "wz_speaker": {
   "t": "der Lautsprecher",
-  "tr": "דֶר לַאוּטְשְׁפְּרֶחֶר",
+  "tr": "דֶר לַאוּטְשְׁפְּרֶשֶׁר",
   "tip": "מילולית: מדבר-בקול."
  },
  "wz_microphone": {
@@ -1264,7 +1264,7 @@ LH.addItems("de", {
  },
  "wz_to_save_file": {
   "t": "speichern",
-  "tr": "שְׁפַּייחֶרְן",
+  "tr": "שְׁפַּיישֶׁרְן",
   "tip": "Speicher = זיכרון, מחסן. להציל: retten."
  },
  "wz_to_delete": {
@@ -1283,7 +1283,7 @@ LH.addItems("de", {
  },
  "wz_to_log_in": {
   "t": "sich anmelden",
-  "tr": "זִיח אַנְמֶלְדֶן",
+  "tr": "זִישׁ אַנְמֶלְדֶן",
   "tip": "פועל חוזר ונפרד: ich melde mich an. גם 'להירשם'."
  },
  "wz_eraser": {
@@ -1333,7 +1333,7 @@ LH.addItems("de", {
  },
  "wz_history": {
   "t": "die Geschichte",
-  "tr": "דִי גֶשִׁיחְטֶה",
+  "tr": "דִי גֶשִׁישְׁטֶה",
   "tip": "גם היסטוריה וגם סיפור."
  },
  "wz_geography": {
@@ -1417,7 +1417,7 @@ LH.addItems("de", {
  },
  "wz_to_fail": {
   "t": "durchfallen",
-  "tr": "דוּרְחְפַאלֶן",
+  "tr": "דוּרְשְׁפַאלֶן",
   "tip": "מילולית: ליפול דרך. פועל נפרד: ich falle durch."
  },
  "wz_to_translate": {
@@ -1427,12 +1427,12 @@ LH.addItems("de", {
  },
  "wz_to_draw": {
   "t": "zeichnen",
-  "tr": "צַייחְנֶן",
+  "tr": "צַיישְׁנֶן",
   "tip": "לצבוע: malen."
  },
  "wz_to_sign_up": {
   "t": "sich registrieren",
-  "tr": "זִיח רֶגִיסְטְרִירֶן",
+  "tr": "זִישׁ רֶגִיסְטְרִירֶן",
   "tip": "לקורס: sich anmelden."
  },
  "wz_city_hall": {
@@ -1452,7 +1452,7 @@ LH.addItems("de", {
  },
  "wz_court": {
   "t": "das Gericht",
-  "tr": "דַאס גֶרִיחְט",
+  "tr": "דַאס גֶרִישְׁט",
   "tip": "Gericht = גם בית משפט וגם מנה (אוכל)."
  },
  "wz_tower": {
@@ -1564,7 +1564,7 @@ LH.addItems("de", {
  },
  "wz_public_transport": {
   "t": "die öffentlichen Verkehrsmittel",
-  "tr": "דִי אֶפֶנְטְלִיחֶן פֶרְקֵירְסְמִיטֶל",
+  "tr": "דִי אֶפֶנְטְלִישֶׁן פֶרְקֵירְסְמִיטֶל",
   "tip": "ברבים. בדיבור: die Öffis."
  },
  "wz_to_cross_street": {
@@ -1634,7 +1634,7 @@ LH.addItems("de", {
  },
  "wz_switch": {
   "t": "der Lichtschalter",
-  "tr": "דֶר לִיחְטְשַׁאלְטֶר",
+  "tr": "דֶר לִישְׁטְשַׁאלְטֶר",
   "tip": "Licht = אור. ובקיצור: der Schalter."
  },
  "wz_fan_device": {
@@ -1891,7 +1891,7 @@ LH.addItems("de", {
  },
  "wz_jealous": {
   "t": "eifersüchtig",
-  "tr": "אַייפֶרְזִיחְטִיח",
+  "tr": "אַייפֶרְזִישְׁטִישׁ",
   "tip": "תואר אחרי sein לא משתנה לאישה: sie ist eifersüchtig."
  },
  "wz_disappointed": {
@@ -1960,8 +1960,8 @@ LH.addItems("de", {
  },
  "wz_generous": {
   "t": "großzügig",
-  "tr": "גְרוֹסְצִיגִיח",
-  "tip": "תואר בגרמנית לא משתנה לאישה: sie ist großzügig. ig- בסוף = אִיח."
+  "tr": "גְרוֹסְצִיגִישׁ",
+  "tip": "תואר בגרמנית לא משתנה לאישה: sie ist großzügig. ig- בסוף = אִישׁ."
  },
  "wz_lazy": {
   "t": "faul",
@@ -1970,27 +1970,27 @@ LH.addItems("de", {
  },
  "wz_hardworking": {
   "t": "fleißig",
-  "tr": "פְלַייסִיח",
-  "tip": "ß = ס. ig- בסוף = אִיח."
+  "tr": "פְלַייסִישׁ",
+  "tip": "ß = ס. ig- בסוף = אִישׁ."
  },
  "wz_polite": {
   "t": "höflich",
-  "tr": "הֶפְלִיח",
+  "tr": "הֶפְלִישׁ",
   "tip": "ö = אֶ עגולה."
  },
  "wz_rude": {
   "t": "unhöflich",
-  "tr": "אוּנְהֶפְלִיח",
+  "tr": "אוּנְהֶפְלִישׁ",
   "tip": "un- בהתחלה = לא. מילולית: לא מנומס."
  },
  "wz_brave": {
   "t": "mutig",
-  "tr": "מוּטִיח",
+  "tr": "מוּטִישׁ",
   "tip": "Mut = אומץ."
  },
  "wz_patient_adj": {
   "t": "geduldig",
-  "tr": "גֶדוּלְדִיח",
+  "tr": "גֶדוּלְדִישׁ",
   "tip": "Geduld = סבלנות."
  },
  "wz_selfish": {
@@ -1999,7 +1999,7 @@ LH.addItems("de", {
  },
  "wz_friendly": {
   "t": "freundlich",
-  "tr": "פְרוֹינְטְלִיח",
+  "tr": "פְרוֹינְטְלִישׁ",
   "tip": "Freund = חבר. eu = אוֹי."
  },
  "wz_serious": {
@@ -2019,7 +2019,7 @@ LH.addItems("de", {
  },
  "wz_curious": {
   "t": "neugierig",
-  "tr": "נוֹיגִירִיח",
+  "tr": "נוֹיגִירִישׁ",
   "tip": "מילולית: תאב-חדש. neu = חדש."
  },
  "wz_crazy": {
@@ -2039,12 +2039,12 @@ LH.addItems("de", {
  },
  "wz_sensitive": {
   "t": "empfindlich",
-  "tr": "אֶמְפְּפִינְטְלִיח",
+  "tr": "אֶמְפְּפִינְטְלִישׁ",
   "tip": "גם: sensibel."
  },
  "wz_reliable": {
   "t": "zuverlässig",
-  "tr": "צוּפֶרְלֶסִיח",
+  "tr": "צוּפֶרְלֶסִישׁ",
   "tip": "z = צ, v = פ, ä = אֶ."
  },
  "wz_century": {
@@ -2059,12 +2059,12 @@ LH.addItems("de", {
  },
  "wz_daily": {
   "t": "täglich",
-  "tr": "טֶגְלִיח",
+  "tr": "טֶגְלִישׁ",
   "tip": "Tag = יום. ä = אֶ."
  },
  "wz_weekly": {
   "t": "wöchentlich",
-  "tr": "וֶחֶנְטְלִיח",
+  "tr": "וֶשֶׁנְטְלִישׁ",
   "tip": "Woche = שבוע. ö = אֶ עגולה."
  },
  "wz_dawn": {
@@ -2109,7 +2109,7 @@ LH.addItems("de", {
  },
  "wz_finally": {
   "t": "endlich",
-  "tr": "אֶנְטְלִיח",
+  "tr": "אֶנְטְלִישׁ",
   "tip": "סוף סוף בחוסר סבלנות. בסוף: am Ende."
  },
  "wz_since": {
@@ -2167,12 +2167,12 @@ LH.addItems("de", {
  },
  "wz_to_be_late": {
   "t": "sich verspäten",
-  "tr": "זִיח פֶרְשְׁפֶּטֶן",
+  "tr": "זִישׁ פֶרְשְׁפֶּטֶן",
   "tip": "spät = מאוחר. בדיבור: zu spät kommen."
  },
  "wz_to_hurry": {
   "t": "sich beeilen",
-  "tr": "זִיח בֶּאַיילֶן",
+  "tr": "זִישׁ בֶּאַיילֶן",
   "tip": "פועל חוזר: Beeil dich! = תמהר!"
  },
  "wz_to_go_up": {
@@ -2232,7 +2232,7 @@ LH.addItems("de", {
  },
  "wz_to_break": {
   "t": "brechen",
-  "tr": "בְּרֶחֶן",
+  "tr": "בְּרֶשֶׁן",
   "tip": "בדיבור לשבור חפץ: kaputt machen."
  },
  "wz_to_build": {
@@ -2302,7 +2302,7 @@ LH.addItems("de", {
  },
  "wz_to_shave": {
   "t": "sich rasieren",
-  "tr": "זִיח רַאזִירֶן",
+  "tr": "זִישׁ רַאזִירֶן",
   "tip": "פועל חוזר: ich rasiere mich."
  },
  "wz_to_add": {
@@ -2322,7 +2322,7 @@ LH.addItems("de", {
  },
  "wz_to_make_mistake": {
   "t": "sich irren",
-  "tr": "זִיח אִירֶן",
+  "tr": "זִישׁ אִירֶן",
   "tip": "פועל חוזר. בדיבור: einen Fehler machen."
  },
  "wz_to_prepare": {
@@ -2347,7 +2347,7 @@ LH.addItems("de", {
  },
  "wz_to_take_care": {
   "t": "sich kümmern um",
-  "tr": "זִיח קִימֶרְן אוּם",
+  "tr": "זִישׁ קִימֶרְן אוּם",
   "tip": "Ich kümmere mich darum = אני אטפל בזה."
  },
  "wz_to_ride": {
@@ -2407,7 +2407,7 @@ LH.addItems("de", {
  },
  "wz_to_promise": {
   "t": "versprechen",
-  "tr": "פֶרְשְׁפְּרֶחֶן",
+  "tr": "פֶרְשְׁפְּרֶשֶׁן",
   "tip": "sprechen = לדבר. מבטיח! Versprochen!"
  },
  "wz_to_hope": {
@@ -2417,7 +2417,7 @@ LH.addItems("de", {
  },
  "wz_to_worry": {
   "t": "sich Sorgen machen",
-  "tr": "זִיח זוֹרְגֶן מַאחֶן",
+  "tr": "זִישׁ זוֹרְגֶן מַאחֶן",
   "tip": "אל תדאג: Mach dir keine Sorgen!"
  },
  "wz_to_be_afraid": {
@@ -2441,12 +2441,12 @@ LH.addItems("de", {
  },
  "wz_to_apologize": {
   "t": "sich entschuldigen",
-  "tr": "זִיח אֶנְטְשׁוּלְדִיגֶן",
+  "tr": "זִישׁ אֶנְטְשׁוּלְדִיגֶן",
   "tip": "סליחה: Entschuldigung! מאותו שורש."
  },
  "wz_to_thank": {
   "t": "sich bedanken",
-  "tr": "זִיח בֶּדַאנְקֶן",
+  "tr": "זִישׁ בֶּדַאנְקֶן",
   "tip": "פועל חוזר: ich bedanke mich. danke = תודה."
  },
  "wz_to_offer": {
@@ -2476,12 +2476,12 @@ LH.addItems("de", {
  },
  "wz_to_argue": {
   "t": "sich streiten",
-  "tr": "זִיח שְׁטְרַייטֶן",
+  "tr": "זִישׁ שְׁטְרַייטֶן",
   "tip": "פועל חוזר: wir streiten uns."
  },
  "wz_to_complain": {
   "t": "sich beschweren",
-  "tr": "זִיח בֶּשְׁוֵירֶן",
+  "tr": "זִישׁ בֶּשְׁוֵירֶן",
   "tip": "schwer = כבד. לקטר: meckern."
  },
  "wz_to_disturb": {
@@ -2500,7 +2500,7 @@ LH.addItems("de", {
  },
  "wz_to_get_ready": {
   "t": "sich vorbereiten",
-  "tr": "זִיח פוֹרְבֶּרַייטֶן",
+  "tr": "זִישׁ פוֹרְבֶּרַייטֶן",
   "tip": "פועל חוזר ונפרד: ich bereite mich vor."
  },
  "wz_to_notice": {
@@ -2515,7 +2515,7 @@ LH.addItems("de", {
  },
  "wz_to_compare": {
   "t": "vergleichen",
-  "tr": "פֶרְגְלַייחֶן",
+  "tr": "פֶרְגְלַיישֶׁן",
   "tip": "gleich = שווה, זהה."
  },
  "wz_to_guess": {
@@ -2545,12 +2545,12 @@ LH.addItems("de", {
  },
  "wz_to_calm_down": {
   "t": "sich beruhigen",
-  "tr": "זִיח בֶּרוּאִיגֶן",
+  "tr": "זִישׁ בֶּרוּאִיגֶן",
   "tip": "תירגע! Beruhig dich!"
  },
  "wz_to_fall_in_love": {
   "t": "sich verlieben",
-  "tr": "זִיח פֶרְלִיבֶּן",
+  "tr": "זִישׁ פֶרְלִיבֶּן",
   "tip": "Ich habe mich in dich verliebt."
  },
  "wz_to_trust": {
@@ -2570,7 +2570,7 @@ LH.addItems("de", {
  },
  "wz_to_say_goodbye": {
   "t": "sich verabschieden",
-  "tr": "זִיח פֶרְאַבְּשִׁידֶן",
+  "tr": "זִישׁ פֶרְאַבְּשִׁידֶן",
   "tip": "נפרדים במילים: Tschüss! או Auf Wiedersehen!"
  },
  "wz_to_remind": {
@@ -2590,7 +2590,7 @@ LH.addItems("de", {
  },
  "wz_terrible": {
   "t": "schrecklich",
-  "tr": "שְׁרֶקְלִיח",
+  "tr": "שְׁרֶקְלִישׁ",
   "tip": "Schreck = בהלה."
  },
  "wz_wonderful": {
@@ -2600,7 +2600,7 @@ LH.addItems("de", {
  },
  "wz_amazing": {
   "t": "unglaublich",
-  "tr": "אוּנְגְלַאוּבְּלִיח",
+  "tr": "אוּנְגְלַאוּבְּלִישׁ",
   "tip": "מילולית: לא ייאמן."
  },
  "wz_strange": {
@@ -2630,7 +2630,7 @@ LH.addItems("de", {
  },
  "wz_public": {
   "t": "öffentlich",
-  "tr": "אֶפֶנְטְלִיח",
+  "tr": "אֶפֶנְטְלִישׁ",
   "tip": "offen = פתוח."
  },
  "wz_local": {
@@ -2649,12 +2649,12 @@ LH.addItems("de", {
  },
  "wz_possible": {
   "t": "möglich",
-  "tr": "מֶגְלִיח",
+  "tr": "מֶגְלִישׁ",
   "tip": "ö = אֶ עגולה."
  },
  "wz_impossible": {
   "t": "unmöglich",
-  "tr": "אוּנְמֶגְלִיח",
+  "tr": "אוּנְמֶגְלִישׁ",
   "tip": "un- = לא."
  },
  "wz_clear": {
@@ -2684,7 +2684,7 @@ LH.addItems("de", {
  },
  "wz_bright": {
   "t": "beleuchtet",
-  "tr": "בֶּלוֹיְכְטֶט",
+  "tr": "בֶּלוֹיְשְׁטֶט",
   "tip": "Licht = אור. מואר היטב: gut beleuchtet."
  },
  "wz_awake": {
@@ -2694,7 +2694,7 @@ LH.addItems("de", {
  },
  "wz_alive": {
   "t": "lebendig",
-  "tr": "לֶבֶּנְדִיח",
+  "tr": "לֶבֶּנְדִישׁ",
   "tip": "leben = לחיות."
  },
  "wz_dead": {
@@ -2709,7 +2709,7 @@ LH.addItems("de", {
  },
  "wz_natural": {
   "t": "natürlich",
-  "tr": "נָטִירְלִיח",
+  "tr": "נָטִירְלִישׁ",
   "tip": "natürlich = גם 'כמובן'."
  },
  "wz_modern": {
@@ -2739,7 +2739,7 @@ LH.addItems("de", {
  },
  "wz_disgusting": {
   "t": "eklig",
-  "tr": "אֵקְלִיח",
+  "tr": "אֵקְלִישׁ",
   "tip": "גועל נפש! Igitt!"
  },
  "wz_pleasant": {
@@ -2759,7 +2759,7 @@ LH.addItems("de", {
  },
  "wz_careful": {
   "t": "vorsichtig",
-  "tr": "פוֹרְזִיחְטִיח",
+  "tr": "פוֹרְזִישְׁטִישׁ",
   "tip": "זהירות! Vorsicht!"
  },
  "wz_professional": {
@@ -2784,7 +2784,7 @@ LH.addItems("de", {
  },
  "wz_huge": {
   "t": "riesig",
-  "tr": "רִיזִיח",
+  "tr": "רִיזִישׁ",
   "tip": "Riese = ענק."
  },
  "wz_bitter": {
@@ -2809,7 +2809,7 @@ LH.addItems("de", {
  },
  "wz_probably": {
   "t": "wahrscheinlich",
-  "tr": "וָארְשַׁיינְלִיח",
+  "tr": "וָארְשַׁיינְלִישׁ",
   "tip": "w = ו, ei = אַיי."
  },
  "wz_definitely": {
@@ -2819,17 +2819,17 @@ LH.addItems("de", {
  },
  "wz_of_course": {
   "t": "selbstverständlich",
-  "tr": "זֶלְבְּסְטְפֶרְשְׁטֶנְטְלִיח",
+  "tr": "זֶלְבְּסְטְפֶרְשְׁטֶנְטְלִישׁ",
   "tip": "מילולית: מובן מעצמו. קצר: natürlich, klar."
  },
  "wz_completely": {
   "t": "völlig",
-  "tr": "פֶלִיח",
+  "tr": "פֶלִישׁ",
   "tip": "v = פ. ö = אֶ עגולה."
  },
  "wz_not_at_all": {
   "t": "gar nicht",
-  "tr": "גָאר נִיחְט",
+  "tr": "גָאר נִישְׁט",
   "tip": "גם: überhaupt nicht."
  },
  "wz_even": {
@@ -2843,7 +2843,7 @@ LH.addItems("de", {
  },
  "wz_suddenly": {
   "t": "plötzlich",
-  "tr": "פְּלֶצְלִיח",
+  "tr": "פְּלֶצְלִישׁ",
   "tip": "ö = אֶ עגולה, tz = צ."
  },
  "wz_quietly": {
@@ -2853,7 +2853,7 @@ LH.addItems("de", {
  },
  "wz_carefully": {
   "t": "mit Vorsicht",
-  "tr": "מִיט פוֹרְזִיחְט",
+  "tr": "מִיט פוֹרְזִישְׁט",
   "tip": "גם vorsichtig, כמו זהיר: בגרמנית תואר משמש גם כתואר הפועל."
  },
  "wz_easily": {
@@ -2913,12 +2913,12 @@ LH.addItems("de", {
  },
  "wz_on_purpose": {
   "t": "absichtlich",
-  "tr": "אַבְּזִיחְטְלִיח",
+  "tr": "אַבְּזִישְׁטְלִישׁ",
   "tip": "Absicht = כוונה."
  },
  "wz_by_chance": {
   "t": "zufällig",
-  "tr": "צוּפֶלִיח",
+  "tr": "צוּפֶלִישׁ",
   "tip": "z = צ, ä = אֶ."
  },
  "wz_in_the_end": {

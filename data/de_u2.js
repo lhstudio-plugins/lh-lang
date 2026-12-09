@@ -7,12 +7,12 @@ LH.addItems("de", {
  },
  "p_u_2i_take_taxi": {
   "t": "Ich nehme ein Taxi",
-  "tr": "אִיח נֶמֶה אַיין טַקְסִי",
+  "tr": "אִישׁ נֶמֶה אַיין טַקְסִי",
   "tip": "nehmen = לקחת (גם מונית ואוטובוס). אותו דבר לגבר ולאישה."
  },
  "p_u_2i_take_taxi_f": {
   "t": "Ich nehme ein Taxi",
-  "tr": "אִיח נֶמֶה אַיין טַקְסִי"
+  "tr": "אִישׁ נֶמֶה אַיין טַקְסִי"
  },
  "p_u_2where_bus_stops": {
   "t": "Wo hält der Bus?",
@@ -21,22 +21,22 @@ LH.addItems("de", {
  },
  "p_u_2stuck_traffic": {
   "t": "Ich stehe im Stau",
-  "tr": "אִיח שְׁטֶהֶה אִים שְׁטָאוּ",
+  "tr": "אִישׁ שְׁטֶהֶה אִים שְׁטָאוּ",
   "tip": "der Stau = הפקק. מילולית: אני עומד בפקק. אותו דבר לאישה."
  },
  "p_u_2stuck_traffic_f": {
   "t": "Ich stehe im Stau",
-  "tr": "אִיח שְׁטֶהֶה אִים שְׁטָאוּ",
+  "tr": "אִישׁ שְׁטֶהֶה אִים שְׁטָאוּ",
   "tip": "בגרמנית הפועל לא משתנה כשאישה מדברת."
  },
  "p_u_2arrive_ten_min": {
   "t": "Ich bin in zehn Minuten da",
-  "tr": "אִיח בִּין אִין צֶן מִינוּטֶן דָא",
+  "tr": "אִישׁ בִּין אִין צֶן מִינוּטֶן דָא",
   "tip": "in zehn Minuten = בעוד עשר דקות. da = כאן, שם."
  },
  "p_u_2arrive_ten_min_f": {
   "t": "Ich bin in zehn Minuten da",
-  "tr": "אִיח בִּין אִין צֶן מִינוּטֶן דָא"
+  "tr": "אִישׁ בִּין אִין צֶן מִינוּטֶן דָא"
  },
  "p_u_2where_are_you_now": {
   "t": "Wo bist du jetzt?",
@@ -48,16 +48,16 @@ LH.addItems("de", {
  },
  "p_u_2come_pick_me": {
   "t": "Holst du mich ab?",
-  "tr": "הוֹלְסְט דוּ מִיח אַבּ?",
+  "tr": "הוֹלְסְט דוּ מִישׁ אַבּ?",
   "tip": "abholen = לאסוף. פועל מתפרק: ab קופץ לסוף המשפט."
  },
  "p_u_2come_pick_me_f": {
   "t": "Holst du mich ab?",
-  "tr": "הוֹלְסְט דוּ מִיח אַבּ?"
+  "tr": "הוֹלְסְט דוּ מִישׁ אַבּ?"
  },
  "p_u_2ill_pick_you": {
   "t": "Ich hol dich ab",
-  "tr": "אִיח הוֹל דִּיח אַבּ",
+  "tr": "אִישׁ הוֹל דִּישׁ אַבּ",
   "tip": "Ich hol = קיצור מדובר של Ich hole."
  },
  "p_u_2send_location": {
@@ -71,21 +71,21 @@ LH.addItems("de", {
  },
  "p_u_2going_by_bus": {
   "t": "Ich fahre mit dem Bus",
-  "tr": "אִיח פָארֶה מִיט דֶם בּוּס",
+  "tr": "אִישׁ פָארֶה מִיט דֶם בּוּס",
   "tip": "mit dem Bus = באוטובוס (מילולית: עם האוטובוס)."
  },
  "p_u_2going_by_bus_f": {
   "t": "Ich fahre mit dem Bus",
-  "tr": "אִיח פָארֶה מִיט דֶם בּוּס"
+  "tr": "אִישׁ פָארֶה מִיט דֶם בּוּס"
  },
  "p_u_2walking_there": {
   "t": "Ich gehe zu Fuß",
-  "tr": "אִיח גֶהֶה צוּ פוּס",
+  "tr": "אִישׁ גֶהֶה צוּ פוּס",
   "tip": "zu Fuß = ברגל. gehen = ללכת ברגל, fahren = לנסוע."
  },
  "p_u_2walking_there_f": {
   "t": "Ich gehe zu Fuß",
-  "tr": "אִיח גֶהֶה צוּ פוּס"
+  "tr": "אִישׁ גֶהֶה צוּ פוּס"
  },
  "p_u_2train_delay": {
   "t": "Der Zug hat Verspätung",
@@ -104,38 +104,38 @@ LH.addItems("de", {
  },
  "p_u_2need_ride": {
   "t": "Kann mich jemand mitnehmen?",
-  "tr": "קַן מִיח יֶמַנְד מִיטְנֶמֶן?",
+  "tr": "קַן מִישׁ יֶמַנְד מִיטְנֶמֶן?",
   "tip": "mitnehmen = לקחת איתך, להקפיץ. אותו דבר לגבר ולאישה."
  },
  "p_u_2need_ride_f": {
   "t": "Kann mich jemand mitnehmen?",
-  "tr": "קַן מִיח יֶמַנְד מִיטְנֶמֶן?"
+  "tr": "קַן מִישׁ יֶמַנְד מִיטְנֶמֶן?"
  },
  "p_u_2give_me_ride": {
   "t": "Kannst du mich mitnehmen?",
-  "tr": "קַנְסְט דוּ מִיח מִיטְנֶמֶן?",
+  "tr": "קַנְסְט דוּ מִישׁ מִיטְנֶמֶן?",
   "tip": "בין חברים du. לאדם זר: Können Sie mich mitnehmen?"
  },
  "p_u_2give_me_ride_f": {
   "t": "Kannst du mich mitnehmen?",
-  "tr": "קַנְסְט דוּ מִיח מִיטְנֶמֶן?"
+  "tr": "קַנְסְט דוּ מִישׁ מִיטְנֶמֶן?"
  },
  "p_u_2drop_me_here": {
   "t": "Lass mich hier raus",
-  "tr": "לַס מִיח הִיר רָאוּס",
+  "tr": "לַס מִישׁ הִיר רָאוּס",
   "tip": "raus = החוצה. מילולית: תן לי לצאת פה."
  },
  "p_u_2drop_me_here_f": {
   "t": "Lass mich hier raus",
-  "tr": "לַס מִיח הִיר רָאוּס"
+  "tr": "לַס מִישׁ הִיר רָאוּס"
  },
  "p_u_2drop_me_corner": {
   "t": "Lass mich an der Ecke raus",
-  "tr": "לַס מִיח אַן דֶר אֶקֶה רָאוּס"
+  "tr": "לַס מִישׁ אַן דֶר אֶקֶה רָאוּס"
  },
  "p_u_2drop_me_corner_f": {
   "t": "Lass mich an der Ecke raus",
-  "tr": "לַס מִיח אַן דֶר אֶקֶה רָאוּס"
+  "tr": "לַס מִישׁ אַן דֶר אֶקֶה רָאוּס"
  },
  "p_u_2where_park": {
   "t": "Wo kann man hier parken?",
@@ -148,7 +148,7 @@ LH.addItems("de", {
  },
  "p_u_2found_parking": {
   "t": "Ich hab einen Parkplatz gefunden",
-  "tr": "אִיח הַבּ אַיינֶן פַּרְקְפְּלַץ גֶפוּנְדֶן"
+  "tr": "אִישׁ הַבּ אַיינֶן פַּרְקְפְּלַץ גֶפוּנְדֶן"
  },
  "p_u_2put_waze": {
   "t": "Mach mal Waze an",
@@ -161,11 +161,11 @@ LH.addItems("de", {
  },
  "p_u_2waze_says": {
   "t": "Waze sagt zwanzig Minuten",
-  "tr": "וֵייז זָאגְט צְוַאנְצִיח מִינוּטֶן"
+  "tr": "וֵייז זָאגְט צְוַאנְצִישׁ מִינוּטֶן"
  },
  "p_u_2which_way_faster": {
   "t": "Welcher Weg ist schneller?",
-  "tr": "וֶלְחֶר וֶג אִיסְט שְׁנֶלֶר?"
+  "tr": "וֶלְשֶׁר וֶג אִיסְט שְׁנֶלֶר?"
  },
  "p_u_2take_highway": {
   "t": "Lass uns die Autobahn nehmen",
@@ -210,21 +210,21 @@ LH.addItems("de", {
  },
  "p_u_2careful_road": {
   "t": "Sei vorsichtig auf der Straße",
-  "tr": "זַיי פוֹרְזִיחְטִיג אָאוּף דֶר שְׁטְרָאסֶה",
+  "tr": "זַיי פוֹרְזִישְׁטִישׁ אָאוּף דֶר שְׁטְרָאסֶה",
   "tip": "vorsichtig = זהיר. אותו דבר לגבר ולאישה."
  },
  "p_u_2careful_road_f": {
   "t": "Sei vorsichtig auf der Straße",
-  "tr": "זַיי פוֹרְזִיחְטִיג אָאוּף דֶר שְׁטְרָאסֶה"
+  "tr": "זַיי פוֹרְזִישְׁטִישׁ אָאוּף דֶר שְׁטְרָאסֶה"
  },
  "p_u_2fasten_belt": {
   "t": "Schnall dich an",
-  "tr": "שְׁנַל דִּיח אַן",
+  "tr": "שְׁנַל דִּישׁ אַן",
   "tip": "sich anschnallen = לחגור חגורת בטיחות. אותו דבר לגבר ולאישה."
  },
  "p_u_2fasten_belt_f": {
   "t": "Schnall dich an",
-  "tr": "שְׁנַל דִּיח אַן"
+  "tr": "שְׁנַל דִּישׁ אַן"
  },
  "p_u_2need_gas": {
   "t": "Wir müssen tanken",
@@ -233,7 +233,7 @@ LH.addItems("de", {
  },
  "p_u_2low_fuel": {
   "t": "Ich hab kein Benzin mehr",
-  "tr": "אִיח הַבּ קַיין בֶּנְצִין מֶר"
+  "tr": "אִישׁ הַבּ קַיין בֶּנְצִין מֶר"
  },
  "p_u_2stop_gas_station": {
   "t": "Lass uns an der Tankstelle halten",
@@ -246,21 +246,21 @@ LH.addItems("de", {
  },
  "p_u_2car_wont_start": {
   "t": "Das Auto springt nicht an",
-  "tr": "דַס אָאוּטוֹ שְׁפְּרִינְגְט נִיחְט אַן",
+  "tr": "דַס אָאוּטוֹ שְׁפְּרִינְגְט נִישְׁט אַן",
   "tip": "anspringen = להתניע (מילולית: לקפוץ). כך אומרים על מנוע."
  },
  "p_u_2flat_tire": {
   "t": "Ich hab einen Platten",
-  "tr": "אִיח הַבּ אַיינֶן פְּלַטֶן",
+  "tr": "אִישׁ הַבּ אַיינֶן פְּלַטֶן",
   "tip": "der Platten = פנצ'ר, בדיבור (מ-platt = שטוח)."
  },
  "p_u_2almost_there": {
   "t": "Ich bin fast da",
-  "tr": "אִיח בִּין פַסְט דָא"
+  "tr": "אִישׁ בִּין פַסְט דָא"
  },
  "p_u_2im_downstairs": {
   "t": "Ich bin unten",
-  "tr": "אִיח בִּין אוּנְטֶן"
+  "tr": "אִישׁ בִּין אוּנְטֶן"
  },
  "p_u_2come_down": {
   "t": "Komm runter",
@@ -273,7 +273,7 @@ LH.addItems("de", {
  },
  "p_u_2wait_in_car": {
   "t": "Ich warte im Auto",
-  "tr": "אִיח וַרְטֶה אִים אָאוּטוֹ"
+  "tr": "אִישׁ וַרְטֶה אִים אָאוּטוֹ"
  },
  "p_u_2where_meet": {
   "t": "Wo treffen wir uns denn?",
@@ -286,12 +286,12 @@ LH.addItems("de", {
  },
  "p_u_2how_get_to_you": {
   "t": "Wie komme ich zu dir?",
-  "tr": "וִי קוֹמֶה אִיח צוּ דִּיר?",
+  "tr": "וִי קוֹמֶה אִישׁ צוּ דִּיר?",
   "tip": "zu dir = אליך, אל הבית שלך. אותו דבר לאישה."
  },
  "p_u_2how_get_to_you_f": {
   "t": "Wie komme ich zu dir?",
-  "tr": "וִי קוֹמֶה אִיח צוּ דִּיר?"
+  "tr": "וִי קוֹמֶה אִישׁ צוּ דִּיר?"
  },
  "p_u_2whats_your_address": {
   "t": "Was ist deine Adresse?",
@@ -299,12 +299,12 @@ LH.addItems("de", {
  },
  "p_u_2which_floor": {
   "t": "In welchem Stock bist du?",
-  "tr": "אִין וֶלְחֶם שְׁטוֹק בִּיסְט דוּ?",
+  "tr": "אִין וֶלְשֶׁם שְׁטוֹק בִּיסְט דוּ?",
   "tip": "der Stock = קומה. אין הבדל לגבר ולאישה."
  },
  "p_u_2which_floor_f": {
   "t": "In welchem Stock bist du?",
-  "tr": "אִין וֶלְחֶם שְׁטוֹק בִּיסְט דוּ?"
+  "tr": "אִין וֶלְשֶׁם שְׁטוֹק בִּיסְט דוּ?"
  },
  "p_u_2door_code": {
   "t": "Was ist der Code für die Tür?",
@@ -313,7 +313,7 @@ LH.addItems("de", {
  },
  "p_u_2intercom_broken": {
   "t": "Die Klingel geht nicht",
-  "tr": "דִּי קְלִינְגֶל גֵיט נִיחְט",
+  "tr": "דִּי קְלִינְגֶל גֵיט נִישְׁט",
   "tip": "die Klingel = הפעמון בכניסה. geht nicht = לא עובד."
  },
  "p_u_2lets_order_taxi": {
@@ -344,16 +344,16 @@ LH.addItems("de", {
  },
  "p_u_2which_line": {
   "t": "Welche Linie fährt dahin?",
-  "tr": "וֶלְחֶה לִינְיֶה פֶרְט דָהִין?",
+  "tr": "וֶלְשֶׁה לִינְיֶה פֶרְט דָהִין?",
   "tip": "die Linie = הקו. dahin = לשם."
  },
  "p_u_2line_passes": {
   "t": "Fährt diese Linie durch die Dizengoffstraße?",
-  "tr": "פֶרְט דִּיזֶה לִינְיֶה דּוּרְח דִּי דִּיזֶנְגוֹפְשְׁטְרָאסֶה?"
+  "tr": "פֶרְט דִּיזֶה לִינְיֶה דּוּרְשׁ דִּי דִּיזֶנְגוֹפְשְׁטְרָאסֶה?"
  },
  "p_u_2load_ravkav": {
   "t": "Ich muss meine Fahrkarte aufladen",
-  "tr": "אִיח מוּס מַיינֶה פָארְקַרְטֶה אָאוּפְלָאדֶן",
+  "tr": "אִישׁ מוּס מַיינֶה פָארְקַרְטֶה אָאוּפְלָאדֶן",
   "tip": "aufladen = לטעון. die Fahrkarte = כרטיס נסיעה, כמו הרב-קו."
  },
  "p_u_2ravkav_empty": {
@@ -371,16 +371,16 @@ LH.addItems("de", {
  },
  "p_u_2which_stop_off": {
   "t": "An welcher Haltestelle muss ich aussteigen?",
-  "tr": "אַן וֶלְחֶר הַלְטֶשְׁטֶלֶה מוּס אִיח אָאוּסְשְׁטַייגֶן?"
+  "tr": "אַן וֶלְשֶׁר הַלְטֶשְׁטֶלֶה מוּס אִישׁ אָאוּסְשְׁטַייגֶן?"
  },
  "p_u_2tell_when_off": {
   "t": "Sag mir, wann ich aussteigen muss",
-  "tr": "זָאג מִיר, וַן אִיח אָאוּסְשְׁטַייגֶן מוּס",
+  "tr": "זָאג מִיר, וַן אִישׁ אָאוּסְשְׁטַייגֶן מוּס",
   "tip": "aussteigen = לרדת מרכב. אחרי wann הפועל muss עובר לסוף."
  },
  "p_u_2tell_when_off_f": {
   "t": "Sag mir, wann ich aussteigen muss",
-  "tr": "זָאג מִיר, וַן אִיח אָאוּסְשְׁטַייגֶן מוּס"
+  "tr": "זָאג מִיר, וַן אִישׁ אָאוּסְשְׁטַייגֶן מוּס"
  },
  "p_u_2train_to_tlv": {
   "t": "Wann fährt der Zug nach Tel Aviv?",
@@ -397,25 +397,25 @@ LH.addItems("de", {
  },
  "p_u_2take_scooter": {
   "t": "Ich nehme einen E-Scooter",
-  "tr": "אִיח נֶמֶה אַיינֶן אִי-סְקוּטֶר",
+  "tr": "אִישׁ נֶמֶה אַיינֶן אִי-סְקוּטֶר",
   "tip": "der E-Scooter = קורקינט חשמלי, נהגה כמו באנגלית."
  },
  "p_u_2take_scooter_f": {
   "t": "Ich nehme einen E-Scooter",
-  "tr": "אִיח נֶמֶה אַיינֶן אִי-סְקוּטֶר"
+  "tr": "אִישׁ נֶמֶה אַיינֶן אִי-סְקוּטֶר"
  },
  "p_u_2come_by_bike": {
   "t": "Ich komme mit dem Fahrrad",
-  "tr": "אִיח קוֹמֶה מִיט דֶם פָארָאד",
+  "tr": "אִישׁ קוֹמֶה מִיט דֶם פָארָאד",
   "tip": "das Fahrrad = אופניים. בדיבור גם das Rad."
  },
  "p_u_2come_by_bike_f": {
   "t": "Ich komme mit dem Fahrrad",
-  "tr": "אִיח קוֹמֶה מִיט דֶם פָארָאד"
+  "tr": "אִישׁ קוֹמֶה מִיט דֶם פָארָאד"
  },
  "p_u_2around_corner": {
   "t": "Das ist gleich um die Ecke",
-  "tr": "דַס אִיסְט גְלַייח אוּם דִּי אֶקֶה",
+  "tr": "דַס אִיסְט גְלַיישׁ אוּם דִּי אֶקֶה",
   "tip": "gleich um die Ecke = ממש מעבר לפינה, כמו בעברית."
  },
  "p_u_2five_min_from_here": {
@@ -424,7 +424,7 @@ LH.addItems("de", {
  },
  "p_u_2not_far": {
   "t": "Das ist nicht weit",
-  "tr": "דַס אִיסְט נִיחְט וַייט"
+  "tr": "דַס אִיסְט נִישְׁט וַייט"
  },
  "p_u_2far_to_walk": {
   "t": "Zu Fuß ist das weit",
@@ -464,21 +464,21 @@ LH.addItems("de", {
  },
  "p_u_2wrong_turn": {
   "t": "Ich bin falsch abgebogen",
-  "tr": "אִיח בִּין פַלְשׁ אַבְּגֶבּוֹגֶן",
+  "tr": "אִישׁ בִּין פַלְשׁ אַבְּגֶבּוֹגֶן",
   "tip": "בעבר של תנועה משתמשים ב-sein: ich bin abgebogen."
  },
  "p_u_2recalculating": {
   "t": "Waze berechnet die Route neu",
-  "tr": "וֵייז בֶּרֶחְנֶט דִּי רוּטֶה נוֹי"
+  "tr": "וֵייז בֶּרֶשְׁנֶט דִּי רוּטֶה נוֹי"
  },
  "p_u_2dont_know_way": {
   "t": "Ich kenne den Weg nicht",
-  "tr": "אִיח קֶנֶה דֶן וֶג נִיחְט",
+  "tr": "אִישׁ קֶנֶה דֶן וֶג נִישְׁט",
   "tip": "kennen = להכיר. nicht בא בסוף המשפט. אותו דבר לאישה."
  },
  "p_u_2dont_know_way_f": {
   "t": "Ich kenne den Weg nicht",
-  "tr": "אִיח קֶנֶה דֶן וֶג נִיחְט"
+  "tr": "אִישׁ קֶנֶה דֶן וֶג נִישְׁט"
  },
  "p_u_2you_know_way": {
   "t": "Weißt du, wie man hinkommt?",
@@ -500,12 +500,12 @@ LH.addItems("de", {
  },
  "p_u_2im_driving": {
   "t": "Ich fahre gerade, ich ruf dich zurück",
-  "tr": "אִיח פָארֶה גֶרָאדֶה, אִיח רוּף דִּיח צוּרִיק",
+  "tr": "אִישׁ פָארֶה גֶרָאדֶה, אִישׁ רוּף דִּישׁ צוּרִיק",
   "tip": "gerade = ממש עכשיו. zurückrufen = לחזור בטלפון."
  },
  "p_u_2im_driving_f": {
   "t": "Ich fahre gerade, ich ruf dich zurück",
-  "tr": "אִיח פָארֶה גֶרָאדֶה, אִיח רוּף דִּיח צוּרִיק"
+  "tr": "אִישׁ פָארֶה גֶרָאדֶה, אִישׁ רוּף דִּישׁ צוּרִיק"
  },
  "p_u_2who_drives": {
   "t": "Wer fährt?",
@@ -513,7 +513,7 @@ LH.addItems("de", {
  },
  "p_u_2ill_drive": {
   "t": "Ich fahr",
-  "tr": "אִיח פָאר"
+  "tr": "אִישׁ פָאר"
  },
  "p_u_2you_driving": {
   "t": "Fährst du?",
@@ -525,7 +525,7 @@ LH.addItems("de", {
  },
  "p_u_2take_the_car": {
   "t": "Kann ich das Auto nehmen?",
-  "tr": "קַן אִיח דַס אָאוּטוֹ נֶמֶן?"
+  "tr": "קַן אִישׁ דַס אָאוּטוֹ נֶמֶן?"
  },
  "p_u_2car_keys": {
   "t": "Wo sind die Autoschlüssel?",
@@ -583,24 +583,24 @@ LH.addItems("de", {
  },
  "p_u_2landed": {
   "t": "Ich bin gelandet",
-  "tr": "אִיח בִּין גֶלַנְדֶט",
+  "tr": "אִישׁ בִּין גֶלַנְדֶט",
   "tip": "landen = לנחות. אותו דבר לגבר ולאישה."
  },
  "p_u_2suitcase_lost": {
   "t": "Der Koffer ist nicht angekommen",
-  "tr": "דֶר קוֹפֶר אִיסְט נִיחְט אַנְגֶקוֹמֶן"
+  "tr": "דֶר קוֹפֶר אִיסְט נִישְׁט אַנְגֶקוֹמֶן"
  },
  "p_u_2did_checkin": {
   "t": "Ich hab eingecheckt",
-  "tr": "אִיח הַבּ אַיינְגֶצֶ'קְט"
+  "tr": "אִישׁ הַבּ אַיינְגֶצֶ'קְט"
  },
  "p_u_2going_north": {
   "t": "Ich fahre in den Norden",
-  "tr": "אִיח פָארֶה אִין דֶן נוֹרְדֶן"
+  "tr": "אִישׁ פָארֶה אִין דֶן נוֹרְדֶן"
  },
  "p_u_2going_north_f": {
   "t": "Ich fahre in den Norden",
-  "tr": "אִיח פָארֶה אִין דֶן נוֹרְדֶן"
+  "tr": "אִישׁ פָארֶה אִין דֶן נוֹרְדֶן"
  },
  "p_u_2going_eilat": {
   "t": "Wir fahren nach Eilat",
@@ -617,7 +617,7 @@ LH.addItems("de", {
  },
  "p_u_2took_two_hours": {
   "t": "Ich hab zwei Stunden gebraucht",
-  "tr": "אִיח הַבּ צְוַיי שְׁטוּנְדֶן גֶבְּרָאוּחְט",
+  "tr": "אִישׁ הַבּ צְוַיי שְׁטוּנְדֶן גֶבְּרָאוּחְט",
   "tip": "brauchen = להצטרך. על זמן: לקח לי."
  },
  "p_u_2rush_hour": {
@@ -642,7 +642,7 @@ LH.addItems("de", {
  },
  "p_u_2got_stuck_jam": {
   "t": "Sorry, ich stand im Stau",
-  "tr": "סוֹרִי, אִיח שְׁטַנְד אִים שְׁטָאוּ",
+  "tr": "סוֹרִי, אִישׁ שְׁטַנְד אִים שְׁטָאוּ",
   "tip": "ich stand = עמדתי. אותו דבר לאישה. גם גרמנים אומרים Sorry."
  },
  "p_u_2where_elevator": {
@@ -657,7 +657,7 @@ LH.addItems("de", {
  },
  "p_u_2which_entrance": {
   "t": "Durch welchen Eingang geht man rein?",
-  "tr": "דּוּרְח וֶלְחֶן אַיינְגַנְג גֵיט מַן רַיין?"
+  "tr": "דּוּרְשׁ וֶלְשֶׁן אַיינְגַנְג גֵיט מַן רַיין?"
  },
  "p_u_2next_to_super": {
   "t": "Das ist neben dem Supermarkt",
@@ -696,21 +696,21 @@ LH.addItems("de", {
  },
  "p_u_2im_out_home": {
   "t": "Ich gehe gerade aus dem Haus",
-  "tr": "אִיח גֶהֶה גֶרָאדֶה אָאוּס דֶם הָאוּס",
+  "tr": "אִישׁ גֶהֶה גֶרָאדֶה אָאוּס דֶם הָאוּס",
   "tip": "aus dem Haus = מהבית. אותו דבר לאישה."
  },
  "p_u_2im_out_home_f": {
   "t": "Ich gehe gerade aus dem Haus",
-  "tr": "אִיח גֶהֶה גֶרָאדֶה אָאוּס דֶם הָאוּס"
+  "tr": "אִישׁ גֶהֶה גֶרָאדֶה אָאוּס דֶם הָאוּס"
  },
  "p_u_2taking_kids": {
   "t": "Ich bringe die Kinder",
-  "tr": "אִיח בְּרִינְגֶה דִּי קִינְדֶר",
+  "tr": "אִישׁ בְּרִינְגֶה דִּי קִינְדֶר",
   "tip": "bringen = להביא, להסיע. die Kinder = הילדים."
  },
  "p_u_2taking_kids_f": {
   "t": "Ich bringe die Kinder",
-  "tr": "אִיח בְּרִינְגֶה דִּי קִינְדֶר"
+  "tr": "אִישׁ בְּרִינְגֶה דִּי קִינְדֶר"
  },
  "p_u_2light_rail": {
   "t": "Nehmen wir die Straßenbahn?",
@@ -731,15 +731,15 @@ LH.addItems("de", {
  },
  "p_u_2parking_coming": {
   "t": "Ich parke und komme dann",
-  "tr": "אִיח פַּרְקֶה אוּנְט קוֹמֶה דַּן"
+  "tr": "אִישׁ פַּרְקֶה אוּנְט קוֹמֶה דַּן"
  },
  "p_u_2parking_coming_f": {
   "t": "Ich parke und komme dann",
-  "tr": "אִיח פַּרְקֶה אוּנְט קוֹמֶה דַּן"
+  "tr": "אִישׁ פַּרְקֶה אוּנְט קוֹמֶה דַּן"
  },
  "p_u_2want_sweet": {
   "t": "Ich hab Lust auf was Süßes",
-  "tr": "אִיח הַבּ לוּסְט אָאוּף וַאס זִיסֶס",
+  "tr": "אִישׁ הַבּ לוּסְט אָאוּף וַאס זִיסֶס",
   "tip": "Lust auf = בא לי. was Süßes = משהו מתוק."
  },
  "p_u_2what_want_eat": {
@@ -749,12 +749,12 @@ LH.addItems("de", {
  },
  "p_u_2ordering_pizza": {
   "t": "Ich bestelle eine Pizza",
-  "tr": "אִיח בֶּשְׁטֶלֶה אַיינֶה פִּיצָה",
+  "tr": "אִישׁ בֶּשְׁטֶלֶה אַיינֶה פִּיצָה",
   "tip": "bestellen = להזמין. אותו דבר לאישה."
  },
  "p_u_2ordering_pizza_f": {
   "t": "Ich bestelle eine Pizza",
-  "tr": "אִיח בֶּשְׁטֶלֶה אַיינֶה פִּיצָה"
+  "tr": "אִישׁ בֶּשְׁטֶלֶה אַיינֶה פִּיצָה"
  },
  "p_u_2crazy_tasty": {
   "t": "Das ist mega lecker",
@@ -763,30 +763,30 @@ LH.addItems("de", {
  },
  "p_u_2starving": {
   "t": "Ich sterbe vor Hunger",
-  "tr": "אִיח שְׁטֶרְבֶּה פוֹר הוּנְגֶר",
+  "tr": "אִישׁ שְׁטֶרְבֶּה פוֹר הוּנְגֶר",
   "tip": "מילולית: מת מרעב, כמו בעברית."
  },
  "p_u_2starving_f": {
   "t": "Ich sterbe vor Hunger",
-  "tr": "אִיח שְׁטֶרְבֶּה פוֹר הוּנְגֶר"
+  "tr": "אִישׁ שְׁטֶרְבֶּה פוֹר הוּנְגֶר"
  },
  "p_u_2not_hungry": {
   "t": "Ich hab keinen Hunger",
-  "tr": "אִיח הַבּ קַיינֶן הוּנְגֶר",
+  "tr": "אִישׁ הַבּ קַיינֶן הוּנְגֶר",
   "tip": "בגרמנית: אין לי רעב. אותו דבר לגבר ולאישה."
  },
  "p_u_2not_hungry_f": {
   "t": "Ich hab keinen Hunger",
-  "tr": "אִיח הַבּ קַיינֶן הוּנְגֶר"
+  "tr": "אִישׁ הַבּ קַיינֶן הוּנְגֶר"
  },
  "p_u_2stuffed": {
   "t": "Ich bin pappsatt",
-  "tr": "אִיח בִּין פַּפְּזַט",
+  "tr": "אִישׁ בִּין פַּפְּזַט",
   "tip": "satt = שבע. papp- = לגמרי. לא משתנה לאישה."
  },
  "p_u_2stuffed_f": {
   "t": "Ich bin pappsatt",
-  "tr": "אִיח בִּין פַּפְּזַט"
+  "tr": "אִישׁ בִּין פַּפְּזַט"
  },
  "p_u_2lets_order_something": {
   "t": "Lass uns was bestellen",
@@ -820,7 +820,7 @@ LH.addItems("de", {
  },
  "p_u_2smells_good": {
   "t": "Das riecht aber gut!",
-  "tr": "דַס רִיחְט אָבֶּר גוּט!",
+  "tr": "דַס רִישְׁט אָבֶּר גוּט!",
   "tip": "aber כאן מוסיף התלהבות, לא 'אבל'."
  },
  "p_u_2want_bite": {
@@ -834,12 +834,12 @@ LH.addItems("de", {
  },
  "p_u_2no_thanks_full": {
   "t": "Nein danke, ich bin satt",
-  "tr": "נַיין דַּנְקֶה, אִיח בִּין זַט",
+  "tr": "נַיין דַּנְקֶה, אִישׁ בִּין זַט",
   "tip": "satt = שבע. לא משתנה לאישה."
  },
  "p_u_2no_thanks_full_f": {
   "t": "Nein danke, ich bin satt",
-  "tr": "נַיין דַּנְקֶה, אִיח בִּין זַט"
+  "tr": "נַיין דַּנְקֶה, אִישׁ בִּין זַט"
  },
  "p_u_2lets_eat_something": {
   "t": "Lass uns was essen",
@@ -851,7 +851,7 @@ LH.addItems("de", {
  },
  "p_u_2want_shawarma": {
   "t": "Ich hab Lust auf einen Döner",
-  "tr": "אִיח הַבּ לוּסְט אָאוּף אַיינֶן דֶּנֶר",
+  "tr": "אִישׁ הַבּ לוּסְט אָאוּף אַיינֶן דֶּנֶר",
   "tip": "der Döner = השווארמה של גרמניה, אוכל הרחוב מספר אחת."
  },
  "p_u_2falafel_portion": {
@@ -897,7 +897,7 @@ LH.addItems("de", {
  },
  "p_u_2want_sushi": {
   "t": "Ich hab Lust auf Sushi",
-  "tr": "אִיח הַבּ לוּסְט אָאוּף זוּשִׁי"
+  "tr": "אִישׁ הַבּ לוּסְט אָאוּף זוּשִׁי"
  },
  "p_u_2go_burger": {
   "t": "Lass uns einen Burger essen gehen",
@@ -923,16 +923,16 @@ LH.addItems("de", {
  },
  "p_u_2oat_milk": {
   "t": "Mit Hafermilch",
-  "tr": "מִיט הָאפֶרְמִילְח",
+  "tr": "מִיט הָאפֶרְמִילְשׁ",
   "tip": "der Hafer = שיבולת שועל. die Milch = חלב."
  },
  "p_u_2want_coffee": {
   "t": "Ich hab Lust auf einen Kaffee",
-  "tr": "אִיח הַבּ לוּסְט אָאוּף אַיינֶן קַפֶה"
+  "tr": "אִישׁ הַבּ לוּסְט אָאוּף אַיינֶן קַפֶה"
  },
  "p_u_2make_you_coffee": {
   "t": "Soll ich dir einen Kaffee machen?",
-  "tr": "זוֹל אִיח דִּיר אַיינֶן קַפֶה מַחֶן?"
+  "tr": "זוֹל אִישׁ דִּיר אַיינֶן קַפֶה מַחֶן?"
  },
  "p_u_2tea_mint": {
   "t": "Einen Pfefferminztee, bitte",
@@ -946,12 +946,12 @@ LH.addItems("de", {
  },
  "p_u_2dying_thirst": {
   "t": "Ich verdurste gleich",
-  "tr": "אִיח פֶרְדּוּרְסְטֶה גְלַייח",
+  "tr": "אִישׁ פֶרְדּוּרְסְטֶה גְלַיישׁ",
   "tip": "verdursten = למות מצמא. gleich = עוד רגע. אותו דבר לאישה."
  },
  "p_u_2dying_thirst_f": {
   "t": "Ich verdurste gleich",
-  "tr": "אִיח פֶרְדּוּרְסְטֶה גְלַייח"
+  "tr": "אִישׁ פֶרְדּוּרְסְטֶה גְלַיישׁ"
  },
  "p_u_2what_eat_morning": {
   "t": "Was gibt's zum Frühstück?",
@@ -960,7 +960,7 @@ LH.addItems("de", {
  },
  "p_u_2want_shakshuka": {
   "t": "Ich hab Lust auf Shakshuka",
-  "tr": "אִיח הַבּ לוּסְט אָאוּף שַׁקְשׁוּקָה",
+  "tr": "אִישׁ הַבּ לוּסְט אָאוּף שַׁקְשׁוּקָה",
   "tip": "בבתי קפה בברלין שקשוקה כבר מוכרת, באותו שם."
  },
  "p_u_2israeli_breakfast": {
@@ -1006,16 +1006,16 @@ LH.addItems("de", {
  },
  "p_u_2ill_bring_drinks": {
   "t": "Ich bring die Getränke mit",
-  "tr": "אִיח בְּרִינְג דִּי גֶטְרֶנְקֶה מִיט",
+  "tr": "אִישׁ בְּרִינְג דִּי גֶטְרֶנְקֶה מִיט",
   "tip": "die Getränke = שתייה. mitbringen = להביא איתך."
  },
  "p_u_2ill_bring_dessert": {
   "t": "Ich bring den Nachtisch mit",
-  "tr": "אִיח בְּרִינְג דֶן נָאחְטִישׁ מִיט"
+  "tr": "אִישׁ בְּרִינְג דֶן נָאחְטִישׁ מִיט"
  },
  "p_u_2food_ready": {
   "t": "Essen ist fertig!",
-  "tr": "אֶסֶן אִיסְט פֶרְטִיג!",
+  "tr": "אֶסֶן אִיסְט פֶרְטִישׁ!",
   "tip": "fertig = מוכן. כך קוראים לכולם לשולחן."
  },
  "p_u_2come_eat": {
@@ -1028,7 +1028,7 @@ LH.addItems("de", {
  },
  "p_u_2sit_down_eat": {
   "t": "Setzt euch, wir essen",
-  "tr": "זֶצְט אוֹיח, וִיר אֶסֶן"
+  "tr": "זֶצְט אוֹישׁ, וִיר אֶסֶן"
  },
  "p_u_2help_set_table": {
   "t": "Hilf mir, den Tisch zu decken",
@@ -1057,16 +1057,16 @@ LH.addItems("de", {
  },
  "p_u_2bit_more_q": {
   "t": "Kann ich noch ein bisschen haben?",
-  "tr": "קַן אִיח נוֹח אַיין בִּיסְחֶן הָאבֶּן?"
+  "tr": "קַן אִישׁ נוֹח אַיין בִּיסְחֶן הָאבֶּן?"
  },
  "p_u_2taking_more": {
   "t": "Ich nehm mir noch was",
-  "tr": "אִיח נֶם מִיר נוֹח וַאס",
+  "tr": "אִישׁ נֶם מִיר נוֹח וַאס",
   "tip": "noch was = עוד משהו. אותו דבר לאישה."
  },
  "p_u_2taking_more_f": {
   "t": "Ich nehm mir noch was",
-  "tr": "אִיח נֶם מִיר נוֹח וַאס"
+  "tr": "אִישׁ נֶם מִיר נוֹח וַאס"
  },
  "p_u_2leftovers": {
   "t": "Es gibt noch Reste von gestern",
@@ -1088,24 +1088,24 @@ LH.addItems("de", {
  },
  "p_u_2nothing_to_eat": {
   "t": "Wir haben nichts zu essen da",
-  "tr": "וִיר הָאבֶּן נִיחְטְס צוּ אֶסֶן דָא"
+  "tr": "וִיר הָאבֶּן נִישְׁטְס צוּ אֶסֶן דָא"
  },
  "p_u_2i_cook_today": {
   "t": "Heute koche ich",
-  "tr": "הוֹיטֶה קוֹחֶה אִיח",
+  "tr": "הוֹיטֶה קוֹחֶה אִישׁ",
   "tip": "מילת זמן בהתחלה, אז הפועל לפני ich. אותו דבר לאישה."
  },
  "p_u_2i_cook_today_f": {
   "t": "Heute koche ich",
-  "tr": "הוֹיטֶה קוֹחֶה אִיח"
+  "tr": "הוֹיטֶה קוֹחֶה אִישׁ"
  },
  "p_u_2you_cook_well": {
   "t": "Du kochst echt gut",
-  "tr": "דוּ קוֹחְסְט אֶחְט גוּט"
+  "tr": "דוּ קוֹחְסְט אֶשְׁט גוּט"
  },
  "p_u_2you_cook_well_f": {
   "t": "Du kochst echt gut",
-  "tr": "דוּ קוֹחְסְט אֶחְט גוּט"
+  "tr": "דוּ קוֹחְסְט אֶשְׁט גוּט"
  },
  "p_u_2give_recipe": {
   "t": "Gib mir das Rezept",
@@ -1118,28 +1118,28 @@ LH.addItems("de", {
  },
  "p_u_2on_diet": {
   "t": "Ich mache gerade Diät",
-  "tr": "אִיח מַחֶה גֶרָאדֶה דִּיאֶט"
+  "tr": "אִישׁ מַחֶה גֶרָאדֶה דִּיאֶט"
  },
  "p_u_2no_sugar": {
   "t": "Ich esse keinen Zucker",
-  "tr": "אִיח אֶסֶה קַיינֶן צוּקֶר",
+  "tr": "אִישׁ אֶסֶה קַיינֶן צוּקֶר",
   "tip": "kein לפני שם עצם במקום nicht. z נשמע צ."
  },
  "p_u_2no_sugar_f": {
   "t": "Ich esse keinen Zucker",
-  "tr": "אִיח אֶסֶה קַיינֶן צוּקֶר"
+  "tr": "אִישׁ אֶסֶה קַיינֶן צוּקֶר"
  },
  "p_u_2no_carbs": {
   "t": "Ich esse keine Kohlenhydrate",
-  "tr": "אִיח אֶסֶה קַיינֶה קוֹלֶנְהִידְרָאטֶה"
+  "tr": "אִישׁ אֶסֶה קַיינֶה קוֹלֶנְהִידְרָאטֶה"
  },
  "p_u_2no_carbs_f": {
   "t": "Ich esse keine Kohlenhydrate",
-  "tr": "אִיח אֶסֶה קַיינֶה קוֹלֶנְהִידְרָאטֶה"
+  "tr": "אִישׁ אֶסֶה קַיינֶה קוֹלֶנְהִידְרָאטֶה"
  },
  "p_u_2want_healthy": {
   "t": "Ich hab Lust auf was Gesundes",
-  "tr": "אִיח הַבּ לוּסְט אָאוּף וַאס גֶזוּנְדֶס"
+  "tr": "אִישׁ הַבּ לוּסְט אָאוּף וַאס גֶזוּנְדֶס"
  },
  "p_u_2tasty_for_you": {
   "t": "Schmeckt's dir?",
@@ -1148,11 +1148,11 @@ LH.addItems("de", {
  },
  "p_u_2not_tasty_me": {
   "t": "Das schmeckt mir nicht",
-  "tr": "דַס שְׁמֶקְט מִיר נִיחְט"
+  "tr": "דַס שְׁמֶקְט מִיר נִישְׁט"
  },
  "p_u_2too_salty": {
   "t": "Das ist zu salzig",
-  "tr": "דַס אִיסְט צוּ זַלְצִיג"
+  "tr": "דַס אִיסְט צוּ זַלְצִישׁ"
  },
  "p_u_2bit_dry": {
   "t": "Das ist ein bisschen trocken",
@@ -1173,7 +1173,7 @@ LH.addItems("de", {
  },
  "p_u_2moms_food": {
   "t": "Nichts geht über Mamas Essen",
-  "tr": "נִיחְטְס גֵיט אִיבֶּר מַמָאס אֶסֶן",
+  "tr": "נִישְׁטְס גֵיט אִיבֶּר מַמָאס אֶסֶן",
   "tip": "Nichts geht über = אין כמו (מילולית: שום דבר לא עובר את)."
  },
  "p_u_2fav_food": {
@@ -1187,30 +1187,30 @@ LH.addItems("de", {
  },
  "p_u_2love_pizza": {
   "t": "Ich steh total auf Pizza",
-  "tr": "אִיח שְׁטֶה טוֹטָאל אָאוּף פִּיצָה",
+  "tr": "אִישׁ שְׁטֶה טוֹטָאל אָאוּף פִּיצָה",
   "tip": "auf etwas stehen = מת על משהו, סלנג. אותו דבר לאישה."
  },
  "p_u_2love_pizza_f": {
   "t": "Ich steh total auf Pizza",
-  "tr": "אִיח שְׁטֶה טוֹטָאל אָאוּף פִּיצָה"
+  "tr": "אִישׁ שְׁטֶה טוֹטָאל אָאוּף פִּיצָה"
  },
  "p_u_2not_crazy_about": {
   "t": "Ich steh nicht so drauf",
-  "tr": "אִיח שְׁטֶה נִיחְט זוֹ דְרָאוּף",
+  "tr": "אִישׁ שְׁטֶה נִישְׁט זוֹ דְרָאוּף",
   "tip": "nicht so = לא כל כך. אותו דבר לאישה."
  },
  "p_u_2not_crazy_about_f": {
   "t": "Ich steh nicht so drauf",
-  "tr": "אִיח שְׁטֶה נִיחְט זוֹ דְרָאוּף"
+  "tr": "אִישׁ שְׁטֶה נִישְׁט זוֹ דְרָאוּף"
  },
  "p_u_2want_ice_cream": {
   "t": "Ich hab Lust auf ein Eis",
-  "tr": "אִיח הַבּ לוּסְט אָאוּף אַיין אַייס",
+  "tr": "אִישׁ הַבּ לוּסְט אָאוּף אַיין אַייס",
   "tip": "das Eis = גלידה, וגם קרח."
  },
  "p_u_2which_flavor": {
   "t": "Welche Sorte?",
-  "tr": "וֶלְחֶה זוֹרְטֶה?",
+  "tr": "וֶלְשֶׁה זוֹרְטֶה?",
   "tip": "die Sorte = סוג, טעם (של גלידה)."
  },
  "p_u_2choc_or_vanilla": {
@@ -1220,7 +1220,7 @@ LH.addItems("de", {
  },
  "p_u_2cake_left": {
   "t": "Ist noch Kuchen übrig?",
-  "tr": "אִיסְט נוֹח קוּחֶן אִיבְּרִיג?",
+  "tr": "אִיסְט נוֹח קוּחֶן אִיבְּרִישׁ?",
   "tip": "der Kuchen = עוגה. übrig = נשאר."
  },
  "p_u_2snack_q": {
@@ -1243,7 +1243,7 @@ LH.addItems("de", {
  },
  "p_u_2which_restaurant": {
   "t": "In welches Restaurant gehen wir?",
-  "tr": "אִין וֶלְחֶס רֶסְטוֹרָאן גֶהֶן וִיר?"
+  "tr": "אִין וֶלְשֶׁס רֶסְטוֹרָאן גֶהֶן וִיר?"
  },
  "p_u_2book_restaurant": {
   "t": "Reservier uns einen Tisch",
@@ -1264,17 +1264,17 @@ LH.addItems("de", {
  },
  "p_u_2split_bill": {
   "t": "Teilen wir die Rechnung?",
-  "tr": "טַיילֶן וִיר דִּי רֶחְנוּנְג?",
+  "tr": "טַיילֶן וִיר דִּי רֶשְׁנוּנְג?",
   "tip": "die Rechnung = החשבון. המלצר שואל: zusammen oder getrennt?"
  },
  "p_u_2i_pay_this_time": {
   "t": "Diesmal zahle ich",
-  "tr": "דִּיסְמָאל צָאלֶה אִיח",
+  "tr": "דִּיסְמָאל צָאלֶה אִישׁ",
   "tip": "zahlen = לשלם. diesmal = הפעם. אותו דבר לאישה."
  },
  "p_u_2i_pay_this_time_f": {
   "t": "Diesmal zahle ich",
-  "tr": "דִּיסְמָאל צָאלֶה אִיח"
+  "tr": "דִּיסְמָאל צָאלֶה אִישׁ"
  },
  "p_u_2how_much_tip": {
   "t": "Wie viel Trinkgeld gibt man?",
@@ -1287,11 +1287,11 @@ LH.addItems("de", {
  },
  "p_u_2order_ready_q": {
   "t": "Ist die Bestellung fertig?",
-  "tr": "אִיסְט דִּי בֶּשְׁטֶלוּנְג פֶרְטִיג?"
+  "tr": "אִיסְט דִּי בֶּשְׁטֶלוּנְג פֶרְטִישׁ?"
  },
  "p_u_2delivery_late": {
   "t": "Die Lieferung verspätet sich",
-  "tr": "דִּי לִיפֶרוּנְג פֶרְשְׁפֶּטֶט זִיח",
+  "tr": "דִּי לִיפֶרוּנְג פֶרְשְׁפֶּטֶט זִישׁ",
   "tip": "die Lieferung = המשלוח."
  },
  "p_u_2courier_here": {
@@ -1310,31 +1310,31 @@ LH.addItems("de", {
  },
  "p_u_2meat_or_dairy": {
   "t": "Ist das mit Fleisch oder mit Milch?",
-  "tr": "אִיסְט דַס מִיט פְלַיישׁ אוֹדֶר מִיט מִילְח?",
+  "tr": "אִיסְט דַס מִיט פְלַיישׁ אוֹדֶר מִיט מִילְשׁ?",
   "tip": "בגרמנית אין מילה לבשרי וחלבי. שואלים: עם בשר או עם חלב?"
  },
  "p_u_2im_fleishig": {
   "t": "Ich hab gerade Fleisch gegessen",
-  "tr": "אִיח הַבּ גֶרָאדֶה פְלַיישׁ גֶגֶסֶן",
+  "tr": "אִישׁ הַבּ גֶרָאדֶה פְלַיישׁ גֶגֶסֶן",
   "tip": "אין מילה ל'בשרי'. אומרים: אכלתי עכשיו בשר."
  },
  "p_u_2fasting_today": {
   "t": "Ich faste heute",
-  "tr": "אִיח פַסְטֶה הוֹיטֶה",
+  "tr": "אִישׁ פַסְטֶה הוֹיטֶה",
   "tip": "fasten = לצום."
  },
  "p_u_2want_salty": {
   "t": "Ich hab Lust auf was Salziges",
-  "tr": "אִיח הַבּ לוּסְט אָאוּף וַאס זַלְצִיגֶס"
+  "tr": "אִישׁ הַבּ לוּסְט אָאוּף וַאס זַלְצִיגֶס"
  },
  "p_u_2want_hot": {
   "t": "Ich hab Lust auf was Warmes",
-  "tr": "אִיח הַבּ לוּסְט אָאוּף וַאס וַרְמֶס",
+  "tr": "אִישׁ הַבּ לוּסְט אָאוּף וַאס וַרְמֶס",
   "tip": "warm = חם (אוכל). heiß = רותח."
  },
  "p_u_2want_soup": {
   "t": "Ich hab Lust auf eine Suppe",
-  "tr": "אִיח הַבּ לוּסְט אָאוּף אַיינֶה זוּפֶּה"
+  "tr": "אִישׁ הַבּ לוּסְט אָאוּף אַיינֶה זוּפֶּה"
  },
  "p_u_2make_pasta": {
   "t": "Machen wir Nudeln?",
@@ -1343,7 +1343,7 @@ LH.addItems("de", {
  },
  "p_u_2ill_make_salad": {
   "t": "Ich mach den Salat",
-  "tr": "אִיח מַח דֶן זַלָאט"
+  "tr": "אִישׁ מַח דֶן זַלָאט"
  },
  "p_u_2cut_veggies": {
   "t": "Schneid das Gemüse",
@@ -1361,25 +1361,25 @@ LH.addItems("de", {
  },
  "p_u_2ill_wash": {
   "t": "Ich spül ab",
-  "tr": "אִיח שְׁפִּיל אַבּ"
+  "tr": "אִישׁ שְׁפִּיל אַבּ"
  },
  "p_u_2hungry_again": {
   "t": "Ich hab schon wieder Hunger",
-  "tr": "אִיח הַבּ שׁוֹן וִידֶר הוּנְגֶר",
+  "tr": "אִישׁ הַבּ שׁוֹן וִידֶר הוּנְגֶר",
   "tip": "schon wieder = שוב פעם. אותו דבר לאישה."
  },
  "p_u_2hungry_again_f": {
   "t": "Ich hab schon wieder Hunger",
-  "tr": "אִיח הַבּ שׁוֹן וִידֶר הוּנְגֶר"
+  "tr": "אִישׁ הַבּ שׁוֹן וִידֶר הוּנְגֶר"
  },
  "p_u_2already_ate": {
   "t": "Ich hab schon gegessen",
-  "tr": "אִיח הַבּ שׁוֹן גֶגֶסֶן",
+  "tr": "אִישׁ הַבּ שׁוֹן גֶגֶסֶן",
   "tip": "schon = כבר. gegessen = הצורה של essen בעבר."
  },
  "p_u_2didnt_eat_all_day": {
   "t": "Ich hab den ganzen Tag nichts gegessen",
-  "tr": "אִיח הַבּ דֶן גַנְצֶן טָאג נִיחְטְס גֶגֶסֶן"
+  "tr": "אִישׁ הַבּ דֶן גַנְצֶן טָאג נִישְׁטְס גֶגֶסֶן"
  },
  "p_u_2eat_out": {
   "t": "Lass uns auswärts essen",
@@ -1401,12 +1401,12 @@ LH.addItems("de", {
  },
  "p_u_2cant_decide": {
   "t": "Ich weiß nicht, was ich bestellen soll",
-  "tr": "אִיח וַייס נִיחְט, וַאס אִיח בֶּשְׁטֶלֶן זוֹל",
+  "tr": "אִישׁ וַייס נִישְׁט, וַאס אִישׁ בֶּשְׁטֶלֶן זוֹל",
   "tip": "אחרי was הפועל soll הולך לסוף. אותו דבר לאישה."
  },
  "p_u_2cant_decide_f": {
   "t": "Ich weiß nicht, was ich bestellen soll",
-  "tr": "אִיח וַייס נִיחְט, וַאס אִיח בֶּשְׁטֶלֶן זוֹל"
+  "tr": "אִישׁ וַייס נִישְׁט, וַאס אִישׁ בֶּשְׁטֶלֶן זוֹל"
  },
  "p_u_2decided_what": {
   "t": "Weißt du schon, was du nimmst?",
@@ -1419,12 +1419,12 @@ LH.addItems("de", {
  },
  "p_u_2love_spicy": {
   "t": "Ich mag es scharf",
-  "tr": "אִיח מָאג אֶס שַׁרְף",
+  "tr": "אִישׁ מָאג אֶס שַׁרְף",
   "tip": "mögen = לאהוב (אוכל, דברים). אותו דבר לאישה."
  },
  "p_u_2love_spicy_f": {
   "t": "Ich mag es scharf",
-  "tr": "אִיח מָאג אֶס שַׁרְף"
+  "tr": "אִישׁ מָאג אֶס שַׁרְף"
  },
  "p_u_2popcorn_q": {
   "t": "Machen wir Popcorn?",
@@ -1432,12 +1432,12 @@ LH.addItems("de", {
  },
  "p_u_2sweet_addict": {
   "t": "Ich bin süchtig nach Süßem",
-  "tr": "אִיח בִּין זִיחְטִיג נָאח זִיסֶם",
+  "tr": "אִישׁ בִּין זִישְׁטִישׁ נָאח זִיסֶם",
   "tip": "süchtig = מכור. אותו דבר לגבר ולאישה."
  },
  "p_u_2sweet_addict_f": {
   "t": "Ich bin süchtig nach Süßem",
-  "tr": "אִיח בִּין זִיחְטִיג נָאח זִיסֶם"
+  "tr": "אִישׁ בִּין זִישְׁטִישׁ נָאח זִיסֶם"
  },
  "p_u_2eat_slow": {
   "t": "Iss langsam",
@@ -1459,15 +1459,15 @@ LH.addItems("de", {
  },
  "p_u_2dont_eat_that": {
   "t": "Iss das nicht",
-  "tr": "אִיס דַס נִיחְט"
+  "tr": "אִיס דַס נִישְׁט"
  },
  "p_u_2dont_eat_that_f": {
   "t": "Iss das nicht",
-  "tr": "אִיס דַס נִיחְט"
+  "tr": "אִיס דַס נִישְׁט"
  },
  "p_u_2pay_bit": {
   "t": "Kann ich mit PayPal zahlen?",
-  "tr": "קַן אִיח מִיט פֵּייפֵּל צָאלֶן?",
+  "tr": "קַן אִישׁ מִיט פֵּייפֵּל צָאלֶן?",
   "tip": "ה'ביט' של גרמניה: PayPal. zahlen = לשלם."
  },
  "p_u_2any_discount": {
@@ -1486,7 +1486,7 @@ LH.addItems("de", {
  },
  "p_u_2really_cheap": {
   "t": "Das ist echt billig",
-  "tr": "דַס אִיסְט אֶחְט בִּילִיג",
+  "tr": "דַס אִיסְט אֶשְׁט בִּילִישׁ",
   "tip": "billig = זול. גם: günstig, בלי צליל של 'זול ולא איכותי'."
  },
  "p_u_2good_price": {
@@ -1495,7 +1495,7 @@ LH.addItems("de", {
  },
  "p_u_2got_ripped": {
   "t": "Die haben mich abgezockt",
-  "tr": "דִּי הָאבֶּן מִיח אַבְּגֶצוֹקְט",
+  "tr": "דִּי הָאבֶּן מִישׁ אַבְּגֶצוֹקְט",
   "tip": "abzocken = לעקוץ, סלנג."
  },
  "p_u_2last_price": {
@@ -1528,12 +1528,12 @@ LH.addItems("de", {
  },
  "p_u_2exchange_slip": {
   "t": "Kann ich einen Umtauschbeleg bekommen?",
-  "tr": "קַן אִיח אַיינֶן אוּמְטָאוּשְׁבֶּלֶג בֶּקוֹמֶן?",
+  "tr": "קַן אִישׁ אַיינֶן אוּמְטָאוּשְׁבֶּלֶג בֶּקוֹמֶן?",
   "tip": "bekommen = לקבל, לא 'להפוך ל'. der Umtausch = החלפה."
  },
  "p_u_2money_back": {
   "t": "Kann ich mein Geld zurückbekommen?",
-  "tr": "קַן אִיח מַיין גֶלְד צוּרִיקְבֶּקוֹמֶן?"
+  "tr": "קַן אִישׁ מַיין גֶלְד צוּרִיקְבֶּקוֹמֶן?"
  },
  "p_u_2only_credit": {
   "t": "Nur als Gutschein?",
@@ -1556,7 +1556,7 @@ LH.addItems("de", {
  },
  "p_u_2card_declined": {
   "t": "Die Karte geht nicht durch",
-  "tr": "דִּי קַרְטֶה גֵיט נִיחְט דּוּרְח"
+  "tr": "דִּי קַרְטֶה גֵיט נִישְׁט דּוּרְשׁ"
  },
  "p_u_2swipe_again": {
   "t": "Versuch es nochmal",
@@ -1569,7 +1569,7 @@ LH.addItems("de", {
  },
  "p_u_2paybox_you": {
   "t": "Ich schick dir das Geld per PayPal",
-  "tr": "אִיח שִׁיק דִּיר דַס גֶלְד פֶּר פֵּייפֵּל"
+  "tr": "אִישׁ שִׁיק דִּיר דַס גֶלְד פֶּר פֵּייפֵּל"
  },
  "p_u_2send_bit": {
   "t": "Schick's mir per PayPal",
@@ -1582,21 +1582,21 @@ LH.addItems("de", {
  },
  "p_u_2how_much_owe": {
   "t": "Wie viel schulde ich dir?",
-  "tr": "וִי פִיל שׁוּלְדֶה אִיח דִּיר?",
+  "tr": "וִי פִיל שׁוּלְדֶה אִישׁ דִּיר?",
   "tip": "schulden = להיות חייב. לא משתנה לאישה."
  },
  "p_u_2how_much_owe_f": {
   "t": "Wie viel schulde ich dir?",
-  "tr": "וִי פִיל שׁוּלְדֶה אִיח דִּיר?"
+  "tr": "וִי פִיל שׁוּלְדֶה אִישׁ דִּיר?"
  },
  "p_u_2you_owe_fifty": {
   "t": "Du schuldest mir fünfzig Euro",
-  "tr": "דוּ שׁוּלְדֶסְט מִיר פִינְפְצִיח אוֹירוֹ",
+  "tr": "דוּ שׁוּלְדֶסְט מִיר פִינְפְצִישׁ אוֹירוֹ",
   "tip": "Euro נשמע אוֹירוֹ."
  },
  "p_u_2you_owe_fifty_f": {
   "t": "Du schuldest mir fünfzig Euro",
-  "tr": "דוּ שׁוּלְדֶסְט מִיר פִינְפְצִיח אוֹירוֹ"
+  "tr": "דוּ שׁוּלְדֶסְט מִיר פִינְפְצִישׁ אוֹירוֹ"
  },
  "p_u_2split_it": {
   "t": "Wir teilen uns das",
@@ -1605,16 +1605,16 @@ LH.addItems("de", {
  },
  "p_u_2each_own": {
   "t": "Jeder zahlt für sich",
-  "tr": "יֶדֶר צָאלְט פִיר זִיח",
+  "tr": "יֶדֶר צָאלְט פִיר זִישׁ",
   "tip": "במסעדה בגרמניה נפוץ מאוד. אומרים למלצר: getrennt."
  },
  "p_u_2going_super": {
   "t": "Ich geh zum Supermarkt",
-  "tr": "אִיח גֵה צוּם זוּפֶּרְמַרְקְט"
+  "tr": "אִישׁ גֵה צוּם זוּפֶּרְמַרְקְט"
  },
  "p_u_2going_super_f": {
   "t": "Ich geh zum Supermarkt",
-  "tr": "אִיח גֵה צוּם זוּפֶּרְמַרְקְט"
+  "tr": "אִישׁ גֵה צוּם זוּפֶּרְמַרְקְט"
  },
  "p_u_2need_from_super": {
   "t": "Brauchst du was vom Supermarkt?",
@@ -1635,12 +1635,12 @@ LH.addItems("de", {
  },
  "p_u_2buy_milk": {
   "t": "Kauf unterwegs Milch",
-  "tr": "קָאוּף אוּנְטֶרְוֶגְס מִילְח",
+  "tr": "קָאוּף אוּנְטֶרְוֶגְס מִילְשׁ",
   "tip": "kaufen = לקנות. unterwegs = בדרך."
  },
  "p_u_2buy_milk_f": {
   "t": "Kauf unterwegs Milch",
-  "tr": "קָאוּף אוּנְטֶרְוֶגְס מִילְח"
+  "tr": "קָאוּף אוּנְטֶרְוֶגְס מִילְשׁ"
  },
  "p_u_2bread_out": {
   "t": "Das Brot ist alle",
@@ -1662,7 +1662,7 @@ LH.addItems("de", {
  },
  "p_u_2spent_too_much": {
   "t": "Ich hab zu viel ausgegeben",
-  "tr": "אִיח הַבּ צוּ פִיל אָאוּסְגֶגֶבֶּן"
+  "tr": "אִישׁ הַבּ צוּ פִיל אָאוּסְגֶגֶבֶּן"
  },
  "p_u_2worth_every": {
   "t": "Jeden Cent wert",
@@ -1676,7 +1676,7 @@ LH.addItems("de", {
  },
  "p_u_2ordered_ali": {
   "t": "Ich hab bei AliExpress bestellt",
-  "tr": "אִיח הַבּ בַּיי אָלִיאֶקְסְפְּרֶס בֶּשְׁטֶלְט"
+  "tr": "אִישׁ הַבּ בַּיי אָלִיאֶקְסְפְּרֶס בֶּשְׁטֶלְט"
  },
  "p_u_2package_customs": {
   "t": "Das Paket hängt beim Zoll fest",
@@ -1707,7 +1707,7 @@ LH.addItems("de", {
  },
  "p_u_2your_size": {
   "t": "Welche Größe hast du?",
-  "tr": "וֶלְחֶה גְרֶסֶה הַסְט דוּ?"
+  "tr": "וֶלְשֶׁה גְרֶסֶה הַסְט דוּ?"
  },
  "p_u_2fits_great": {
   "t": "Das steht dir super",
@@ -1729,7 +1729,7 @@ LH.addItems("de", {
  },
  "p_u_2not_my_style": {
   "t": "Das ist nicht mein Stil",
-  "tr": "דַס אִיסְט נִיחְט מַיין שְׁטִיל"
+  "tr": "דַס אִיסְט נִישְׁט מַיין שְׁטִיל"
  },
  "p_u_2in_blue": {
   "t": "Haben Sie das auch in Blau?",
@@ -1738,7 +1738,7 @@ LH.addItems("de", {
  },
  "p_u_2bit_long": {
   "t": "Ist das nicht ein bisschen lang?",
-  "tr": "אִיסְט דַס נִיחְט אַיין בִּיסְחֶן לַנְג?"
+  "tr": "אִיסְט דַס נִישְׁט אַיין בִּיסְחֶן לַנְג?"
  },
  "p_u_2tight_on_me": {
   "t": "Das ist mir zu eng",
@@ -1752,12 +1752,12 @@ LH.addItems("de", {
  },
  "p_u_2ill_try_on": {
   "t": "Ich probier das mal an",
-  "tr": "אִיח פְּרוֹבִּיר דַס מַל אַן",
+  "tr": "אִישׁ פְּרוֹבִּיר דַס מַל אַן",
   "tip": "anprobieren = למדוד בגד."
  },
  "p_u_2take_both": {
   "t": "Ich nehme beide",
-  "tr": "אִיח נֶמֶה בַּיידֶה"
+  "tr": "אִישׁ נֶמֶה בַּיידֶה"
  },
  "p_u_2give_two": {
   "t": "Gib mir zwei",
@@ -1779,7 +1779,7 @@ LH.addItems("de", {
  },
  "p_u_2no_bag_needed": {
   "t": "Ich brauche keine Tüte",
-  "tr": "אִיח בְּרָאוּחֶה קַיינֶה טִיטֶה"
+  "tr": "אִישׁ בְּרָאוּחֶה קַיינֶה טִיטֶה"
  },
  "p_u_2bag_paid": {
   "t": "Kostet die Tüte was?",
@@ -1810,21 +1810,21 @@ LH.addItems("de", {
  },
  "p_u_2im_club_member": {
   "t": "Ich bin Mitglied im Kundenclub",
-  "tr": "אִיח בִּין מִיטְגְלִיד אִים קוּנְדֶנְקְלוּבּ",
+  "tr": "אִישׁ בִּין מִיטְגְלִיד אִים קוּנְדֶנְקְלוּבּ",
   "tip": "das Mitglied = חבר, אותה מילה לגבר ולאישה."
  },
  "p_u_2im_club_member_f": {
   "t": "Ich bin Mitglied im Kundenclub",
-  "tr": "אִיח בִּין מִיטְגְלִיד אִים קוּנְדֶנְקְלוּבּ"
+  "tr": "אִישׁ בִּין מִיטְגְלִיד אִים קוּנְדֶנְקְלוּבּ"
  },
  "p_u_2points_redeem": {
   "t": "Ich hab Punkte zum Einlösen",
-  "tr": "אִיח הַבּ פּוּנְקְטֶה צוּם אַיינְלֶזֶן",
+  "tr": "אִישׁ הַבּ פּוּנְקְטֶה צוּם אַיינְלֶזֶן",
   "tip": "einlösen = לממש."
  },
  "p_u_2have_coupon": {
   "t": "Ich hab einen Gutschein",
-  "tr": "אִיח הַבּ אַיינֶן גוּטְשַׁיין"
+  "tr": "אִישׁ הַבּ אַיינֶן גוּטְשַׁיין"
  },
  "p_u_2promo_code": {
   "t": "Gibt es einen Rabattcode?",
@@ -1832,7 +1832,7 @@ LH.addItems("de", {
  },
  "p_u_2wait_black_friday": {
   "t": "Ich warte auf den Black Friday",
-  "tr": "אִיח וַרְטֶה אָאוּף דֶן בְּלֶק פְרַיידֵי",
+  "tr": "אִישׁ וַרְטֶה אָאוּף דֶן בְּלֶק פְרַיידֵי",
   "tip": "warten auf = לחכות ל..."
  },
  "p_u_2return_until": {
@@ -1851,7 +1851,7 @@ LH.addItems("de", {
  },
  "p_u_2saw_cheaper": {
   "t": "Ich hab das billiger gesehen",
-  "tr": "אִיח הַבּ דַס בִּילִיגֶר גֶזֶהֶן"
+  "tr": "אִישׁ הַבּ דַס בִּילִיגֶר גֶזֶהֶן"
  },
  "p_u_2cheaper_online": {
   "t": "Online ist das billiger",
@@ -1859,16 +1859,16 @@ LH.addItems("de", {
  },
  "p_u_2check_other_places": {
   "t": "Ich schau mich noch woanders um",
-  "tr": "אִיח שָׁאוּ מִיח נוֹח ווֹאַנְדֶרְס אוּם",
+  "tr": "אִישׁ שָׁאוּ מִישׁ נוֹח ווֹאַנְדֶרְס אוּם",
   "tip": "sich umschauen = להסתכל מסביב. woanders = במקום אחר."
  },
  "p_u_2come_back_later": {
   "t": "Ich komme später wieder",
-  "tr": "אִיח קוֹמֶה שְׁפֶּטֶר וִידֶר"
+  "tr": "אִישׁ קוֹמֶה שְׁפֶּטֶר וִידֶר"
  },
  "p_u_2closing_soon": {
   "t": "Machen Sie gleich zu?",
-  "tr": "מַחֶן זִי גְלַייח צוּ?",
+  "tr": "מַחֶן זִי גְלַיישׁ צוּ?",
   "tip": "zumachen = לסגור, בדיבור. gleich = עוד מעט."
  },
  "p_u_2open_friday": {
@@ -1893,11 +1893,11 @@ LH.addItems("de", {
  },
  "p_u_2my_turn_now": {
   "t": "Jetzt bin ich dran",
-  "tr": "יֶצְט בִּין אִיח דְרַן"
+  "tr": "יֶצְט בִּין אִישׁ דְרַן"
  },
  "p_u_2i_was_before": {
   "t": "Entschuldigung, ich war vor Ihnen dran",
-  "tr": "אֶנְטְשׁוּלְדִיגוּנְג, אִיח וָאר פוֹר אִינֶן דְרַן",
+  "tr": "אֶנְטְשׁוּלְדִיגוּנְג, אִישׁ וָאר פוֹר אִינֶן דְרַן",
   "tip": "Ihnen = לך, בנימוס לאדם זר."
  },
  "p_u_2going_market": {
@@ -1946,7 +1946,7 @@ LH.addItems("de", {
  },
  "p_u_2enough_thanks": {
   "t": "Das reicht, danke",
-  "tr": "דַס רַייחְט, דַּנְקֶה",
+  "tr": "דַס רַיישְׁט, דַּנְקֶה",
   "tip": "reichen = להספיק."
  },
  "p_u_2anything_else": {
@@ -1961,17 +1961,17 @@ LH.addItems("de", {
  },
  "p_u_2change_wrong": {
   "t": "Das Wechselgeld stimmt nicht",
-  "tr": "דַס וֶקְסֶלְגֶלְד שְׁטִימְט נִיחְט",
+  "tr": "דַס וֶקְסֶלְגֶלְד שְׁטִימְט נִישְׁט",
   "tip": "das Wechselgeld = העודף. stimmen = להיות נכון."
  },
  "p_u_2invoice_q": {
   "t": "Kann ich eine Quittung haben?",
-  "tr": "קַן אִיח אַיינֶה קְוִיטוּנְג הָאבֶּן?",
+  "tr": "קַן אִישׁ אַיינֶה קְוִיטוּנְג הָאבֶּן?",
   "tip": "die Quittung = קבלה. חשבונית לעסק: die Rechnung."
  },
  "p_u_2bought_new_phone": {
   "t": "Ich hab mir ein neues Handy gekauft",
-  "tr": "אִיח הַבּ מִיר אַיין נוֹיֶס הֶנְדִי גֶקָאוּפְט",
+  "tr": "אִישׁ הַבּ מִיר אַיין נוֹיֶס הֶנְדִי גֶקָאוּפְט",
   "tip": "das Handy = הטלפון הנייד. רק בגרמנית קוראים לו כך."
  },
  "p_u_2how_much_paid": {
@@ -1980,31 +1980,31 @@ LH.addItems("de", {
  },
  "p_u_2got_free": {
   "t": "Das hab ich umsonst bekommen",
-  "tr": "דַס הַבּ אִיח אוּמְזוֹנְסְט בֶּקוֹמֶן",
+  "tr": "דַס הַבּ אִישׁ אוּמְזוֹנְסְט בֶּקוֹמֶן",
   "tip": "umsonst = בחינם, וגם: לשווא."
  },
  "p_u_2bought_yad2": {
   "t": "Ich hab's auf Kleinanzeigen gekauft",
-  "tr": "אִיח הַבְּס אָאוּף קְלַיינְאַנְצַייגֶן גֶקָאוּפְט",
+  "tr": "אִישׁ הַבְּס אָאוּף קְלַיינְאַנְצַייגֶן גֶקָאוּפְט",
   "tip": "Kleinanzeigen = היד 2 של גרמניה."
  },
  "p_u_2selling_this": {
   "t": "Ich verkaufe das",
-  "tr": "אִיח פֶרְקָאוּפֶה דַס",
+  "tr": "אִישׁ פֶרְקָאוּפֶה דַס",
   "tip": "verkaufen = למכור, kaufen = לקנות. אותו דבר לאישה."
  },
  "p_u_2selling_this_f": {
   "t": "Ich verkaufe das",
-  "tr": "אִיח פֶרְקָאוּפֶה דַס"
+  "tr": "אִישׁ פֶרְקָאוּפֶה דַס"
  },
  "p_u_2no_money": {
   "t": "Ich bin pleite",
-  "tr": "אִיח בִּין פְּלַייטֶה",
+  "tr": "אִישׁ בִּין פְּלַייטֶה",
   "tip": "pleite = מרושש, בלי גרוש."
  },
  "p_u_2in_minus": {
   "t": "Ich bin im Minus",
-  "tr": "אִיח בִּין אִים מִינוּס",
+  "tr": "אִישׁ בִּין אִים מִינוּס",
   "tip": "בדיוק כמו בעברית."
  },
  "p_u_2salary_in": {
@@ -2014,21 +2014,21 @@ LH.addItems("de", {
  },
  "p_u_2deserve_treat": {
   "t": "Ich gönn mir was",
-  "tr": "אִיח גֶן מִיר וַאס",
+  "tr": "אִישׁ גֶן מִיר וַאס",
   "tip": "sich etwas gönnen = לפנק את עצמך. ביטוי גרמני אהוב."
  },
  "p_u_2bought_no_think": {
   "t": "Ich hab einfach gekauft, ohne nachzudenken",
-  "tr": "אִיח הַבּ אַיינְפַאח גֶקָאוּפְט, אוֹנֶה נָאחְצוּדֶנְקֶן"
+  "tr": "אִישׁ הַבּ אַיינְפַאח גֶקָאוּפְט, אוֹנֶה נָאחְצוּדֶנְקֶן"
  },
  "p_u_2need_new_shoes": {
   "t": "Ich brauche neue Schuhe",
-  "tr": "אִיח בְּרָאוּחֶה נוֹיֶה שׁוּהֶה",
+  "tr": "אִישׁ בְּרָאוּחֶה נוֹיֶה שׁוּהֶה",
   "tip": "der Schuh = נעל, ברבים Schuhe. אותו דבר לאישה."
  },
  "p_u_2need_new_shoes_f": {
   "t": "Ich brauche neue Schuhe",
-  "tr": "אִיח בְּרָאוּחֶה נוֹיֶה שׁוּהֶה"
+  "tr": "אִישׁ בְּרָאוּחֶה נוֹיֶה שׁוּהֶה"
  },
  "p_u_2pop_to_mall": {
   "t": "Lass uns kurz ins Einkaufszentrum gehen",
@@ -2055,11 +2055,11 @@ LH.addItems("de", {
  },
  "p_u_2where_pay": {
   "t": "Wo kann ich bezahlen?",
-  "tr": "ווֹ קַן אִיח בֶּצָאלֶן?"
+  "tr": "ווֹ קַן אִישׁ בֶּצָאלֶן?"
  },
  "p_u_2self_checkout": {
   "t": "Ich zahle an der Selbstbedienungskasse",
-  "tr": "אִיח צָאלֶה אַן דֶר זֶלְבְּסְטְבֶּדִינוּנְגְסְקַסֶּה",
+  "tr": "אִישׁ צָאלֶה אַן דֶר זֶלְבְּסְטְבֶּדִינוּנְגְסְקַסֶּה",
   "tip": "מילה גרמנית ארוכה קלאסית: קופה בשירות עצמי."
  },
  "p_u_2enter_code": {
@@ -2110,7 +2110,7 @@ LH.addItems("de", {
  },
  "p_u_2order_not_yet": {
   "t": "Die Bestellung ist noch nicht da",
-  "tr": "דִּי בֶּשְׁטֶלוּנְג אִיסְט נוֹח נִיחְט דָא"
+  "tr": "דִּי בֶּשְׁטֶלוּנְג אִיסְט נוֹח נִישְׁט דָא"
  },
  "p_u_2they_ran_out": {
   "t": "Es ist ausverkauft",
@@ -2119,7 +2119,7 @@ LH.addItems("de", {
  },
  "p_u_2worth_buy_again": {
   "t": "Das lohnt sich, nochmal zu kaufen",
-  "tr": "דַס לוֹנְט זִיח, נוֹחְמָאל צוּ קָאוּפֶן",
+  "tr": "דַס לוֹנְט זִישׁ, נוֹחְמָאל צוּ קָאוּפֶן",
   "tip": "sich lohnen = להשתלם, להיות שווה."
  },
  "p_u_2price_dropped": {
@@ -2159,16 +2159,16 @@ LH.addItems("de", {
  },
  "p_u_2owe_you_one": {
   "t": "Ich schulde dir was",
-  "tr": "אִיח שׁוּלְדֶה דִּיר וַאס",
+  "tr": "אִישׁ שׁוּלְדֶה דִּיר וַאס",
   "tip": "מילולית: אני חייב לך משהו. אותו דבר לאישה."
  },
  "p_u_2owe_you_one_f": {
   "t": "Ich schulde dir was",
-  "tr": "אִיח שׁוּלְדֶה דִּיר וַאס"
+  "tr": "אִישׁ שׁוּלְדֶה דִּיר וַאס"
  },
  "p_u_2thanks_really": {
   "t": "Danke, wirklich",
-  "tr": "דַּנְקֶה, וִירְקְלִיח"
+  "tr": "דַּנְקֶה, וִירְקְלִישׁ"
  },
  "p_u_2really_thanks": {
   "t": "Tausend Dank",
@@ -2177,7 +2177,7 @@ LH.addItems("de", {
  },
  "p_u_2you_saved_me": {
   "t": "Du hast mich gerettet",
-  "tr": "דוּ הַסְט מִיח גֶרֶטֶט",
+  "tr": "דוּ הַסְט מִישׁ גֶרֶטֶט",
   "tip": "retten = להציל."
  },
  "p_u_2youre_angel": {
@@ -2224,7 +2224,7 @@ LH.addItems("de", {
  },
  "p_u_2no_need_really": {
   "t": "Das ist echt nicht nötig",
-  "tr": "דַס אִיסְט אֶחְט נִיחְט נֶטִיג",
+  "tr": "דַס אִיסְט אֶשְׁט נִישְׁט נֶטִישׁ",
   "tip": "nötig = נחוץ."
  },
  "p_u_2dont_bother": {
@@ -2238,39 +2238,39 @@ LH.addItems("de", {
  },
  "p_u_2shouldnt_have": {
   "t": "Das wär doch nicht nötig gewesen",
-  "tr": "דַס וֶר דוֹח נִיחְט נֶטִיג גֶוֶזֶן",
+  "tr": "דַס וֶר דוֹח נִישְׁט נֶטִישׁ גֶוֶזֶן",
   "tip": "המשפט הקבוע כשמקבלים מתנה. אותו דבר לאישה."
  },
  "p_u_2shouldnt_have_f": {
   "t": "Das wär doch nicht nötig gewesen",
-  "tr": "דַס וֶר דוֹח נִיחְט נֶטִיג גֶוֶזֶן",
+  "tr": "דַס וֶר דוֹח נִישְׁט נֶטִישׁ גֶוֶזֶן",
   "tip": "אותו משפט בדיוק גם כשמדברים אל אישה."
  },
  "p_u_2pity_trouble": {
   "t": "Das ist die Mühe nicht wert",
-  "tr": "דַס אִיסְט דִּי מִיהֶה נִיחְט וֶרְט",
+  "tr": "דַס אִיסְט דִּי מִיהֶה נִישְׁט וֶרְט",
   "tip": "die Mühe = הטרחה. wert = שווה."
  },
  "p_u_2sorry_was_late": {
   "t": "Entschuldigung, dass ich zu spät bin",
-  "tr": "אֶנְטְשׁוּלְדִּיגוּנְג, דַס אִיח צוּ שְׁפֶּט בִּין"
+  "tr": "אֶנְטְשׁוּלְדִּיגוּנְג, דַס אִישׁ צוּ שְׁפֶּט בִּין"
  },
  "p_u_2sorry_no_answer": {
   "t": "Sorry, dass ich nicht geantwortet hab",
-  "tr": "סוֹרִי, דַס אִיח נִיחְט גֶאַנְטְווֹרְטֶט הַבּ"
+  "tr": "סוֹרִי, דַס אִישׁ נִישְׁט גֶאַנְטְווֹרְטֶט הַבּ"
  },
  "p_u_2sorry_no_callback": {
   "t": "Sorry, dass ich mich nicht gemeldet hab",
-  "tr": "סוֹרִי, דַס אִיח מִיח נִיחְט גֶמֶלְדֶט הַבּ",
+  "tr": "סוֹרִי, דַס אִישׁ מִישׁ נִישְׁט גֶמֶלְדֶט הַבּ",
   "tip": "sich melden = לחזור אל מישהו. אותו משפט גם כלפי אישה."
  },
  "p_u_2sorry_no_callback_f": {
   "t": "Sorry, dass ich mich nicht gemeldet hab",
-  "tr": "סוֹרִי, דַס אִיח מִיח נִיחְט גֶמֶלְדֶט הַבּ"
+  "tr": "סוֹרִי, דַס אִישׁ מִישׁ נִישְׁט גֶמֶלְדֶט הַבּ"
  },
  "p_u_2sorry_forgot": {
   "t": "Sorry, das hab ich total vergessen",
-  "tr": "סוֹרִי, דַס הַבּ אִיח טוֹטָאל פֶרְגֶסֶן",
+  "tr": "סוֹרִי, דַס הַבּ אִישׁ טוֹטָאל פֶרְגֶסֶן",
   "tip": "vergessen = לשכוח. אותו דבר לגבר ולאישה."
  },
  "p_u_2sorry_my_mistake": {
@@ -2283,24 +2283,24 @@ LH.addItems("de", {
  },
  "p_u_2sorry_cutting": {
   "t": "Sorry, dass ich dich unterbreche",
-  "tr": "סוֹרִי, דַס אִיח דִּיח אוּנְטֶרְבְּרֶחֶה"
+  "tr": "סוֹרִי, דַס אִישׁ דִּישׁ אוּנְטֶרְבְּרֶשֶׁה"
  },
  "p_u_2sorry_cutting_f": {
   "t": "Sorry, dass ich dich unterbreche",
-  "tr": "סוֹרִי, דַס אִיח דִּיח אוּנְטֶרְבְּרֶחֶה"
+  "tr": "סוֹרִי, דַס אִישׁ דִּישׁ אוּנְטֶרְבְּרֶשֶׁה"
  },
  "p_u_2excuse_question": {
   "t": "Entschuldigung, darf ich was fragen?",
-  "tr": "אֶנְטְשׁוּלְדִּיגוּנְג, דַרְף אִיח וַס פְרָאגֶן?"
+  "tr": "אֶנְטְשׁוּלְדִּיגוּנְג, דַרְף אִישׁ וַס פְרָאגֶן?"
  },
  "p_u_2one_sec_coming": {
   "t": "Eine Sekunde, ich komme!",
-  "tr": "אַיינֶה זֶקוּנְדֶה, אִיח קוֹמֶה!",
+  "tr": "אַיינֶה זֶקוּנְדֶה, אִישׁ קוֹמֶה!",
   "tip": "die Sekunde = שנייה. ich komme = אני בא, וגם אני באה."
  },
  "p_u_2one_sec_coming_f": {
   "t": "Eine Sekunde, ich komme!",
-  "tr": "אַיינֶה זֶקוּנְדֶה, אִיח קוֹמֶה!"
+  "tr": "אַיינֶה זֶקוּנְדֶה, אִישׁ קוֹמֶה!"
  },
  "p_u_2if_not_hard": {
   "t": "Wenn's dir keine Umstände macht",
@@ -2309,27 +2309,27 @@ LH.addItems("de", {
  },
  "p_u_2if_possible": {
   "t": "Wenn möglich",
-  "tr": "וֶן מֶגְלִיח"
+  "tr": "וֶן מֶגְלִישׁ"
  },
  "p_u_2if_dont_mind": {
   "t": "Wenn es dir nichts ausmacht",
-  "tr": "וֶן אֶס דִּיר נִיחְטְס אָאוּסְמַאכְט"
+  "tr": "וֶן אֶס דִּיר נִישְׁטְס אָאוּסְמַאכְט"
  },
  "p_u_2mind_window": {
   "t": "Stört es dich, wenn ich das Fenster aufmache?",
-  "tr": "שְׁטֶרְט אֶס דִּיח, וֶן אִיח דַס פֶנְסְטֶר אָאוּפְמַאחֶה?"
+  "tr": "שְׁטֶרְט אֶס דִּישׁ, וֶן אִישׁ דַס פֶנְסְטֶר אָאוּפְמַאחֶה?"
  },
  "p_u_2mind_window_f": {
   "t": "Stört es dich, wenn ich das Fenster aufmache?",
-  "tr": "שְׁטֶרְט אֶס דִּיח, וֶן אִיח דַס פֶנְסְטֶר אָאוּפְמַאחֶה?"
+  "tr": "שְׁטֶרְט אֶס דִּישׁ, וֶן אִישׁ דַס פֶנְסְטֶר אָאוּפְמַאחֶה?"
  },
  "p_u_2can_join": {
   "t": "Darf ich mitmachen?",
-  "tr": "דַרְף אִיח מִיטְמַאחֶן?"
+  "tr": "דַרְף אִישׁ מִיטְמַאחֶן?"
  },
  "p_u_2can_take": {
   "t": "Darf ich das nehmen?",
-  "tr": "דַרְף אִיח דַס נֶמֶן?"
+  "tr": "דַרְף אִישׁ דַס נֶמֶן?"
  },
  "p_u_2borrow_pen": {
   "t": "Kannst du mir einen Stift leihen?",
@@ -2337,7 +2337,7 @@ LH.addItems("de", {
  },
  "p_u_2charger_lend": {
   "t": "Hast du mal ein Ladekabel für mich?",
-  "tr": "הַסְט דוּ מָאל אַיין לָאדֶהקָאבֶּל פִיר מִיח?"
+  "tr": "הַסְט דוּ מָאל אַיין לָאדֶהקָאבֶּל פִיר מִישׁ?"
  },
  "p_u_2need_help_with": {
   "t": "Brauchst du Hilfe dabei?",
@@ -2349,11 +2349,11 @@ LH.addItems("de", {
  },
  "p_u_2let_me_help": {
   "t": "Komm, ich helf dir",
-  "tr": "קוֹם, אִיח הֶלְף דִּיר"
+  "tr": "קוֹם, אִישׁ הֶלְף דִּיר"
  },
  "p_u_2let_me_help_f": {
   "t": "Komm, ich helf dir",
-  "tr": "קוֹם, אִיח הֶלְף דִּיר"
+  "tr": "קוֹם, אִישׁ הֶלְף דִּיר"
  },
  "p_u_2you_first": {
   "t": "Geh du zuerst",
@@ -2366,12 +2366,12 @@ LH.addItems("de", {
  },
  "p_u_2go_ahead": {
   "t": "Geh ruhig vor",
-  "tr": "גֶה רוּאִיח פוֹר",
+  "tr": "גֶה רוּאִישׁ פוֹר",
   "tip": "ruhig = בשקט, וכאן: בלי לחץ, קדימה."
  },
  "p_u_2go_ahead_f": {
   "t": "Geh ruhig vor",
-  "tr": "גֶה רוּאִיח פוֹר"
+  "tr": "גֶה רוּאִישׁ פוֹר"
  },
  "p_u_2take_time": {
   "t": "Kein Stress, lass dir Zeit",
@@ -2387,7 +2387,7 @@ LH.addItems("de", {
  },
  "p_u_2its_nothing": {
   "t": "Das ist doch nichts",
-  "tr": "דַס אִיסְט דוֹח נִיחְטְס"
+  "tr": "דַס אִיסְט דוֹח נִישְׁטְס"
  },
  "p_u_2happens_all": {
   "t": "Das passiert jedem",
@@ -2403,7 +2403,7 @@ LH.addItems("de", {
  },
  "p_u_2forgiven": {
   "t": "Ich hab dir verziehen",
-  "tr": "אִיח הַבּ דִּיר פֶרְצִיאֶן"
+  "tr": "אִישׁ הַבּ דִּיר פֶרְצִיאֶן"
  },
  "p_u_2good_between_us": {
   "t": "Zwischen uns ist alles gut",
@@ -2411,16 +2411,16 @@ LH.addItems("de", {
  },
  "p_u_2really_sorry": {
   "t": "Es tut mir echt leid",
-  "tr": "אֶס טוּט מִיר אֶחְט לַייט",
+  "tr": "אֶס טוּט מִיר אֶשְׁט לַייט",
   "tip": "Es tut mir leid = אני מצטער. אותו דבר לאישה."
  },
  "p_u_2really_sorry_f": {
   "t": "Es tut mir echt leid",
-  "tr": "אֶס טוּט מִיר אֶחְט לַייט"
+  "tr": "אֶס טוּט מִיר אֶשְׁט לַייט"
  },
  "p_u_2didnt_mean_hurt": {
   "t": "Ich wollte dich nicht verletzen",
-  "tr": "אִיח ווֹלְטֶה דִּיח נִיחְט פֶרְלֶצֶן"
+  "tr": "אִישׁ ווֹלְטֶה דִּישׁ נִישְׁט פֶרְלֶצֶן"
  },
  "p_u_2thanks_came_all": {
   "t": "Danke, dass ihr gekommen seid",
@@ -2469,16 +2469,16 @@ LH.addItems("de", {
  },
  "p_u_2talk_slow": {
   "t": "Sprich bitte langsamer",
-  "tr": "שְׁפְּרִיח בִּיטֶה לַנְגְזָאמֶר",
+  "tr": "שְׁפְּרִישׁ בִּיטֶה לַנְגְזָאמֶר",
   "tip": "langsam = לאט. לאדם זר: Sprechen Sie bitte langsamer."
  },
  "p_u_2talk_slow_f": {
   "t": "Sprich bitte langsamer",
-  "tr": "שְׁפְּרִיח בִּיטֶה לַנְגְזָאמֶר"
+  "tr": "שְׁפְּרִישׁ בִּיטֶה לַנְגְזָאמֶר"
  },
  "p_u_2sorry_didnt_get": {
   "t": "Sorry, das hab ich nicht verstanden",
-  "tr": "סוֹרִי, דַס הַבּ אִיח נִיחְט פֶרְשְׁטַנְדֶן"
+  "tr": "סוֹרִי, דַס הַבּ אִישׁ נִישְׁט פֶרְשְׁטַנְדֶן"
  },
  "p_u_2once_more": {
   "t": "Noch mal, bitte",
@@ -2486,7 +2486,7 @@ LH.addItems("de", {
  },
  "p_u_2sorry_can_i": {
   "t": "Entschuldigung, darf ich?",
-  "tr": "אֶנְטְשׁוּלְדִּיגוּנְג, דַרְף אִיח?"
+  "tr": "אֶנְטְשׁוּלְדִּיגוּנְג, דַרְף אִישׁ?"
  },
  "p_u_2take_photo_us": {
   "t": "Kannst du bitte ein Foto von uns machen?",
@@ -2506,27 +2506,27 @@ LH.addItems("de", {
  },
  "p_u_2wait_for_me": {
   "t": "Warte mal auf mich",
-  "tr": "וַרְטֶה מָאל אָאוּף מִיח"
+  "tr": "וַרְטֶה מָאל אָאוּף מִישׁ"
  },
  "p_u_2wait_for_me_f": {
   "t": "Warte mal auf mich",
-  "tr": "וַרְטֶה מָאל אָאוּף מִיח"
+  "tr": "וַרְטֶה מָאל אָאוּף מִישׁ"
  },
  "p_u_2dont_be_mad": {
   "t": "Sei nicht sauer",
-  "tr": "זַיי נִיחְט זָאוּאֶר"
+  "tr": "זַיי נִישְׁט זָאוּאֶר"
  },
  "p_u_2dont_be_mad_f": {
   "t": "Sei nicht sauer",
-  "tr": "זַיי נִיחְט זָאוּאֶר"
+  "tr": "זַיי נִישְׁט זָאוּאֶר"
  },
  "p_u_2not_personal": {
   "t": "Nimm's nicht persönlich",
-  "tr": "נִימְס נִיחְט פֶּרְזֶנְלִיח"
+  "tr": "נִימְס נִישְׁט פֶּרְזֶנְלִישׁ"
  },
  "p_u_2not_personal_f": {
   "t": "Nimm's nicht persönlich",
-  "tr": "נִימְס נִיחְט פֶּרְזֶנְלִיח"
+  "tr": "נִימְס נִישְׁט פֶּרְזֶנְלִישׁ"
  },
  "p_u_2be_healthy": {
   "t": "Bleib gesund!",
@@ -2539,16 +2539,16 @@ LH.addItems("de", {
  },
  "p_u_2feel_better": {
   "t": "Erhol dich gut!",
-  "tr": "אֶרְהוֹל דִּיח גוּט!",
+  "tr": "אֶרְהוֹל דִּישׁ גוּט!",
   "tip": "sich erholen = להחלים, לנוח. הברכה הקבועה לחולה: Gute Besserung. לא משתנה לגבר או לאישה."
  },
  "p_u_2feel_better_f": {
   "t": "Erhol dich gut!",
-  "tr": "אֶרְהוֹל דִּיח גוּט!"
+  "tr": "אֶרְהוֹל דִּישׁ גוּט!"
  },
  "p_u_2good_hour": {
   "t": "Alles Gute für euch!",
-  "tr": "אַלֶס גוּטֶה פִיר אוֹיח!",
+  "tr": "אַלֶס גוּטֶה פִיר אוֹישׁ!",
   "tip": "ברכה לאירוע שמח: חתונה, הריון, לידה. euch = לכם."
  },
  "p_u_2good_luck_today": {
@@ -2558,12 +2558,12 @@ LH.addItems("de", {
  },
  "p_u_2take_care": {
   "t": "Pass gut auf dich auf",
-  "tr": "פַּס גוּט אָאוּף דִּיח אָאוּף",
+  "tr": "פַּס גוּט אָאוּף דִּישׁ אָאוּף",
   "tip": "aufpassen = להיזהר, לשמור. ה-auf קופץ לסוף המשפט."
  },
  "p_u_2take_care_f": {
   "t": "Pass gut auf dich auf",
-  "tr": "פַּס גוּט אָאוּף דִּיח אָאוּף"
+  "tr": "פַּס גוּט אָאוּף דִּישׁ אָאוּף"
  },
  "p_u_2regards_all": {
   "t": "Liebe Grüße von allen",
@@ -2571,7 +2571,7 @@ LH.addItems("de", {
  },
  "p_u_2glad_help": {
   "t": "Ich helfe gern",
-  "tr": "אִיח הֶלְפֶה גֶרְן"
+  "tr": "אִישׁ הֶלְפֶה גֶרְן"
  },
  "p_u_2glad_very": {
   "t": "Sehr gerne",
@@ -2579,41 +2579,41 @@ LH.addItems("de", {
  },
  "p_u_2would_be_glad": {
   "t": "Das würde mich freuen",
-  "tr": "דַס וִירְדֶה מִיח פְרוֹיאֶן",
+  "tr": "דַס וִירְדֶה מִישׁ פְרוֹיאֶן",
   "tip": "מילולית: זה היה משמח אותי. אותו משפט גם לאישה."
  },
  "p_u_2would_be_glad_f": {
   "t": "Das würde mich freuen",
-  "tr": "דַס וִירְדֶה מִיח פְרוֹיאֶן"
+  "tr": "דַס וִירְדֶה מִישׁ פְרוֹיאֶן"
  },
  "p_u_2sorry_cant": {
   "t": "Tut mir leid, ich kann nicht",
-  "tr": "טוּט מִיר לַייט, אִיח קַן נִיחְט"
+  "tr": "טוּט מִיר לַייט, אִישׁ קַן נִישְׁט"
  },
  "p_u_2sorry_cant_f": {
   "t": "Tut mir leid, ich kann nicht",
-  "tr": "טוּט מִיר לַייט, אִיח קַן נִיחְט"
+  "tr": "טוּט מִיר לַייט, אִישׁ קַן נִישְׁט"
  },
  "p_u_2maybe_next": {
   "t": "Vielleicht nächstes Mal",
-  "tr": "פִילַייחְט נֶקְסְטֶס מָאל",
+  "tr": "פִילַיישְׁט נֶקְסְטֶס מָאל",
   "tip": "vielleicht = אולי. ה-V נשמעת כמו פ."
  },
  "p_u_2not_this_time": {
   "t": "Danke, aber diesmal nicht",
-  "tr": "דַּנְקֶה, אָבֶּר דִּיסְמָאל נִיחְט"
+  "tr": "דַּנְקֶה, אָבֶּר דִּיסְמָאל נִישְׁט"
  },
  "p_u_2not_for_me": {
   "t": "Das ist nichts für mich, danke",
-  "tr": "דַס אִיסְט נִיחְטְס פִיר מִיח, דַּנְקֶה"
+  "tr": "דַס אִיסְט נִישְׁטְס פִיר מִישׁ, דַּנְקֶה"
  },
  "p_u_2leave_it": {
   "t": "Lass mal, ist nicht wichtig",
-  "tr": "לַס מָאל, אִיסְט נִיחְט וִיחְטִיח"
+  "tr": "לַס מָאל, אִיסְט נִישְׁט וִישְׁטִישׁ"
  },
  "p_u_2leave_it_f": {
   "t": "Lass mal, ist nicht wichtig",
-  "tr": "לַס מָאל, אִיסְט נִיחְט וִיחְטִיח"
+  "tr": "לַס מָאל, אִיסְט נִישְׁט וִישְׁטִישׁ"
  },
  "p_u_2forget_it": {
   "t": "Vergiss es einfach",
@@ -2629,12 +2629,12 @@ LH.addItems("de", {
  },
  "p_u_2feel_free": {
   "t": "Fühl dich ganz wie zu Hause",
-  "tr": "פִיל דִּיח גַאנְץ וִי צוּ הָאוּזֶה",
+  "tr": "פִיל דִּישׁ גַאנְץ וִי צוּ הָאוּזֶה",
   "tip": "מילולית: תרגיש לגמרי כמו בבית."
  },
  "p_u_2feel_free_f": {
   "t": "Fühl dich ganz wie zu Hause",
-  "tr": "פִיל דִּיח גַאנְץ וִי צוּ הָאוּזֶה"
+  "tr": "פִיל דִּישׁ גַאנְץ וִי צוּ הָאוּזֶה"
  },
  "p_u_2take_what_want": {
   "t": "Nimm dir, was du willst",
@@ -2663,39 +2663,39 @@ LH.addItems("de", {
  },
  "p_u_2offer_something": {
   "t": "Kann ich dir was anbieten?",
-  "tr": "קַן אִיח דִּיר וַס אַנְבִּיטֶן?"
+  "tr": "קַן אִישׁ דִּיר וַס אַנְבִּיטֶן?"
  },
  "p_u_2must_answer": {
   "t": "Sorry, da muss ich rangehen",
-  "tr": "סוֹרִי, דָא מוּס אִיח רַנְגֶהֶן"
+  "tr": "סוֹרִי, דָא מוּס אִישׁ רַנְגֶהֶן"
  },
  "p_u_2must_answer_f": {
   "t": "Sorry, da muss ich rangehen",
-  "tr": "סוֹרִי, דָא מוּס אִיח רַנְגֶהֶן"
+  "tr": "סוֹרִי, דָא מוּס אִישׁ רַנְגֶהֶן"
  },
  "p_u_2must_go": {
   "t": "Sorry, ich muss los",
-  "tr": "סוֹרִי, אִיח מוּס לוֹס"
+  "tr": "סוֹרִי, אִישׁ מוּס לוֹס"
  },
  "p_u_2must_go_f": {
   "t": "Sorry, ich muss los",
-  "tr": "סוֹרִי, אִיח מוּס לוֹס"
+  "tr": "סוֹרִי, אִישׁ מוּס לוֹס"
  },
  "p_u_2get_back_you": {
   "t": "Ich melde mich bei dir",
-  "tr": "אִיח מֶלְדֶה מִיח בַּיי דִּיר"
+  "tr": "אִישׁ מֶלְדֶה מִישׁ בַּיי דִּיר"
  },
  "p_u_2get_back_you_f": {
   "t": "Ich melde mich bei dir",
-  "tr": "אִיח מֶלְדֶה מִיח בַּיי דִּיר"
+  "tr": "אִישׁ מֶלְדֶה מִישׁ בַּיי דִּיר"
  },
  "p_u_2call_me_later": {
   "t": "Ruf mich später an",
-  "tr": "רוּף מִיח שְׁפֶּטֶר אַן"
+  "tr": "רוּף מִישׁ שְׁפֶּטֶר אַן"
  },
  "p_u_2call_me_later_f": {
   "t": "Ruf mich später an",
-  "tr": "רוּף מִיח שְׁפֶּטֶר אַן"
+  "tr": "רוּף מִישׁ שְׁפֶּטֶר אַן"
  },
  "p_u_2sure_no_problem": {
   "t": "Klar, gar kein Problem",
@@ -2729,35 +2729,35 @@ LH.addItems("de", {
  },
  "p_u_2be_blessed": {
   "t": "Gott segne dich",
-  "tr": "גוֹט זֶגְנֶה דִּיח"
+  "tr": "גוֹט זֶגְנֶה דִּישׁ"
  },
  "p_u_2be_blessed_f": {
   "t": "Gott segne dich",
-  "tr": "גוֹט זֶגְנֶה דִּיח"
+  "tr": "גוֹט זֶגְנֶה דִּישׁ"
  },
  "p_u_2understand_you": {
   "t": "Ich versteh dich",
-  "tr": "אִיח פֶרְשְׁטֶה דִּיח"
+  "tr": "אִישׁ פֶרְשְׁטֶה דִּישׁ"
  },
  "p_u_2understand_you_f": {
   "t": "Ich versteh dich",
-  "tr": "אִיח פֶרְשְׁטֶה דִּיח"
+  "tr": "אִישׁ פֶרְשְׁטֶה דִּישׁ"
  },
  "p_u_2youre_right_there": {
   "t": "Da hast du völlig recht",
-  "tr": "דָא הַסְט דוּ פֶלִיח רֶחְט"
+  "tr": "דָא הַסְט דוּ פֶלִישׁ רֶשְׁט"
  },
  "p_u_2agree_with_you": {
   "t": "Ich bin deiner Meinung",
-  "tr": "אִיח בִּין דַיינֶר מַיינוּנְג"
+  "tr": "אִישׁ בִּין דַיינֶר מַיינוּנְג"
  },
  "p_u_2agree_with_you_f": {
   "t": "Ich bin deiner Meinung",
-  "tr": "אִיח בִּין דַיינֶר מַיינוּנְג"
+  "tr": "אִישׁ בִּין דַיינֶר מַיינוּנְג"
  },
  "p_u_2shoes_off": {
   "t": "Soll ich die Schuhe ausziehen?",
-  "tr": "זוֹל אִיח דִּי שׁוּאֶה אָאוּסְצִיאֶן?"
+  "tr": "זוֹל אִישׁ דִּי שׁוּאֶה אָאוּסְצִיאֶן?"
  },
  "p_u_2allowed": {
   "t": "Ist das erlaubt?",
@@ -2774,7 +2774,7 @@ LH.addItems("de", {
  },
  "p_u_2thanks_remind": {
   "t": "Danke, dass du mich erinnert hast",
-  "tr": "דַּנְקֶה, דַס דוּ מִיח אֶרִינֶרְט הַסְט"
+  "tr": "דַּנְקֶה, דַס דוּ מִישׁ אֶרִינֶרְט הַסְט"
  },
  "p_u_2thanks_told": {
   "t": "Danke, dass du's mir gesagt hast",
@@ -2782,11 +2782,11 @@ LH.addItems("de", {
  },
  "p_u_2what_can_do": {
   "t": "Was kann ich für dich tun?",
-  "tr": "וַס קַן אִיח פִיר דִּיח טוּן?"
+  "tr": "וַס קַן אִישׁ פִיר דִּישׁ טוּן?"
  },
  "p_u_2what_can_do_f": {
   "t": "Was kann ich für dich tun?",
-  "tr": "וַס קַן אִיח פִיר דִּיח טוּן?"
+  "tr": "וַס קַן אִישׁ פִיר דִּישׁ טוּן?"
  },
  "p_u_2at_service": {
   "t": "Stets zu Diensten",
@@ -2818,7 +2818,7 @@ LH.addItems("de", {
  },
  "p_u_2fine_by_me": {
   "t": "Für mich passt das",
-  "tr": "פִיר מִיח פַּסְט דַס"
+  "tr": "פִיר מִישׁ פַּסְט דַס"
  },
  "p_u_2wrong_number": {
   "t": "Entschuldigung, falsch verbunden",
@@ -2827,11 +2827,11 @@ LH.addItems("de", {
  },
  "p_u_2thought_someone": {
   "t": "Sorry, ich dachte, du bist jemand anders",
-  "tr": "סוֹרִי, אִיח דַאחְטֶה, דוּ בִּיסְט יֶמַנְט אַנְדֶרְס"
+  "tr": "סוֹרִי, אִישׁ דַאחְטֶה, דוּ בִּיסְט יֶמַנְט אַנְדֶרְס"
  },
  "p_u_2thought_someone_f": {
   "t": "Sorry, ich dachte, du bist jemand anders",
-  "tr": "סוֹרִי, אִיח דַאחְטֶה, דוּ בִּיסְט יֶמַנְט אַנְדֶרְס"
+  "tr": "סוֹרִי, אִישׁ דַאחְטֶה, דוּ בִּיסְט יֶמַנְט אַנְדֶרְס"
  },
  "p_u_2pardon_word": {
   "t": "Entschuldige den Ausdruck",
@@ -2876,11 +2876,11 @@ LH.addItems("de", {
  },
  "p_u_2forgot_thanks": {
   "t": "Ich hab vergessen, danke zu sagen",
-  "tr": "אִיח הַבּ פֶרְגֶסֶן, דַּנְקֶה צוּ זָאגֶן"
+  "tr": "אִישׁ הַבּ פֶרְגֶסֶן, דַּנְקֶה צוּ זָאגֶן"
  },
  "p_u_2its_on_me": {
   "t": "Das geht auf mich",
-  "tr": "דַס גֶהְט אָאוּף מִיח",
+  "tr": "דַס גֶהְט אָאוּף מִישׁ",
   "tip": "מילולית: זה הולך עליי. אפשר גם: Ich zahle, אני משלם."
  }
 });

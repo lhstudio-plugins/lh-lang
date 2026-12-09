@@ -222,7 +222,7 @@ LH.addItems("de", {
  },
  "ws_sabich": {
   "t": "das Sabich",
-  "tr": "דָאס סָבִּיח"
+  "tr": "דָאס סָבִּישׁ"
  },
  "ws_veg_salad": {
   "t": "der Gemüsesalat",
@@ -244,11 +244,11 @@ LH.addItems("de", {
  },
  "ws_chicken_wings": {
   "t": "die Hähnchenflügel",
-  "tr": "דִי הֶנְחֶנְפְלִיגֶל"
+  "tr": "דִי הֶנְשֶׁנְפְלִיגֶל"
  },
  "ws_chicken_breast": {
   "t": "die Hähnchenbrust",
-  "tr": "דִי הֶנְחֶנְבְּרוּסְט"
+  "tr": "דִי הֶנְשֶׁנְבְּרוּסְט"
  },
  "ws_minced_meat": {
   "t": "das Hackfleisch",
@@ -291,7 +291,7 @@ LH.addItems("de", {
  },
  "ws_choc_spread": {
   "t": "der Schokoaufstrich",
-  "tr": "דֶר שׁוֹקוֹאַוּפְשְׁטְרִיח",
+  "tr": "דֶר שׁוֹקוֹאַוּפְשְׁטְרִישׁ",
   "tip": "Aufstrich = ממרח. בדיבור פשוט: Nutella."
  },
  "ws_peanut_butter": {
@@ -381,7 +381,7 @@ LH.addItems("de", {
  },
  "ws_main_course": {
   "t": "das Hauptgericht",
-  "tr": "דָאס הַאוּפְּטְגֶרִיחְט",
+  "tr": "דָאס הַאוּפְּטְגֶרִישְׁט",
   "tip": "Haupt = ראשי. גם: der Hauptgang."
  },
  "ws_olive_oil_salad": {
@@ -406,11 +406,11 @@ LH.addItems("de", {
  },
  "ws_almond_milk": {
   "t": "die Mandelmilch",
-  "tr": "דִי מַנְדֶלְמִילְח"
+  "tr": "דִי מַנְדֶלְמִילְשׁ"
  },
  "ws_oat_milk": {
   "t": "die Hafermilch",
-  "tr": "דִי הָאפֶרְמִילְח"
+  "tr": "דִי הָאפֶרְמִילְשׁ"
  },
  "ws_lemon_juice": {
   "t": "der Zitronensaft",
@@ -455,7 +455,7 @@ LH.addItems("de", {
  },
  "ws_milk_carton": {
   "t": "die Milchtüte",
-  "tr": "דִי מִילְחְטִיטֶה"
+  "tr": "דִי מִילְשְׁטִיטֶה"
  },
  "ws_rum": {
   "t": "der Rum",
@@ -643,7 +643,7 @@ LH.addItems("de", {
  },
  "ws_bookshelf": {
   "t": "das Bücherregal",
-  "tr": "דָאס בִּיחֶרְרֶגָאל",
+  "tr": "דָאס בִּישֶׁרְרֶגָאל",
   "tip": "Regal = מדף. Buch ברבים: Bücher."
  },
  "ws_night_table": {
@@ -656,7 +656,7 @@ LH.addItems("de", {
  },
  "ws_chandelier": {
   "t": "der Kronleuchter",
-  "tr": "דֶר קְרוֹנְלוֹיחְטֶר"
+  "tr": "דֶר קְרוֹנְלוֹישְׁטֶר"
  },
  "ws_window_screen": {
   "t": "das Fliegengitter",
@@ -759,7 +759,7 @@ LH.addItems("de", {
  },
  "ws_plastic_cup": {
   "t": "der Plastikbecher",
-  "tr": "דֶר פְּלַאסְטִיקְבֶּחֶר"
+  "tr": "דֶר פְּלַאסְטִיקְבֶּשֶׁר"
  },
  "ws_disposable": {
   "t": "das Einweggeschirr",
@@ -768,7 +768,7 @@ LH.addItems("de", {
  },
  "ws_laundry_room": {
   "t": "die Waschküche",
-  "tr": "דִי וַאשְׁקִיחֶה",
+  "tr": "דִי וַאשְׁקִישֶׁה",
   "tip": "בבניינים בגרמניה, לרוב במרתף ומשותפת."
  },
  "ws_kitchenette": {
@@ -812,7 +812,7 @@ LH.addItems("de", {
  },
  "ws_electric_panel": {
   "t": "der Sicherungskasten",
-  "tr": "דֶר זִיחֶרוּנְגְסְקַאסְטֶן"
+  "tr": "דֶר זִישֶׁרוּנְגְסְקַאסְטֶן"
  },
  "ws_door_code": {
   "t": "das Codeschloss",
@@ -895,7 +895,7 @@ LH.addItems("de", {
  },
  "ws_baby_tooth": {
   "t": "der Milchzahn",
-  "tr": "דֶר מִילְחְצָאן"
+  "tr": "דֶר מִילְשְׁצָאן"
  },
  "ws_intestines": {
   "t": "der Darm",
@@ -956,7 +956,7 @@ LH.addItems("de", {
  },
  "ws_body_weight": {
   "t": "das Körpergewicht",
-  "tr": "דָאס קֶרְפֶּרְגֶוִיחְט"
+  "tr": "דָאס קֶרְפֶּרְגֶוִישְׁט"
  },
  "ws_height_person": {
   "t": "die Körpergröße",
@@ -965,7 +965,7 @@ LH.addItems("de", {
  },
  "ws_right_hand": {
   "t": "die rechte Hand",
-  "tr": "דִי רֶחְטֶה הַאנְט"
+  "tr": "דִי רֶשְׁטֶה הַאנְט"
  },
  "ws_hiccup": {
   "t": "der Schluckauf",
@@ -982,7 +982,7 @@ LH.addItems("de", {
  },
  "ws_snore": {
   "t": "das Schnarchen",
-  "tr": "דָאס שְׁנַארְחֶן"
+  "tr": "דָאס שְׁנַארְשֶׁן"
  },
  "ws_saliva": {
   "t": "die Spucke",
@@ -1045,16 +1045,16 @@ LH.addItems("de", {
  },
  "ws_bathe": {
   "t": "sich waschen",
-  "tr": "זִיח וַאשֶׁן",
+  "tr": "זִישׁ וַאשֶׁן",
   "tip": "sich = את עצמו. באמבטיה: baden."
  },
  "ws_haircut": {
   "t": "sich die Haare schneiden lassen",
-  "tr": "זִיח דִי הָארֶה שְׁנַיידֶן לַאסֶן"
+  "tr": "זִישׁ דִי הָארֶה שְׁנַיידֶן לַאסֶן"
  },
  "ws_makeup": {
   "t": "sich schminken",
-  "tr": "זִיח שְׁמִינְקֶן"
+  "tr": "זִישׁ שְׁמִינְקֶן"
  },
  "ws_cough": {
   "t": "husten",
@@ -1066,7 +1066,7 @@ LH.addItems("de", {
  },
  "ws_snore_v": {
   "t": "schnarchen",
-  "tr": "שְׁנַארְחֶן"
+  "tr": "שְׁנַארְשֶׁן"
  },
  "ws_sweat": {
   "t": "schwitzen",
@@ -1074,11 +1074,11 @@ LH.addItems("de", {
  },
  "ws_stretch": {
   "t": "sich strecken",
-  "tr": "זִיח שְׁטְרֶקֶן"
+  "tr": "זִישׁ שְׁטְרֶקֶן"
  },
  "ws_bend": {
   "t": "sich bücken",
-  "tr": "זִיח בִּיקֶן"
+  "tr": "זִישׁ בִּיקֶן"
  },
  "ws_crawl": {
   "t": "krabbeln",
@@ -1095,7 +1095,7 @@ LH.addItems("de", {
  },
  "ws_text_msg": {
   "t": "eine Nachricht schicken",
-  "tr": "אַיינֶה נַאחְרִיחְט שִׁיקֶן",
+  "tr": "אַיינֶה נַאחְרִישְׁט שִׁיקֶן",
   "tip": "בדיבור: Schreib mir! = תשלח לי הודעה!"
  },
  "ws_record": {
@@ -1157,12 +1157,12 @@ LH.addItems("de", {
  },
  "ws_turn_around": {
   "t": "sich umdrehen",
-  "tr": "זִיח אוּמְדְרֶהֶן",
+  "tr": "זִישׁ אוּמְדְרֶהֶן",
   "tip": "ברכב, לעשות פרסה: wenden."
  },
  "ws_be_delayed": {
   "t": "sich verzögern",
-  "tr": "זִיח פֶרְצֶגֶרְן"
+  "tr": "זִישׁ פֶרְצֶגֶרְן"
  },
  "ws_shake_hands": {
   "t": "die Hand geben",
@@ -1193,7 +1193,7 @@ LH.addItems("de", {
  },
  "ws_make_up": {
   "t": "sich versöhnen",
-  "tr": "זִיח פֶרְזֶנֶן"
+  "tr": "זִישׁ פֶרְזֶנֶן"
  },
  "ws_whisper": {
   "t": "flüstern",
@@ -1210,7 +1210,7 @@ LH.addItems("de", {
  },
  "ws_get_angry": {
   "t": "sich aufregen",
-  "tr": "זִיח אַוּפְרֶגֶן",
+  "tr": "זִישׁ אַוּפְרֶגֶן",
   "tip": "Reg dich nicht auf! = אל תתעצבן!"
  },
  "ws_be_offended": {
@@ -1255,7 +1255,7 @@ LH.addItems("de", {
  },
  "ws_calculate": {
   "t": "rechnen",
-  "tr": "רֶחְנֶן"
+  "tr": "רֶשְׁנֶן"
  },
  "ws_manage": {
   "t": "leiten",
@@ -1267,7 +1267,7 @@ LH.addItems("de", {
  },
  "ws_interview": {
   "t": "ein Vorstellungsgespräch haben",
-  "tr": "אַיין פוֹרְשְׁטֶלוּנְגְסְגֶשְׁפְּרֶח הָאבֶּן"
+  "tr": "אַיין פוֹרְשְׁטֶלוּנְגְסְגֶשְׁפְּרֶשׁ הָאבֶּן"
  },
  "ws_resign": {
   "t": "kündigen",
@@ -1298,7 +1298,7 @@ LH.addItems("de", {
  },
  "ws_nap": {
   "t": "ein Nickerchen machen",
-  "tr": "אַיין נִיקֶרְחֶן מַאחֶן"
+  "tr": "אַיין נִיקֶרְשֶׁן מַאחֶן"
  },
  "ws_wake_someone": {
   "t": "wecken",
@@ -1307,7 +1307,7 @@ LH.addItems("de", {
  },
  "ws_get_used": {
   "t": "sich gewöhnen",
-  "tr": "זִיח גֶוֶנֶן"
+  "tr": "זִישׁ גֶוֶנֶן"
  },
  "ws_polite_kind": {
   "t": "zuvorkommend",
@@ -1316,7 +1316,7 @@ LH.addItems("de", {
  },
  "ws_chubby": {
   "t": "mollig",
-  "tr": "מוֹלִיח",
+  "tr": "מוֹלִישׁ",
   "tip": "עדין יותר מ-dick, שמן."
  },
  "ws_handsome": {
@@ -1326,11 +1326,11 @@ LH.addItems("de", {
  },
  "ws_curly": {
   "t": "lockig",
-  "tr": "לוֹקִיח"
+  "tr": "לוֹקִישׁ"
  },
  "ws_redhead": {
   "t": "rothaarig",
-  "tr": "רוֹטְהָארִיח",
+  "tr": "רוֹטְהָארִישׁ",
   "tip": "rot = אדום, Haar = שיער."
  },
  "ws_tanned": {
@@ -1349,7 +1349,7 @@ LH.addItems("de", {
  },
  "ws_sleepy": {
   "t": "schläfrig",
-  "tr": "שְׁלֶפְרִיח"
+  "tr": "שְׁלֶפְרִישׁ"
  },
  "ws_alert": {
   "t": "hellwach",
@@ -1362,7 +1362,7 @@ LH.addItems("de", {
  },
  "ws_happy_very": {
   "t": "überglücklich",
-  "tr": "אִיבֶּרְגְלִיקְלִיח",
+  "tr": "אִיבֶּרְגְלִיקְלִישׁ",
   "tip": "über = מעל, glücklich = מאושר."
  },
  "ws_angry": {
@@ -1380,7 +1380,7 @@ LH.addItems("de", {
  },
  "ws_tiny": {
   "t": "winzig",
-  "tr": "וִינְצִיח"
+  "tr": "וִינְצִישׁ"
  },
  "ws_medium": {
   "t": "mittelgroß",
@@ -1398,7 +1398,7 @@ LH.addItems("de", {
  },
  "ws_humid": {
   "t": "feucht",
-  "tr": "פוֹיחְט",
+  "tr": "פוֹישְׁט",
   "tip": "מזג אוויר לח ומעיק: schwül."
  },
  "ws_torn": {
@@ -1407,7 +1407,7 @@ LH.addItems("de", {
  },
  "ws_stained": {
   "t": "fleckig",
-  "tr": "פְלֶקִיח",
+  "tr": "פְלֶקִישׁ",
   "tip": "Fleck = כתם."
  },
  "ws_working_ok": {
@@ -1483,16 +1483,16 @@ LH.addItems("de", {
  },
  "ws_crispy": {
   "t": "knusprig",
-  "tr": "קְנוּסְפְּרִיח"
+  "tr": "קְנוּסְפְּרִישׁ"
  },
  "ws_juicy": {
   "t": "saftig",
-  "tr": "זַאפְטִיח",
+  "tr": "זַאפְטִישׁ",
   "tip": "Saft = מיץ."
  },
  "ws_thick_liquid": {
   "t": "dickflüssig",
-  "tr": "דִיקְפְלִיסִיח"
+  "tr": "דִיקְפְלִיסִישׁ"
  },
  "ws_seasoned": {
   "t": "gewürzt",
@@ -1505,7 +1505,7 @@ LH.addItems("de", {
  },
  "ws_cheeky": {
   "t": "frech",
-  "tr": "פְרֶח"
+  "tr": "פְרֶשׁ"
  },
  "ws_naughty": {
   "t": "ungezogen",
@@ -1514,19 +1514,19 @@ LH.addItems("de", {
  },
  "ws_talkative": {
   "t": "gesprächig",
-  "tr": "גֶשְׁפְּרֶחִיח"
+  "tr": "גֶשְׁפְּרֶשִׁישׁ"
  },
  "ws_sociable": {
   "t": "gesellig",
-  "tr": "גֶזֶלִיח"
+  "tr": "גֶזֶלִישׁ"
  },
  "ws_cheerful": {
   "t": "fröhlich",
-  "tr": "פְרֶלִיח"
+  "tr": "פְרֶלִישׁ"
  },
  "ws_punctual": {
   "t": "ein pünktlicher Mensch",
-  "tr": "אַיין פִּינְקְטְלִיחֶר מֶנְשׁ",
+  "tr": "אַיין פִּינְקְטְלִישֶׁר מֶנְשׁ",
   "tip": "הגרמנים ידועים כדייקנים. גם 5 דקות איחור מורגשות."
  },
  "ws_loyal": {
@@ -1535,7 +1535,7 @@ LH.addItems("de", {
  },
  "ws_stingy": {
   "t": "geizig",
-  "tr": "גַייצִיח",
+  "tr": "גַייצִישׁ",
   "tip": "קמצן כשם עצם: der Geizhals."
  },
  "ws_stupid": {
@@ -1565,12 +1565,12 @@ LH.addItems("de", {
  },
  "ws_bad_awful": {
   "t": "furchtbar",
-  "tr": "פוּרְחְטְבָּאר",
+  "tr": "פוּרְשְׁטְבָּאר",
   "tip": "גם: schrecklich, נוראי."
  },
  "ws_reasonable": {
   "t": "vernünftig",
-  "tr": "פֶרְנִינְפְטִיח",
+  "tr": "פֶרְנִינְפְטִישׁ",
   "tip": "מחיר סביר: ein fairer Preis."
  },
  "ws_gentle": {
@@ -1611,7 +1611,7 @@ LH.addItems("de", {
  },
  "ws_woodpecker": {
   "t": "der Specht",
-  "tr": "דֶר שְׁפֶּחְט"
+  "tr": "דֶר שְׁפֶּשְׁט"
  },
  "ws_flea": {
   "t": "der Floh",
@@ -2003,7 +2003,7 @@ LH.addItems("de", {
  },
  "ws_cyclamen": {
   "t": "das Alpenveilchen",
-  "tr": "דָאס אַלְפֶּנְפַיילְחֶן",
+  "tr": "דָאס אַלְפֶּנְפַיילְשֶׁן",
   "tip": "מילולית סיגלית האלפים."
  },
  "ws_narcissus": {
@@ -2024,7 +2024,7 @@ LH.addItems("de", {
  },
  "ws_orchid": {
   "t": "die Orchidee",
-  "tr": "דִי אוֹרְחִידֶאֶה"
+  "tr": "דִי אוֹרְשִׁידֶאֶה"
  },
  "ws_bouquet": {
   "t": "der Blumenstrauß",
@@ -2200,7 +2200,7 @@ LH.addItems("de", {
  },
  "ws_public_shelter": {
   "t": "der öffentliche Schutzraum",
-  "tr": "דֶר אֶפֶנְטְלִיחֶה שׁוּצְרָאוּם"
+  "tr": "דֶר אֶפֶנְטְלִישֶׁה שׁוּצְרָאוּם"
  },
  "ws_vet_clinic": {
   "t": "die Tierklinik",
@@ -2216,7 +2216,7 @@ LH.addItems("de", {
  },
  "ws_lookout": {
   "t": "der Aussichtspunkt",
-  "tr": "דֶר אַאוּסְזִיחְטְסְפּוּנְקְט"
+  "tr": "דֶר אַאוּסְזִישְׁטְסְפּוּנְקְט"
  },
  "ws_monument": {
   "t": "das Denkmal",
@@ -2327,7 +2327,7 @@ LH.addItems("de", {
  },
  "ws_car_insurance": {
   "t": "die Autoversicherung",
-  "tr": "דִי אָאוּטוֹפֶרְזִיחֶרוּנְג"
+  "tr": "דִי אָאוּטוֹפֶרְזִישֶׁרוּנְג"
  },
  "ws_license_plate": {
   "t": "das Nummernschild",
@@ -2493,11 +2493,11 @@ LH.addItems("de", {
  },
  "ws_report": {
   "t": "der Bericht",
-  "tr": "דֶר בֶּרִיחְט"
+  "tr": "דֶר בֶּרִישְׁט"
  },
  "ws_team_meeting": {
   "t": "die Teambesprechung",
-  "tr": "דִי טִימְבֶּשְׁפְּרֶחוּנְג"
+  "tr": "דִי טִימְבֶּשְׁפְּרֶשׁוּנְג"
  },
  "ws_ceo": {
   "t": "der Geschäftsführer",
@@ -2538,7 +2538,7 @@ LH.addItems("de", {
  },
  "ws_night_shift": {
   "t": "die Nachtschicht",
-  "tr": "דִי נַאחְטְשִׁיחְט"
+  "tr": "דִי נַאחְטְשִׁישְׁט"
  },
  "ws_maternity_leave": {
   "t": "der Mutterschutz",
@@ -2575,7 +2575,7 @@ LH.addItems("de", {
  },
  "ws_meeting_room": {
   "t": "der Besprechungsraum",
-  "tr": "דֶר בֶּשְׁפְּרֶחוּנְגְסְרָאוּם"
+  "tr": "דֶר בֶּשְׁפְּרֶשׁוּנְגְסְרָאוּם"
  },
  "ws_studies": {
   "t": "das Studium",
@@ -2607,11 +2607,11 @@ LH.addItems("de", {
  },
  "ws_measuring_cup": {
   "t": "der Messbecher",
-  "tr": "דֶר מֶסְבֶּחֶר"
+  "tr": "דֶר מֶסְבֶּשֶׁר"
  },
  "ws_kitchen_scale": {
   "t": "die Küchenwaage",
-  "tr": "דִי קִיחֶנְוָאגֶה"
+  "tr": "דִי קִישֶׁנְוָאגֶה"
  },
  "ws_pressure_cooker": {
   "t": "der Schnellkochtopf",
@@ -2627,7 +2627,7 @@ LH.addItems("de", {
  },
  "ws_food_processor": {
   "t": "die Küchenmaschine",
-  "tr": "דִי קִיחֶנְמַשִׁינֶה"
+  "tr": "דִי קִישֶׁנְמַשִׁינֶה"
  },
  "ws_mixer": {
   "t": "der Handmixer",
@@ -2673,7 +2673,7 @@ LH.addItems("de", {
  },
  "ws_kitchen_cabinet": {
   "t": "der Küchenschrank",
-  "tr": "דֶר קִיחֶנְשְׁרַאנְק"
+  "tr": "דֶר קִישֶׁנְשְׁרַאנְק"
  },
  "ws_dish_rack": {
   "t": "das Abtropfgestell",
@@ -2689,7 +2689,7 @@ LH.addItems("de", {
  },
  "ws_bleach": {
   "t": "das Bleichmittel",
-  "tr": "דָאס בְּלַייחְמִיטֶל"
+  "tr": "דָאס בְּלַיישְׁמִיטֶל"
  },
  "ws_air_fryer": {
   "t": "die Heißluftfritteuse",
@@ -2709,7 +2709,7 @@ LH.addItems("de", {
  },
  "ws_funnel": {
   "t": "der Trichter",
-  "tr": "דֶר טְרִיחְטֶר"
+  "tr": "דֶר טְרִישְׁטֶר"
  },
  "ws_serving_spoon": {
   "t": "der Servierlöffel",
@@ -2778,11 +2778,11 @@ LH.addItems("de", {
  },
  "ws_painter_house": {
   "t": "der Anstreicher",
-  "tr": "דֶר אַנְשְׁטְרַייחֶר"
+  "tr": "דֶר אַנְשְׁטְרַיישֶׁר"
  },
  "ws_technician": {
   "t": "der Techniker",
-  "tr": "דֶר טֶחְנִיקֶר"
+  "tr": "דֶר טֶשְׁנִיקֶר"
  },
  "ws_salesperson": {
   "t": "der Vertriebsmitarbeiter",
@@ -2806,7 +2806,7 @@ LH.addItems("de", {
  },
  "ws_guard": {
   "t": "der Wächter",
-  "tr": "דֶר וֶחְטֶר"
+  "tr": "דֶר וֶשְׁטֶר"
  },
  "ws_parking_inspector": {
   "t": "der Parkkontrolleur",
@@ -2922,7 +2922,7 @@ LH.addItems("de", {
  },
  "ws_snorkeling": {
   "t": "das Schnorcheln",
-  "tr": "דָאס שְׁנוֹרְחֶלְן"
+  "tr": "דָאס שְׁנוֹרְשֶׁלְן"
  },
  "ws_rowing": {
   "t": "das Rudern",
@@ -3011,7 +3011,7 @@ LH.addItems("de", {
  },
  "ws_stitches": {
   "t": "die Stiche",
-  "tr": "דִי שְׁטִיחֶה"
+  "tr": "דִי שְׁטִישֶׁה"
  },
  "ws_contact_lenses": {
   "t": "die Kontaktlinsen",
@@ -3077,7 +3077,7 @@ LH.addItems("de", {
  },
  "ws_diarrhea": {
   "t": "der Durchfall",
-  "tr": "דֶר דוּרְחְפַאל"
+  "tr": "דֶר דוּרְשְׁפַאל"
  },
  "ws_constipation": {
   "t": "die Verstopfung",
@@ -3109,7 +3109,7 @@ LH.addItems("de", {
  },
  "ws_sting": {
   "t": "der Insektenstich",
-  "tr": "דֶר אִינְזֶקְטֶנְשְׁטִיח"
+  "tr": "דֶר אִינְזֶקְטֶנְשְׁטִישׁ"
  },
  "ws_itch": {
   "t": "der Juckreiz",
@@ -3247,7 +3247,7 @@ LH.addItems("de", {
  },
  "ws_barcode": {
   "t": "der Strichcode",
-  "tr": "דֶר שְׁטְרִיחְקוֹט"
+  "tr": "דֶר שְׁטְרִישְׁקוֹט"
  },
  "ws_shopping_list": {
   "t": "die Einkaufsliste",
@@ -3288,7 +3288,7 @@ LH.addItems("de", {
  },
  "ws_matches": {
   "t": "die Streichhölzer",
-  "tr": "דִי שְׁטְרַייחְהֶלְצֶר"
+  "tr": "דִי שְׁטְרַיישְׁהֶלְצֶר"
  },
  "ws_lighter": {
   "t": "das Feuerzeug",
@@ -3396,7 +3396,7 @@ LH.addItems("de", {
  },
  "ws_smile": {
   "t": "das Lächeln",
-  "tr": "דָאס לֶחֶלְן"
+  "tr": "דָאס לֶשֶׁלְן"
  },
  "ws_shocked": {
   "t": "schockiert",
@@ -3420,7 +3420,7 @@ LH.addItems("de", {
  },
  "ws_indifferent": {
   "t": "gleichgültig",
-  "tr": "גְלַייחְגִילְטִיח",
+  "tr": "גְלַיישְׁגִילְטִישׁ",
   "tip": "gleich = אותו דבר. Das ist mir gleich = לא אכפת לי."
  },
  "ws_desperate": {
@@ -3435,7 +3435,7 @@ LH.addItems("de", {
  },
  "ws_grumpy": {
   "t": "schlecht gelaunt",
-  "tr": "שְׁלֶחְט גֶלָאוּנְט"
+  "tr": "שְׁלֶשְׁט גֶלָאוּנְט"
  },
  "ws_calm_down_feel": {
   "t": "die Gelassenheit",
@@ -3501,7 +3501,7 @@ LH.addItems("de", {
  },
  "ws_utility_knife": {
   "t": "das Teppichmesser",
-  "tr": "דָאס טֶפִּיחְמֶסֶר"
+  "tr": "דָאס טֶפִּישְׁמֶסֶר"
  },
  "ws_work_gloves": {
   "t": "die Arbeitshandschuhe",
@@ -3582,7 +3582,7 @@ LH.addItems("de", {
  },
  "ws_acorn": {
   "t": "die Eichel",
-  "tr": "דִי אַייחֶל"
+  "tr": "דִי אַיישֶׁל"
  },
  "ws_hyrax": {
   "t": "der Klippschliefer",
@@ -3616,7 +3616,7 @@ LH.addItems("de", {
  },
  "ws_paint_wall": {
   "t": "weiß streichen",
-  "tr": "וַייס שְׁטְרַייחֶן"
+  "tr": "וַייס שְׁטְרַיישֶׁן"
  },
  "ws_drill_v": {
   "t": "bohren",
@@ -3640,7 +3640,7 @@ LH.addItems("de", {
  },
  "ws_soak": {
   "t": "einweichen",
-  "tr": "אַיינְוַייחֶן"
+  "tr": "אַיינְוַיישֶׁן"
  },
  "ws_recycle": {
   "t": "recyceln",
@@ -3701,11 +3701,11 @@ LH.addItems("de", {
  },
  "ws_injure": {
   "t": "sich verletzen",
-  "tr": "זִיח פֶרְלֶצֶן"
+  "tr": "זִישׁ פֶרְלֶצֶן"
  },
  "ws_shallow": {
   "t": "seicht",
-  "tr": "זַייחְט"
+  "tr": "זַיישְׁט"
  },
  "ws_steep": {
   "t": "steil",
@@ -3733,7 +3733,7 @@ LH.addItems("de", {
  },
  "ws_fragile": {
   "t": "zerbrechlich",
-  "tr": "צֶרְבְּרֶחְלִיח"
+  "tr": "צֶרְבְּרֶשְׁלִישׁ"
  },
  "ws_durable": {
   "t": "haltbar",
@@ -3741,7 +3741,7 @@ LH.addItems("de", {
  },
  "ws_dim": {
   "t": "schummrig",
-  "tr": "שׁוּמְרִיח"
+  "tr": "שׁוּמְרִישׁ"
  },
  "ws_faded": {
   "t": "verblasst",
@@ -3757,7 +3757,7 @@ LH.addItems("de", {
  },
  "ws_rusty": {
   "t": "rostig",
-  "tr": "רוֹסְטִיח"
+  "tr": "רוֹסְטִישׁ"
  },
  "ws_rotten": {
   "t": "verfault",
@@ -3773,7 +3773,7 @@ LH.addItems("de", {
  },
  "ws_disconnected": {
   "t": "nicht verbunden",
-  "tr": "נִיחְט פֶרְבּוּנְדֶן"
+  "tr": "נִישְׁט פֶרְבּוּנְדֶן"
  },
  "ws_charged": {
   "t": "aufgeladen",
@@ -3794,7 +3794,7 @@ LH.addItems("de", {
  },
  "ws_waterproof": {
   "t": "wasserdicht",
-  "tr": "וַאסֶרְדִיחְט"
+  "tr": "וַאסֶרְדִישְׁט"
  },
  "ws_broken_glass": {
   "t": "gesprungen",
@@ -3959,7 +3959,7 @@ LH.addItems("de", {
  },
  "ws_phone_memory": {
   "t": "der Speicher",
-  "tr": "דֶר שְׁפַּייחֶר"
+  "tr": "דֶר שְׁפַּיישֶׁר"
  },
  "ws_sim_card": {
   "t": "die SIM-Karte",
@@ -4055,7 +4055,7 @@ LH.addItems("de", {
  },
  "ws_insurance": {
   "t": "die Versicherung",
-  "tr": "דִי פֶרְזִיחֶרוּנְג"
+  "tr": "דִי פֶרְזִישֶׁרוּנְג"
  },
  "ws_donation": {
   "t": "die Spende",
@@ -4127,7 +4127,7 @@ LH.addItems("de", {
  },
  "ws_spelling": {
   "t": "die Rechtschreibung",
-  "tr": "דִי רֶחְטְשְׁרַייבּוּנְג"
+  "tr": "דִי רֶשְׁטְשְׁרַייבּוּנְג"
  },
  "ws_hebrew_lang": {
   "t": "Hebräisch",
@@ -4205,12 +4205,12 @@ LH.addItems("de", {
  },
  "ws_get_confused": {
   "t": "durcheinanderkommen",
-  "tr": "דוּרְחְאַיינַאנְדֶרְקוֹמֶן",
+  "tr": "דוּרְשְׁאַיינַאנְדֶרְקוֹמֶן",
   "tip": "ממש ״להגיע לבלגן״. ביומיום: Ich bin ganz durcheinander."
  },
  "ws_be_interested": {
   "t": "sich interessieren",
-  "tr": "זִיח אִינְטֶרֶסִירֶן"
+  "tr": "זִישׁ אִינְטֶרֶסִירֶן"
  },
  "ws_despair": {
   "t": "den Mut verlieren",
@@ -4218,7 +4218,7 @@ LH.addItems("de", {
  },
  "ws_be_ashamed": {
   "t": "sich schämen",
-  "tr": "זִיח שֶׁמֶן"
+  "tr": "זִישׁ שֶׁמֶן"
  },
  "ws_gossip": {
   "t": "tratschen",

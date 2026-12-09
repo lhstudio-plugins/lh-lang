@@ -2,71 +2,71 @@
 LH.addItems("de", {
  "m_wake_seven": {
   "t": "Ich stehe um sieben Uhr auf",
-  "tr": "אִיח שְׁטֵיאֶה אוּם זִיבֶּן אוּר אַאוּף",
+  "tr": "אִישׁ שְׁטֵיאֶה אוּם זִיבֶּן אוּר אַאוּף",
   "tip": "aufstehen = לקום: פועל מתפרק! ה-auf קופץ לסוף המשפט. um sieben Uhr = בשבע."
  },
  "m_brush_teeth": {
   "t": "Ich putze mir die Zähne",
-  "tr": "אִיח פּוּצֶה מִיר דִּי צֶנֶה",
+  "tr": "אִישׁ פּוּצֶה מִיר דִּי צֶנֶה",
   "tip": "מילולית 'אני מנקה לי את השיניים'. der Zahn = שן, ברבים die Zähne. ä = אֶ."
  },
  "m_drink_coffee": {
   "t": "Ich trinke jeden Morgen Kaffee",
-  "tr": "אִיח טְרִינְקֶה יֶדֶן מוֹרְגֶן קָפֶה",
+  "tr": "אִישׁ טְרִינְקֶה יֶדֶן מוֹרְגֶן קָפֶה",
   "tip": "jeden Morgen = כל בוקר, בלי מילת יחס. כל שם עצם באות גדולה: Morgen, Kaffee."
  },
  "m_go_work": {
   "t": "Ich fahre mit dem Bus zur Arbeit",
-  "tr": "אִיח פָארֶה מִיט דֶּם בּוּס צוּר אַרְבַּייט",
+  "tr": "אִישׁ פָארֶה מִיט דֶּם בּוּס צוּר אַרְבַּייט",
   "tip": "fahren = לנסוע ברכב, gehen = ללכת ברגל. mit dem Bus = באוטובוס. zur = zu der."
  },
  "m_come_home": {
   "t": "Abends komme ich nach Hause",
-  "tr": "אָבֶּנְץ קוֹמֶה אִיח נָאח הַאוּזֶה",
+  "tr": "אָבֶּנְץ קוֹמֶה אִישׁ נָאח הַאוּזֶה",
   "tip": "nach Hause = הביתה, zu Hause = בבית. הפועל תמיד במקום השני, ולכן komme ich."
  },
  "m_watch_tv": {
   "t": "Ich sehe fern",
-  "tr": "אִיח זֵיאֶה פֶרְן",
+  "tr": "אִישׁ זֵיאֶה פֶרְן",
   "tip": "fernsehen = לראות טלוויזיה ('לראות רחוק'), פועל מתפרק: fern בסוף. המכשיר: der Fernseher."
  },
  "m_go_sleep": {
   "t": "Ich gehe spät schlafen",
-  "tr": "אִיח גֵּיאֶה שְׁפֶּט שְׁלָאפֶן",
+  "tr": "אִישׁ גֵּיאֶה שְׁפֶּט שְׁלָאפֶן",
   "tip": "spät = מאוחר, früh = מוקדם. sp בתחילת מילה = שְׁפּ."
  },
  "m_take_shower": {
   "t": "Ich dusche abends",
-  "tr": "אִיח דּוּשֶׁה אָבֶּנְץ",
+  "tr": "אִישׁ דּוּשֶׁה אָבֶּנְץ",
   "tip": "duschen = להתקלח, פועל אחד. abends = בערבים, באות קטנה כי זה לא שם עצם."
  },
  "m_read_book": {
   "t": "Ich lese vor dem Schlafen ein Buch",
-  "tr": "אִיח לֵיזֶה פוֹר דֶּם שְׁלָאפֶן אַיין בּוּח",
+  "tr": "אִישׁ לֵיזֶה פוֹר דֶּם שְׁלָאפֶן אַיין בּוּח",
   "tip": "das Schlafen = השינה: פועל שהפך לשם עצם מקבל אות גדולה. ch אחרי u = ח: בּוּח."
  },
  "m_cook_dinner": {
   "t": "Ich koche das Abendessen",
-  "tr": "אִיח קוֹחֶה דָּאס אָבֶּנְטְאֶסֶן",
+  "tr": "אִישׁ קוֹחֶה דָּאס אָבֶּנְטְאֶסֶן",
   "tip": "Abend (ערב) + Essen (אוכל) = das Abendessen. בגרמנית מחברים מילים למילה אחת ארוכה."
  },
  "m_walk_dog": {
   "t": "Ich gehe mit dem Hund Gassi",
-  "tr": "אִיח גֵּיאֶה מִיט דֶּם הוּנְט גָּאסִי",
+  "tr": "אִישׁ גֵּיאֶה מִיט דֶּם הוּנְט גָּאסִי",
   "tip": "Gassi gehen = להוציא את הכלב, ביטוי של כל גרמני. d בסוף מילה נשמעת ט: הוּנְט."
  },
  "m_weekend_rest": {
   "t": "Am Wochenende ruhe ich mich aus",
-  "tr": "אָם ווֹחֶנְאֶנְדֶה רוּאֶה אִיח מִיח אַאוּס"
+  "tr": "אָם ווֹחֶנְאֶנְדֶה רוּאֶה אִישׁ מִישׁ אַאוּס"
  },
  "m_eat_breakfast": {
   "t": "Ich frühstücke",
-  "tr": "אִיח פְרִישְׁטִיקֶה",
+  "tr": "אִישׁ פְרִישְׁטִיקֶה",
   "tip": "frühstücken = לאכול ארוחת בוקר, פועל אחד. הארוחה: das Frühstück. ü = אִי בשפתיים עגולות."
  },
  "m_like_pizza": {
   "t": "Ich mag Pizza",
-  "tr": "אִיח מָאק פִּיצָה",
+  "tr": "אִישׁ מָאק פִּיצָה",
   "tip": "mögen = לאהוב (אוכל, דברים). אפשר גם: Ich esse gern Pizza = אני אוכל פיצה ברצון."
  },
  "m_no_sugar": {
@@ -80,7 +80,7 @@ LH.addItems("de", {
  },
  "m_want_water": {
   "t": "Ich möchte noch Wasser",
-  "tr": "אִיח מֶחְטֶה נוֹח וָאסֶר",
+  "tr": "אִישׁ מֶשְׁטֶה נוֹח וָאסֶר",
   "tip": "möchte = הייתי רוצה, מנומס יותר מ-will. noch = עוד. W = ו: וָאסֶר."
  },
  "m_bread_fresh": {
@@ -95,12 +95,12 @@ LH.addItems("de", {
  },
  "m_im_full": {
   "t": "Ich bin satt, danke",
-  "tr": "אִיח בִּין זָאט, דַּנְקֶה",
+  "tr": "אִישׁ בִּין זָאט, דַּנְקֶה",
   "tip": "satt זהה לגבר ולאישה. לא אומרים 'Ich bin voll': זה 'אני שיכור'!"
  },
  "m_vegetarian": {
   "t": "Ich bin Vegetarier",
-  "tr": "אִיח בִּין וֶגֶטָארִיֶיר",
+  "tr": "אִישׁ בִּין וֶגֶטָארִיֶיר",
   "tip": "אישה: Ich bin Vegetarierin. כאן ה-V נשמעת ו, כי זו מילה לועזית. טבעוני: Veganer."
  },
  "m_spicy": {
@@ -115,7 +115,7 @@ LH.addItems("de", {
  },
  "m_hungry_now": {
   "t": "Ich habe jetzt Hunger",
-  "tr": "אִיח הָאבֶּה יֶצְט הוּנְגֶר",
+  "tr": "אִישׁ הָאבֶּה יֶצְט הוּנְגֶר",
   "tip": "מילולית 'יש לי רעב'. אפשר גם Ich bin hungrig. J = י: יֶצְט."
  },
  "m_bus_late": {
@@ -145,7 +145,7 @@ LH.addItems("de", {
  },
  "m_need_taxi": {
   "t": "Ich brauche ein Taxi",
-  "tr": "אִיח בְּרַאוּחֶה אַיין טָקְסִי",
+  "tr": "אִישׁ בְּרַאוּחֶה אַיין טָקְסִי",
   "tip": "brauchen = להזדקק, לצטרך. das Taxi ניטרי, ולכן ein."
  },
  "m_where_bank": {
@@ -180,17 +180,17 @@ LH.addItems("de", {
  },
  "m_im_teacher": {
   "t": "Ich bin Lehrer",
-  "tr": "אִיח בִּין לֵירֶר",
+  "tr": "אִישׁ בִּין לֵירֶר",
   "tip": "מקצוע בלי ein: Ich bin Lehrer. אישה: Ich bin Lehrerin. h אחרי תנועה שקטה ומאריכה אותה."
  },
  "m_have_brother": {
   "t": "Ich habe einen Bruder",
-  "tr": "אִיח הָאבֶּה אַיינֶן בְּרוּדֶר",
+  "tr": "אִישׁ הָאבֶּה אַיינֶן בְּרוּדֶר",
   "tip": "einen = ein בזכר כמושא (Akkusativ). אחות: eine Schwester."
  },
  "m_live_city": {
   "t": "Ich wohne in einer großen Stadt",
-  "tr": "אִיח ווֹנֶה אִין אַיינֶר גְּרוֹסֶן שְׁטַאט",
+  "tr": "אִישׁ ווֹנֶה אִין אַיינֶר גְּרוֹסֶן שְׁטַאט",
   "tip": "wohnen = לגור. die Stadt נקבה, ואחרי in (איפה) בא einer großen. dt = ט."
  },
  "m_she_doctor": {
@@ -215,22 +215,22 @@ LH.addItems("de", {
  },
  "m_love_music": {
   "t": "Ich liebe Musik",
-  "tr": "אִיח לִיבֶּה מוּזִיק",
+  "tr": "אִישׁ לִיבֶּה מוּזִיק",
   "tip": "lieben = לאהוב, חזק. בשיחה רגילה: Ich höre gern Musik. ie = אִי."
  },
  "m_speak_hebrew": {
   "t": "Ich spreche Hebräisch",
-  "tr": "אִיח שְׁפְּרֶחֶה הֶבְּרֶאִישׁ",
+  "tr": "אִישׁ שְׁפְּרֶשֶׁה הֶבְּרֶאִישׁ",
   "tip": "שמות שפות באות גדולה: Hebräisch, Deutsch, Englisch. sch בסוף = ש."
  },
  "m_im_married": {
   "t": "Ich bin verheiratet",
-  "tr": "אִיח בִּין פֶרְהַייְרָאטֶט",
+  "tr": "אִישׁ בִּין פֶרְהַייְרָאטֶט",
   "tip": "אותה מילה לגבר ולאישה. v = פ: פֶרְ. רווק: ledig."
  },
  "m_two_kids": {
   "t": "Ich habe zwei Kinder",
-  "tr": "אִיח הָאבֶּה צְוַויי קִינְדֶר",
+  "tr": "אִישׁ הָאבֶּה צְוַויי קִינְדֶר",
   "tip": "zwei = צְוַויי: z = צ, w = ו. בטלפון אומרים לפעמים zwo, כדי לא להתבלבל עם drei."
  },
  "m_birthday": {
@@ -382,7 +382,7 @@ LH.addItems("de", {
  },
  "w2_mechanic": {
   "t": "der Mechaniker",
-  "tr": "דֶּר מֶחָאנִיקֶר",
+  "tr": "דֶּר מֶשָׁאנִיקֶר",
   "tip": "מכונאית: die Mechanikerin. המוסך: die Werkstatt."
  },
  "w2_football": {
@@ -683,12 +683,12 @@ LH.addItems("de", {
  },
  "w2_calm": {
   "t": "ruhig",
-  "tr": "רוּאִיח",
-  "tip": "-ig בסוף נשמע אִיח. ruhig = גם שקט."
+  "tr": "רוּאִישׁ",
+  "tip": "-ig בסוף נשמע אִישׁ. ruhig = גם שקט."
  },
  "w2_shy": {
   "t": "schüchtern",
-  "tr": "שִׁיחְטֶרְן",
+  "tr": "שִׁישְׁטֶרְן",
   "tip": "ü ואחריה ch רכה: שִׁיחְ. זהה לגבר ולאישה."
  },
  "w2_sofa": {
@@ -703,8 +703,8 @@ LH.addItems("de", {
  },
  "w2_carpet": {
   "t": "der Teppich",
-  "tr": "דֶּר טֶפִּיח",
-  "tip": "-ich בסוף = אִיח רכה: טֶפִּיח."
+  "tr": "דֶּר טֶפִּישׁ",
+  "tip": "-ich בסוף = אִישׁ: טֶפִּישׁ."
  },
  "w2_closet": {
   "t": "der Schrank",
@@ -803,11 +803,11 @@ LH.addItems("de", {
  "w2_bee": {
   "t": "die Biene",
   "tr": "דִּי בִּינֶה",
-  "tip": "הדבש: der Honig (הוֹנִיח)."
+  "tip": "הדבש: der Honig (הוֹנִישׁ)."
  },
  "w2_rabbit": {
   "t": "das Kaninchen",
-  "tr": "דָּאס קָנִינְחֶן",
+  "tr": "דָּאס קָנִינְשֶׁן",
   "tip": "ארנבת בר: der Hase, כמו der Osterhase. מילים עם -chen תמיד das."
  },
  "w2_bear": {
@@ -886,7 +886,7 @@ LH.addItems("de", {
  },
  "w2_remember": {
   "t": "sich erinnern",
-  "tr": "זִיח אֶרִינֶרְן",
+  "tr": "זִישׁ אֶרִינֶרְן",
   "tip": "פועל חוזר: Ich erinnere mich = אני זוכר."
  },
  "w2_forget": {
@@ -921,7 +921,7 @@ LH.addItems("de", {
  },
  "w2_rich": {
   "t": "reich",
-  "tr": "רַייח",
+  "tr": "רַיישׁ",
   "tip": "זהה לגבר ולאישה. ei = אַיי ו-ch רכה: רַייח."
  },
  "w2_poor": {
@@ -946,8 +946,8 @@ LH.addItems("de", {
  },
  "w2_dirty": {
   "t": "schmutzig",
-  "tr": "שְׁמוּצִיח",
-  "tip": "-ig בסוף = אִיח. der Schmutz = לכלוך."
+  "tr": "שְׁמוּצִישׁ",
+  "tip": "-ig בסוף = אִישׁ. der Schmutz = לכלוך."
  },
  "w2_full": {
   "t": "voll",
@@ -996,7 +996,7 @@ LH.addItems("de", {
  },
  "w2_light": {
   "t": "leicht",
-  "tr": "לַייחְט",
+  "tr": "לַיישְׁט",
   "tip": "leicht = קל במשקל, וגם קל לעשות. אור: das Licht."
  },
  "w2_wet": {
@@ -1011,7 +1011,7 @@ LH.addItems("de", {
  },
  "s_nice_meet_you": {
   "t": "Freut mich, dich kennenzulernen, ich habe schon viel von dir gehört",
-  "tr": "פְרוֹיְט מִיח, דִּיח קֶנֶנְצוּלֶרְנֶן, אִיח הָאבֶּה שׁוֹן פִיל פוֹן דִּיר גֶּהֶרְט",
+  "tr": "פְרוֹיְט מִישׁ, דִּישׁ קֶנֶנְצוּלֶרְנֶן, אִישׁ הָאבֶּה שׁוֹן פִיל פוֹן דִּיר גֶּהֶרְט",
   "note": "habe ... gehört = שמעתי (Perfekt): haben + Partizip בסוף המשפט. מול זר בנימוס: Sie kennenzulernen, von Ihnen."
  },
  "s_how_was_day": {
@@ -1021,7 +1021,7 @@ LH.addItems("de", {
  },
  "s_long_time": {
   "t": "Lange nicht gesehen!",
-  "tr": "לַאנְגֶה נִיחְט גֶּזֵיאֶן!",
+  "tr": "לַאנְגֶה נִישְׁט גֶּזֵיאֶן!",
   "note": "ביטוי קבוע, מילולית 'הרבה זמן לא נראה'. המשפט המלא: Wir haben uns lange nicht gesehen."
  },
  "s_sorry_late": {
@@ -1046,7 +1046,7 @@ LH.addItems("de", {
  },
  "s_say_again": {
   "t": "Das habe ich nicht verstanden, kannst du das wiederholen?",
-  "tr": "דָּאס הָאבֶּה אִיח נִיחְט פֶרְשְׁטַאנְדֶן, קַאנְסְט דוּ דָּאס וִידֶרְהוֹלֶן?",
+  "tr": "דָּאס הָאבֶּה אִישׁ נִישְׁט פֶרְשְׁטַאנְדֶן, קַאנְסְט דוּ דָּאס וִידֶרְהוֹלֶן?",
   "note": "verstanden = הבנתי, Partizip בסוף. wiederholen = לחזור על. מול זר: Können Sie das wiederholen?"
  },
  "s_what_mean": {
@@ -1056,42 +1056,42 @@ LH.addItems("de", {
  },
  "s_see_you_soon": {
   "t": "Bis bald, pass auf dich auf!",
-  "tr": "בִּיס בַּאלְט, פַּאס אַאוּף דִּיח אַאוּף!",
+  "tr": "בִּיס בַּאלְט, פַּאס אַאוּף דִּישׁ אַאוּף!",
   "note": "Bis bald = להתראות בקרוב. aufpassen auf = לשמור על: הפועל מתפרק, ולכן יש שני auf. מול זר: Passen Sie auf sich auf!"
  },
  "s_call_later": {
   "t": "Ich rufe dich später an",
-  "tr": "אִיח רוּפֶה דִּיח שְׁפֶּטֶר אַן",
+  "tr": "אִישׁ רוּפֶה דִּישׁ שְׁפֶּטֶר אַן",
   "note": "anrufen מתפרק: rufe ... an. בגרמנית ההווה משמש גם לעתיד קרוב. dich = אותך (Akkusativ)."
  },
  "s_happy_see": {
   "t": "Ich freue mich, dich zu sehen",
-  "tr": "אִיח פְרוֹיֶה מִיח, דִּיח צוּ זֵיאֶן",
+  "tr": "אִישׁ פְרוֹיֶה מִישׁ, דִּישׁ צוּ זֵיאֶן",
   "note": "sich freuen = לשמוח, פועל חוזר: ich freue mich. זהה לגבר ולאישה. zu + מקור: zu sehen."
  },
  "s_ate_restaurant": {
   "t": "Gestern habe ich mit Freunden im Restaurant gegessen",
-  "tr": "גֶּסְטֶרְן הָאבֶּה אִיח מִיט פְרוֹינְדֶן אִים רֶסְטוֹרַאנְג גֶּגֶּסֶן",
+  "tr": "גֶּסְטֶרְן הָאבֶּה אִישׁ מִיט פְרוֹינְדֶן אִים רֶסְטוֹרַאנְג גֶּגֶּסֶן",
   "note": "Perfekt: habe + gegessen בסוף המשפט. אחרי Gestern הפועל במקום השני: habe ich. im = in dem."
  },
  "s_slept_well": {
   "t": "Ich habe heute Nacht gut geschlafen",
-  "tr": "אִיח הָאבֶּה הוֹיטֶה נַאחְט גּוּט גֶּשְׁלָאפֶן",
+  "tr": "אִישׁ הָאבֶּה הוֹיטֶה נַאחְט גּוּט גֶּשְׁלָאפֶן",
   "note": "heute Nacht = הלילה שעבר. geschlafen = Partizip של schlafen: ge- בהתחלה, ובסוף המשפט."
  },
  "s_visited_family": {
   "t": "Am Samstag habe ich meine Familie besucht",
-  "tr": "אָם זַאמְסְטָאק הָאבֶּה אִיח מַיינֶה פָמִילְיֶה בֶּזוּחְט",
+  "tr": "אָם זַאמְסְטָאק הָאבֶּה אִישׁ מַיינֶה פָמִילְיֶה בֶּזוּחְט",
   "note": "besuchen = לבקר. פעלים שמתחילים ב-be- לא מקבלים ge-: besucht. am Samstag = ביום שבת."
  },
  "s_lost_keys": {
   "t": "Ich habe meine Schlüssel verloren",
-  "tr": "אִיח הָאבֶּה מַיינֶה שְׁלִיסֶל פֶרְלוֹרֶן",
+  "tr": "אִישׁ הָאבֶּה מַיינֶה שְׁלִיסֶל פֶרְלוֹרֶן",
   "note": "verloren = Partizip לא רגיל של verlieren, בלי ge- בגלל ver-. die Schlüssel ברבים, ולכן meine."
  },
  "s_bought_shirt": {
   "t": "Ich habe ein neues Hemd gekauft",
-  "tr": "אִיח הָאבֶּה אַיין נוֹיֶס הֶמְט גֶּקַאוּפְט",
+  "tr": "אִישׁ הָאבֶּה אַיין נוֹיֶס הֶמְט גֶּקַאוּפְט",
   "note": "das Hemd = חולצה מכופתרת (טי-שירט: das T-Shirt). neues עם -es כי das. gekauft = ge + kauf + t."
  },
  "s_watched_movie": {
@@ -1101,22 +1101,22 @@ LH.addItems("de", {
  },
  "s_was_sick": {
   "t": "Ich war die ganze Woche krank",
-  "tr": "אִיח וָאר דִּי גַּאנְצֶה ווֹחֶה קְרַאנְק",
+  "tr": "אִישׁ וָאר דִּי גַּאנְצֶה ווֹחֶה קְרַאנְק",
   "note": "war = הייתי. בעבר של sein משתמשים בדיבור ב-war ולא ב-Perfekt. זהה לאישה."
  },
  "s_learned_today": {
   "t": "Heute habe ich zehn neue Wörter gelernt",
-  "tr": "הוֹיטֶה הָאבֶּה אִיח צֵין נוֹיֶה וֶרְטֶר גֶּלֶרְנְט",
+  "tr": "הוֹיטֶה הָאבֶּה אִישׁ צֵין נוֹיֶה וֶרְטֶר גֶּלֶרְנְט",
   "note": "gelernt = Partizip רגיל: ge + lern + t. das Wort, ברבים die Wörter. zehn = צֵין."
  },
  "s_flew_last_year": {
   "t": "Letztes Jahr bin ich ins Ausland geflogen",
-  "tr": "לֶצְטֶס יָאר בִּין אִיח אִינְס אַאוּסְלַאנְט גֶּפְלוֹגֶן",
+  "tr": "לֶצְטֶס יָאר בִּין אִישׁ אִינְס אַאוּסְלַאנְט גֶּפְלוֹגֶן",
   "note": "פעלי תנועה לוקחים sein ולא haben: bin geflogen. ins Ausland = לחו״ל. letztes Jahr = בשנה שעברה."
  },
  "s_met_friend": {
   "t": "Ich habe auf der Straße einen alten Freund getroffen",
-  "tr": "אִיח הָאבֶּה אַאוּף דֶּר שְׁטְרָאסֶה אַיינֶן אַלְטֶן פְרוֹינְט גֶּטְרוֹפֶן",
+  "tr": "אִישׁ הָאבֶּה אַאוּף דֶּר שְׁטְרָאסֶה אַיינֶן אַלְטֶן פְרוֹינְט גֶּטְרוֹפֶן",
   "note": "treffen = לפגוש, Partizip לא רגיל: getroffen. ein alter Freund = חבר ותיק, וכמושא: einen alten Freund."
  },
  "s_rained_yesterday": {
@@ -1126,32 +1126,32 @@ LH.addItems("de", {
  },
  "s_forgot_phone": {
   "t": "Ich habe mein Handy zu Hause vergessen",
-  "tr": "אִיח הָאבֶּה מַיין הֶנְדִי צוּ הַאוּזֶה פֶרְגֶּסֶן",
+  "tr": "אִישׁ הָאבֶּה מַיין הֶנְדִי צוּ הַאוּזֶה פֶרְגֶּסֶן",
   "note": "das Handy = הטלפון הנייד בגרמנית. zu Hause = בבית. vergessen: ה-Partizip זהה למקור."
  },
  "s_travel_summer": {
   "t": "Im Sommer fahre ich in den Urlaub",
-  "tr": "אִים זוֹמֶר פָארֶה אִיח אִין דֶּן אוּרְלַאוּפּ",
+  "tr": "אִים זוֹמֶר פָארֶה אִישׁ אִין דֶּן אוּרְלַאוּפּ",
   "note": "בדיבור אומרים עתיד בהווה + מילת זמן: Im Sommer fahre ich. in den Urlaub fahren = לנסוע לחופשה."
  },
  "s_call_tomorrow": {
   "t": "Ich rufe dich morgen früh an",
-  "tr": "אִיח רוּפֶה דִּיח מוֹרְגֶן פְרִי אַן",
+  "tr": "אִישׁ רוּפֶה דִּישׁ מוֹרְגֶן פְרִי אַן",
   "note": "morgen früh = מחר בבוקר. anrufen מתפרק, an בסוף. עם werden: Ich werde dich morgen früh anrufen."
  },
  "s_start_job": {
   "t": "Nächsten Monat fange ich einen neuen Job an",
-  "tr": "נֶקְסְטֶן מוֹנָאט פַאנְגֶה אִיח אַיינֶן נוֹיֶן ג'וֹבּ אַן",
+  "tr": "נֶקְסְטֶן מוֹנָאט פַאנְגֶה אִישׁ אַיינֶן נוֹיֶן ג'וֹבּ אַן",
   "note": "anfangen מתפרק: fange ... an. nächsten Monat = בחודש הבא, בלי מילת יחס. der Job = עבודה."
  },
  "s_cook_tonight": {
   "t": "Heute Abend koche ich etwas Besonderes",
-  "tr": "הוֹיטֶה אָבֶּנְט קוֹחֶה אִיח אֶטְוַאס בֶּזוֹנְדֶרֶס",
+  "tr": "הוֹיטֶה אָבֶּנְט קוֹחֶה אִישׁ אֶטְוַאס בֶּזוֹנְדֶרֶס",
   "note": "heute Abend = הערב. etwas Besonderes = משהו מיוחד: אחרי etwas התואר באות גדולה. ההווה כאן הוא עתיד."
  },
  "s_learn_more": {
   "t": "Ich möchte noch eine Sprache lernen",
-  "tr": "אִיח מֶחְטֶה נוֹח אַיינֶה שְׁפְּרָאחֶה לֶרְנֶן",
+  "tr": "אִישׁ מֶשְׁטֶה נוֹח אַיינֶה שְׁפְּרָאחֶה לֶרְנֶן",
   "note": "möchte + מקור בסוף המשפט: lernen. noch eine = עוד אחת. die Sprache נקבה."
  },
  "s_will_rain": {
@@ -1166,12 +1166,12 @@ LH.addItems("de", {
  },
  "s_buy_car": {
   "t": "Ich habe vor, ein Auto zu kaufen",
-  "tr": "אִיח הָאבֶּה פוֹר, אַיין אַאוּטוֹ צוּ קַאוּפֶן",
+  "tr": "אִישׁ הָאבֶּה פוֹר, אַיין אַאוּטוֹ צוּ קַאוּפֶן",
   "note": "vorhaben = לתכנן, מתפרק: habe ... vor. אחריו zu + מקור: zu kaufen. das Auto = מכונית."
  },
  "s_visit_you": {
   "t": "Nächste Woche komme ich dich besuchen",
-  "tr": "נֶקְסְטֶה ווֹחֶה קוֹמֶה אִיח דִּיח בֶּזוּחֶן",
+  "tr": "נֶקְסְטֶה ווֹחֶה קוֹמֶה אִישׁ דִּישׁ בֶּזוּחֶן",
   "note": "kommen + מקור בלי zu: komme ... besuchen. nächste Woche = בשבוע הבא. הווה במובן עתיד."
  },
  "s_party_saturday": {
@@ -1181,22 +1181,22 @@ LH.addItems("de", {
  },
  "s_finish_soon": {
   "t": "Ich bin bald mit der Arbeit fertig",
-  "tr": "אִיח בִּין בַּאלְט מִיט דֶּר אַרְבַּייט פֶרְטִיח",
+  "tr": "אִישׁ בִּין בַּאלְט מִיט דֶּר אַרְבַּייט פֶרְטִישׁ",
   "note": "mit etwas fertig sein = לסיים משהו. bald = בקרוב. אחרי mit בא Dativ: mit der Arbeit."
  },
  "s_go_gym": {
   "t": "Morgen gehe ich ins Fitnessstudio",
-  "tr": "מוֹרְגֶן גֵּיאֶה אִיח אִינְס פִיטְנֶסְשְׁטוּדְיוֹ",
+  "tr": "מוֹרְגֶן גֵּיאֶה אִישׁ אִינְס פִיטְנֶסְשְׁטוּדְיוֹ",
   "note": "ins = in das, לאן (Akkusativ). Fitnessstudio כותבים עם שלוש s. ההווה עם Morgen = עתיד."
  },
  "s_think_good_idea": {
   "t": "Ich finde, das ist eine gute Idee",
-  "tr": "אִיח פִינְדֶה, דָּאס אִיסְט אַיינֶה גּוּטֶה אִידֵה",
+  "tr": "אִישׁ פִינְדֶה, דָּאס אִיסְט אַיינֶה גּוּטֶה אִידֵה",
   "note": "Ich finde = אני חושב (דעה). עם dass הפועל עובר לסוף: Ich finde, dass das eine gute Idee ist."
  },
  "s_dont_agree": {
   "t": "Ich bin nicht deiner Meinung",
-  "tr": "אִיח בִּין נִיחְט דַּיינֶר מַיינוּנְג",
+  "tr": "אִישׁ בִּין נִישְׁט דַּיינֶר מַיינוּנְג",
   "note": "מילולית 'אני לא בדעה שלך'. die Meinung = דעה. מול זר: Ich bin nicht Ihrer Meinung."
  },
  "s_like_city": {
@@ -1211,12 +1211,12 @@ LH.addItems("de", {
  },
  "s_im_tired_today": {
   "t": "Ich bin müde, weil ich viel gearbeitet habe",
-  "tr": "אִיח בִּין מִידֶה, וַייל אִיח פִיל גֶּאַרְבַּייטֶט הָאבֶּה",
+  "tr": "אִישׁ בִּין מִידֶה, וַייל אִישׁ פִיל גֶּאַרְבַּייטֶט הָאבֶּה",
   "note": "אחרי weil (כי) הפועל עובר לסוף: gearbeitet habe. müde זהה לאישה."
  },
  "s_film_boring": {
   "t": "Der Film war langweilig",
-  "tr": "דֶּר פִילְם וָאר לַאנְגְוַיילִיח",
+  "tr": "דֶּר פִילְם וָאר לַאנְגְוַיילִישׁ",
   "note": "war = היה, עבר של sein, לתיאור ולדעה. langweilig = משעמם: lang (ארוך) + Weile (זמן)."
  },
  "s_food_delicious": {
@@ -1226,37 +1226,37 @@ LH.addItems("de", {
  },
  "s_im_nervous": {
   "t": "Vor der Prüfung bin ich ein bisschen nervös",
-  "tr": "פוֹר דֶּר פְּרִיפוּנְג בִּין אִיח אַיין בִּיסְחֶן נֶרְוֶס",
+  "tr": "פוֹר דֶּר פְּרִיפוּנְג בִּין אִישׁ אַיין בִּיסְחֶן נֶרְוֶס",
   "note": "ein bisschen = קצת. vor + Dativ: vor der Prüfung. ב-nervös ה-v נשמעת ו. זהה לאישה."
  },
  "s_prefer_tea": {
   "t": "Ich trinke lieber Tee als Kaffee",
-  "tr": "אִיח טְרִינְקֶה לִיבֶּר טֵה אַלְס קָפֶה",
+  "tr": "אִישׁ טְרִינְקֶה לִיבֶּר טֵה אַלְס קָפֶה",
   "note": "lieber = 'יותר ברצון', כך אומרים 'מעדיף'. als = מאשר. גם: Ich mag Tee lieber als Kaffee."
  },
  "s_weather_nice": {
   "t": "Heute ist das Wetter herrlich",
-  "tr": "הוֹיטֶה אִיסְט דָּאס וֶטֶר הֶרְלִיח",
+  "tr": "הוֹיטֶה אִיסְט דָּאס וֶטֶר הֶרְלִישׁ",
   "note": "das Wetter = מזג האוויר. herrlich = נהדר. אחרי Heute הפועל שני: ist das Wetter."
  },
  "s_happy_for_you": {
   "t": "Ich freue mich für dich",
-  "tr": "אִיח פְרוֹיֶה מִיח פִיר דִּיח",
+  "tr": "אִישׁ פְרוֹיֶה מִישׁ פִיר דִּישׁ",
   "note": "sich freuen für = לשמוח בשביל. für + Akkusativ: dich. מול זר: für Sie. זהה לאישה."
  },
  "s_miss_home": {
   "t": "Ich habe Heimweh",
-  "tr": "אִיח הָאבֶּה הַיימְוֵוה",
+  "tr": "אִישׁ הָאבֶּה הַיימְוֵוה",
   "note": "das Heimweh = געגועים הביתה, מילולית 'כאב בית', ו'יש לי' אותו. לאדם: Ich vermisse dich."
  },
  "s_reservation": {
   "t": "Ich habe eine Reservierung auf den Namen Cohen",
-  "tr": "אִיח הָאבֶּה אַיינֶה רֶזֶרְוִירוּנְג אַאוּף דֶּן נָאמֶן קוֹהֶן",
+  "tr": "אִישׁ הָאבֶּה אַיינֶה רֶזֶרְוִירוּנְג אַאוּף דֶּן נָאמֶן קוֹהֶן",
   "note": "auf den Namen = על השם. die Reservierung = הזמנה. כאן ה-v נשמעת ו, כי זו מילה לועזית."
  },
  "s_room_two_nights": {
   "t": "Ich brauche ein Zimmer für zwei Nächte",
-  "tr": "אִיח בְּרַאוּחֶה אַיין צִימֶר פִיר צְוַויי נֶחְטֶה",
+  "tr": "אִישׁ בְּרַאוּחֶה אַיין צִימֶר פִיר צְוַויי נֶשְׁטֶה",
   "note": "brauchen = להזדקק. die Nacht, ברבים die Nächte. für zwei Nächte = לשני לילות."
  },
  "s_breakfast_included": {
@@ -1266,7 +1266,7 @@ LH.addItems("de", {
  },
  "s_how_get_airport": {
   "t": "Wie komme ich zum Flughafen?",
-  "tr": "וִי קוֹמֶה אִיח צוּם פְלוּגְהָאפֶן?",
+  "tr": "וִי קוֹמֶה אִישׁ צוּם פְלוּגְהָאפֶן?",
   "note": "מילולית 'איך אני מגיע'. zum = zu dem. der Flughafen = Flug (טיסה) + Hafen (נמל)."
  },
  "s_train_leaves": {
@@ -1291,37 +1291,37 @@ LH.addItems("de", {
  },
  "s_first_time_here": {
   "t": "Ich bin zum ersten Mal hier",
-  "tr": "אִיח בִּין צוּם אֶרְסְטֶן מָאל הִיר",
+  "tr": "אִישׁ בִּין צוּם אֶרְסְטֶן מָאל הִיר",
   "note": "zum ersten Mal = בפעם הראשונה. das Mal = פעם. מילולית 'אני בפעם הראשונה כאן'."
  },
  "s_recommend_place": {
   "t": "Welche Sehenswürdigkeit können Sie mir empfehlen?",
-  "tr": "וֶלְחֶה זֵיאֶנְסְוִירְדִיחְקַייט קֶנֶן זִי מִיר אֶמְפְּפֵלֶן?",
+  "tr": "וֶלְשֶׁה זֵיאֶנְסְוִירְדִיחְקַייט קֶנֶן זִי מִיר אֶמְפְּפֵלֶן?",
   "note": "die Sehenswürdigkeit = אתר ששווה לראות ('ראוי לראייה'). empfehlen = להמליץ, במקור בסוף. Sie = נימוסי."
  },
  "s_check_out": {
   "t": "Um wie viel Uhr muss ich das Zimmer verlassen?",
-  "tr": "אוּם וִי פִיל אוּר מוּס אִיח דָּאס צִימֶר פֶרְלַאסֶן?",
+  "tr": "אוּם וִי פִיל אוּר מוּס אִישׁ דָּאס צִימֶר פֶרְלַאסֶן?",
   "note": "um wie viel Uhr = באיזו שעה. müssen + מקור בסוף: verlassen = לעזוב. במלון גם: Wann ist der Check-out?"
  },
  "s_lost_bag": {
   "t": "Mein Koffer ist nicht angekommen",
-  "tr": "מַיין קוֹפֶר אִיסְט נִיחְט אַנְגֶּקוֹמֶן",
+  "tr": "מַיין קוֹפֶר אִיסְט נִישְׁט אַנְגֶּקוֹמֶן",
   "note": "ankommen = להגיע, פועל תנועה עם sein: ist angekommen. ה-ge נכנס באמצע: an-ge-kommen."
  },
  "s_phone_broken": {
   "t": "Mein Handy funktioniert nicht",
-  "tr": "מַיין הֶנְדִי פוּנְקְצְיוֹנִירְט נִיחְט",
+  "tr": "מַיין הֶנְדִי פוּנְקְצְיוֹנִירְט נִישְׁט",
   "note": "das Handy = הנייד. funktionieren = לעבוד (מכשיר). nicht בסוף. שבור: kaputt."
  },
  "s_need_pharmacy": {
   "t": "Ich suche eine Apotheke",
-  "tr": "אִיח זוּחֶה אַיינֶה אָפּוֹטֵקֶה",
+  "tr": "אִישׁ זוּחֶה אַיינֶה אָפּוֹטֵקֶה",
   "note": "suchen = לחפש. die Apotheke = בית מרקחת, נקבה ולכן eine. th נשמע ט פשוטה."
  },
  "s_feel_bad": {
   "t": "Mir geht es nicht gut",
-  "tr": "מִיר גֵּיט אֶס נִיחְט גּוּט",
+  "tr": "מִיר גֵּיט אֶס נִישְׁט גּוּט",
   "note": "מילולית 'לי זה הולך לא טוב': mir ב-Dativ, כמו ב-Wie geht's? בחילה: Mir ist schlecht."
  },
  "s_call_police": {
@@ -1331,7 +1331,7 @@ LH.addItems("de", {
  },
  "s_wrong_order": {
   "t": "Das habe ich nicht bestellt",
-  "tr": "דָּאס הָאבֶּה אִיח נִיחְט בֶּשְׁטֶלְט",
+  "tr": "דָּאס הָאבֶּה אִישׁ נִישְׁט בֶּשְׁטֶלְט",
   "note": "bestellen = להזמין, Partizip בלי ge-: bestellt. Das בהתחלה להדגשה: 'את זה לא הזמנתי'."
  },
  "s_no_hot_water": {
@@ -1346,12 +1346,12 @@ LH.addItems("de", {
  },
  "s_missed_bus": {
   "t": "Ich habe den Bus verpasst",
-  "tr": "אִיח הָאבֶּה דֶּן בּוּס פֶרְפַּאסְט",
+  "tr": "אִישׁ הָאבֶּה דֶּן בּוּס פֶרְפַּאסְט",
   "note": "verpassen = לפספס, Partizip בלי ge-: verpasst. der Bus כמושא: den Bus."
  },
  "s_speak_slowly_pls": {
   "t": "Können Sie bitte langsamer sprechen?",
-  "tr": "קֶנֶן זִי בִּיטֶה לַאנְגְזָאמֶר שְׁפְּרֶחֶן?",
+  "tr": "קֶנֶן זִי בִּיטֶה לַאנְגְזָאמֶר שְׁפְּרֶשֶׁן?",
   "note": "langsamer = יותר לאט: הסיומת -er = יותר. Können Sie = נימוסי. sprechen במקור בסוף."
  },
  "s_where_toilet_pls": {
@@ -1361,42 +1361,42 @@ LH.addItems("de", {
  },
  "s_lost_way": {
   "t": "Ich habe mich verlaufen, können Sie mir helfen?",
-  "tr": "אִיח הָאבֶּה מִיח פֶרְלַאוּפֶן, קֶנֶן זִי מִיר הֶלְפֶן?",
+  "tr": "אִישׁ הָאבֶּה מִישׁ פֶרְלַאוּפֶן, קֶנֶן זִי מִיר הֶלְפֶן?",
   "note": "sich verlaufen = ללכת לאיבוד ברגל, פועל חוזר עם haben. ברכב: sich verfahren. זהה לאישה."
  },
  "s_allergic": {
   "t": "Ich bin allergisch gegen Nüsse",
-  "tr": "אִיח בִּין אַלֶרְגִּישׁ גֶּגֶן נִיסֶה",
+  "tr": "אִישׁ בִּין אַלֶרְגִּישׁ גֶּגֶן נִיסֶה",
   "note": "allergisch gegen = אלרגי ל- (מילולית 'נגד'). die Nuss, ברבים die Nüsse. זהה לאישה."
  },
  "s_meeting_ten": {
   "t": "Ich habe um zehn ein Meeting",
-  "tr": "אִיח הָאבֶּה אוּם צֵין אַיין מִיטִינְג",
+  "tr": "אִישׁ הָאבֶּה אוּם צֵין אַיין מִיטִינְג",
   "note": "בעבודה אומרים das Meeting או die Besprechung. um zehn = בעשר. פגישה אישית או אצל רופא: der Termin."
  },
  "s_work_from_home": {
   "t": "Heute arbeite ich von zu Hause",
-  "tr": "הוֹיטֶה אַרְבַּייטֶה אִיח פוֹן צוּ הַאוּזֶה",
+  "tr": "הוֹיטֶה אַרְבַּייטֶה אִישׁ פוֹן צוּ הַאוּזֶה",
   "note": "von zu Hause = מהבית. אחרי Heute הפועל שני: arbeite ich. בעבודה אומרים גם: Ich bin im Homeoffice."
  },
  "s_send_email": {
   "t": "Ich schicke dir eine E-Mail",
-  "tr": "אִיח שִׁיקֶה דִּיר אַיינֶה אִי-מֵייל",
+  "tr": "אִישׁ שִׁיקֶה דִּיר אַיינֶה אִי-מֵייל",
   "note": "schicken = לשלוח. dir = לך (Dativ). die E-Mail נקבה. ההווה משמש לעתיד קרוב."
  },
  "s_busy_now": {
   "t": "Ich habe gerade keine Zeit, wir reden später",
-  "tr": "אִיח הָאבֶּה גֶּרָאדֶה קַיינֶה צַייט, וִיר רֵדֶן שְׁפֶּטֶר",
+  "tr": "אִישׁ הָאבֶּה גֶּרָאדֶה קַיינֶה צַייט, וִיר רֵדֶן שְׁפֶּטֶר",
   "note": "מילולית 'אין לי עכשיו זמן', כך אומרים 'עסוק'. gerade = כרגע. wir reden später = נדבר אחר כך."
  },
  "s_study_university": {
   "t": "Ich studiere an der Universität",
-  "tr": "אִיח שְׁטוּדִירֶה אַן דֶּר אוּנִיוֶרְזִיטֶט",
+  "tr": "אִישׁ שְׁטוּדִירֶה אַן דֶּר אוּנִיוֶרְזִיטֶט",
   "note": "studieren = ללמוד באוניברסיטה, lernen = ללמוד חומר. an der Universität = באוניברסיטה (Dativ)."
  },
  "s_exam_tomorrow": {
   "t": "Ich habe morgen eine Prüfung",
-  "tr": "אִיח הָאבֶּה מוֹרְגֶן אַיינֶה פְּרִיפוּנְג",
+  "tr": "אִישׁ הָאבֶּה מוֹרְגֶן אַיינֶה פְּרִיפוּנְג",
   "note": "die Prüfung = מבחן, נקבה. morgen = מחר, אבל der Morgen = בוקר. בגרמנית הזמן בא לפני המושא."
  },
  "s_boss_nice": {
@@ -1406,7 +1406,7 @@ LH.addItems("de", {
  },
  "s_finish_five": {
   "t": "Ich habe um fünf Feierabend",
-  "tr": "אִיח הָאבֶּה אוּם פִינְף פַייֶרְאָבֶּנְט",
+  "tr": "אִישׁ הָאבֶּה אוּם פִינְף פַייֶרְאָבֶּנְט",
   "note": "der Feierabend = סוף יום העבודה, מילה גרמנית אהובה. אפשר גם: Ich höre um fünf auf zu arbeiten."
  },
  "s_new_project": {
@@ -1416,7 +1416,7 @@ LH.addItems("de", {
  },
  "s_need_day_off": {
   "t": "Ich brauche einen Tag frei",
-  "tr": "אִיח בְּרַאוּחֶה אַיינֶן טָאק פְרַיי",
+  "tr": "אִישׁ בְּרַאוּחֶה אַיינֶן טָאק פְרַיי",
   "note": "einen Tag frei = יום חופש. der Tag כמושא: einen Tag. רשמי יותר: einen Tag Urlaub nehmen."
  },
  "s_good_job": {
@@ -1426,12 +1426,12 @@ LH.addItems("de", {
  },
  "s_late_work": {
   "t": "Ich bin bis spät bei der Arbeit geblieben",
-  "tr": "אִיח בִּין בִּיס שְׁפֶּט בַּיי דֶּר אַרְבַּייט גֶּבְּלִיבֶּן",
+  "tr": "אִישׁ בִּין בִּיס שְׁפֶּט בַּיי דֶּר אַרְבַּייט גֶּבְּלִיבֶּן",
   "note": "bleiben = להישאר, ב-Perfekt עם sein: bin geblieben. bis spät = עד מאוחר. bei der Arbeit = בעבודה."
  },
  "s_try_on": {
   "t": "Kann ich das anprobieren?",
-  "tr": "קַאן אִיח דָּאס אַנְפְּרוֹבִּירֶן?",
+  "tr": "קַאן אִישׁ דָּאס אַנְפְּרוֹבִּירֶן?",
   "note": "anprobieren = למדוד בגד. kann ich + מקור בסוף. תא המדידה: die Umkleidekabine."
  },
  "s_bigger_size": {
@@ -1441,7 +1441,7 @@ LH.addItems("de", {
  },
  "s_just_looking2": {
   "t": "Danke, ich schaue nur",
-  "tr": "דַּנְקֶה, אִיח שַׁאוּאֶה נוּר",
+  "tr": "דַּנְקֶה, אִישׁ שַׁאוּאֶה נוּר",
   "note": "schauen = להסתכל. nur = רק. בגרמנית אין צורת 'עכשיו', ההווה מספיק. גם: Ich schaue mich nur um."
  },
  "s_how_much_all": {
@@ -1451,7 +1451,7 @@ LH.addItems("de", {
  },
  "s_pay_cash": {
   "t": "Ich zahle bar",
-  "tr": "אִיח צָאלֶה בָּאר",
+  "tr": "אִישׁ צָאלֶה בָּאר",
   "note": "bar = במזומן. בכרטיס: mit Karte. בגרמניה עדיין משלמים הרבה במזומן."
  },
  "s_table_window": {
@@ -1466,7 +1466,7 @@ LH.addItems("de", {
  },
  "s_dish_recommend": {
   "t": "Was ist hier das beste Gericht?",
-  "tr": "וָאס אִיסְט הִיר דָּאס בֶּסְטֶה גֶּרִיחְט?",
+  "tr": "וָאס אִיסְט הִיר דָּאס בֶּסְטֶה גֶּרִישְׁט?",
   "note": "das Gericht = מנה, וגם בית משפט. das beste = הכי טוב. אפשר גם: Was empfehlen Sie?"
  },
  "s_split_bill": {
@@ -1481,7 +1481,7 @@ LH.addItems("de", {
  },
  "s_return_item": {
   "t": "Ich möchte das zurückgeben",
-  "tr": "אִיח מֶחְטֶה דָּאס צוּרִיקְגֵּיבֶּן",
+  "tr": "אִישׁ מֶשְׁטֶה דָּאס צוּרִיקְגֵּיבֶּן",
   "note": "zurückgeben = להחזיר: zurück (בחזרה) + geben (לתת). möchte = הייתי רוצה. עם קבלה: mit dem Kassenbon."
  },
  "s_open_until": {

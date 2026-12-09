@@ -86,7 +86,7 @@ LH.addItems("de", {
  },
  "p_v_nice_meeting_you": {
   "t": "Schön, dich kennengelernt zu haben!",
-  "tr": "שֶׁן דִּיח קֶנֶנְגֶּלֶרְנְט צוּ הָאבֶּן!",
+  "tr": "שֶׁן דִּישׁ קֶנֶנְגֶּלֶרְנְט צוּ הָאבֶּן!",
   "card": {
    "when": "כשנפרדים ממישהו שהכרת עכשיו, בסוף הפגישה.",
    "not": "בהיכרות עצמה אומרים רק Freut mich!",
@@ -96,7 +96,7 @@ LH.addItems("de", {
  },
  "p_v_good_seeing_you": {
   "t": "Schön, dich mal wieder zu sehen!",
-  "tr": "שֶׁן, דִּיח מָאל וִידֶר צוּ זֵיֶן!",
+  "tr": "שֶׁן, דִּישׁ מָאל וִידֶר צוּ זֵיֶן!",
   "card": {
    "when": "כשפוגשים חבר שלא ראית זמן מה ושמחים באמת.",
    "mem": "sehen = לראות, s בהתחלה נשמעת ז וה-h לא נשמעת: זֵיֶן."
@@ -178,7 +178,7 @@ LH.addItems("de", {
  },
  "p_v_finally_here": {
   "t": "Endlich bist du da!",
-  "tr": "אֶנְטְלִיח בִּיסְט דוּ דָּא!",
+  "tr": "אֶנְטְלִישׁ בִּיסְט דוּ דָּא!",
   "card": {
    "when": "כשחבר שחיכינו לו הגיע אחרי איחור או נסיעה ארוכה.",
    "mem": "endlich = סוף סוף, מ-Ende (סוף). הפועל bist בא שני, מיד אחרי endlich."
@@ -186,7 +186,7 @@ LH.addItems("de", {
  },
  "p_v_long_time_no_talk": {
   "t": "Wir haben uns lange nicht gesprochen",
-  "tr": "וִיר הָאבֶּן אוּנְס לַאנְגֶה נִיחְט גֶּשְׁפְּרוֹחֶן",
+  "tr": "וִיר הָאבֶּן אוּנְס לַאנְגֶה נִישְׁט גֶּשְׁפְּרוֹחֶן",
   "card": {
    "when": "כשמתקשרים או כותבים לחבר אחרי הרבה זמן שלא דיברתם.",
    "mem": "sprechen = לדבר. sp נשמע שְׁפּ גם באמצע: גֶּשְׁפְּרוֹחֶן. lange = זמן רב, כמו long."
@@ -194,7 +194,7 @@ LH.addItems("de", {
  },
  "p_v_glad_you_came": {
   "t": "Ich freue mich, dass du gekommen bist",
-  "tr": "אִיח פְרוֹיֶה מִיח דָּאס דוּ גֶּקוֹמֶן בִּיסְט",
+  "tr": "אִישׁ פְרוֹיֶה מִישׁ דָּאס דוּ גֶּקוֹמֶן בִּיסְט",
   "card": {
    "when": "כשאורח מגיע אליך ואתה רוצה להראות שאתה שמח.",
    "reg": "אותו משפט לגבר ולאישה, ולא משנה מי הגיע.",
@@ -238,7 +238,7 @@ LH.addItems("de", {
  },
  "p_v_sorry_woke_you": {
   "t": "Entschuldige, dass ich dich geweckt habe",
-  "tr": "אֶנְטְשׁוּלְדִיגֶה דָּאס אִיח דִּיח גֶּוֶקְט הָאבֶּה",
+  "tr": "אֶנְטְשׁוּלְדִיגֶה דָּאס אִישׁ דִּישׁ גֶּוֶקְט הָאבֶּה",
   "card": {
    "when": "כשמתקשרים או נכנסים ומבינים שהערת מישהו משינה.",
    "mem": "wecken = להעיר, ומכאן der Wecker = שעון מעורר."
@@ -255,7 +255,7 @@ LH.addItems("de", {
  },
  "p_v_forgot_your_name": {
   "t": "Entschuldige, ich habe deinen Namen vergessen",
-  "tr": "אֶנְטְשׁוּלְדִיגֶה אִיח הָאבֶּה דַּיינֶן נָאמֶן פֶרְגֶּסֶן",
+  "tr": "אֶנְטְשׁוּלְדִיגֶה אִישׁ הָאבֶּה דַּיינֶן נָאמֶן פֶרְגֶּסֶן",
   "card": {
    "when": "כשפוגשים מישהו שהכרתם ושכחתם איך קוראים לו.",
    "mem": "vergessen = לשכוח, v נשמעת פ: פֶרְגֶּסֶן. כמו 'פארגעסן' ביידיש."
@@ -312,7 +312,7 @@ LH.addItems("de", {
  },
  "p_v_youre_right": {
   "t": "Du hast recht",
-  "tr": "דוּ הָאסְט רֶחְט",
+  "tr": "דוּ הָאסְט רֶשְׁט",
   "card": {
    "when": "כשמודים שמישהו צודק, בוויכוח או בשיחה רגילה.",
    "not": "לזר או לבוס: Sie haben recht.",
@@ -330,7 +330,7 @@ LH.addItems("de", {
  },
  "p_v_sorry_didnt_see": {
   "t": "Entschuldigung, ich hab dich nicht gesehen",
-  "tr": "אֶנְטְשׁוּלְדִיגוּנְג אִיח הָאבּ דִּיח נִיחְט גֶּזֵיֶן",
+  "tr": "אֶנְטְשׁוּלְדִיגוּנְג אִישׁ הָאבּ דִּישׁ נִישְׁט גֶּזֵיֶן",
   "card": {
    "when": "כשנתקלים במישהו או שוכחים להגיד לו שלום כי לא שמנו לב.",
    "mem": "ich hab = ich habe בדיבור. gesehen = ראיתי, והוא בסוף המשפט."
@@ -338,7 +338,7 @@ LH.addItems("de", {
  },
  "p_v_sorry_by_accident": {
   "t": "Entschuldigung, das war keine Absicht",
-  "tr": "אֶנְטְשׁוּלְדִיגוּנְג דָּאס וָאר קַיינֶה אָפְּזִיחְט",
+  "tr": "אֶנְטְשׁוּלְדִיגוּנְג דָּאס וָאר קַיינֶה אָפְּזִישְׁט",
   "card": {
    "when": "כשפגעת, שברת או שלחת משהו בלי כוונה.",
    "mem": "die Absicht = כוונה: 'זו לא הייתה כוונה'. אפשר גם: aus Versehen = בטעות."
@@ -354,7 +354,7 @@ LH.addItems("de", {
  },
  "p_v_can_i_ask_favor": {
   "t": "Kann ich dich um einen Gefallen bitten?",
-  "tr": "קָאן אִיח דִּיח אוּם אַיינֶן גֶּפָאלֶן בִּיטֶן?",
+  "tr": "קָאן אִישׁ דִּישׁ אוּם אַיינֶן גֶּפָאלֶן בִּיטֶן?",
   "card": {
    "when": "לפני שמבקשים מחבר או משכן משהו שדורש מעט מאמץ.",
    "not": "לזר: Kann ich Sie um einen Gefallen bitten?",
@@ -363,7 +363,7 @@ LH.addItems("de", {
  },
  "p_v_is_this_for_me": {
   "t": "Ist das für mich?",
-  "tr": "אִיסְט דָּאס פִיר מִיח?",
+  "tr": "אִיסְט דָּאס פִיר מִישׁ?",
   "card": {
    "when": "כשמושיטים לך מתנה, צלחת או חבילה ואתה לא בטוח שזה בשבילך.",
    "mem": "für mich = בשבילי. בשאלה הפועל קופץ להתחלה: Ist das...?"
@@ -388,7 +388,7 @@ LH.addItems("de", {
  },
  "p_v_sorry_calling_late": {
   "t": "Entschuldige, dass ich so spät anrufe",
-  "tr": "אֶנְטְשׁוּלְדִיגֶה דָּאס אִיח זוֹ שְׁפֶּט אָנְרוּפֶה",
+  "tr": "אֶנְטְשׁוּלְדִיגֶה דָּאס אִישׁ זוֹ שְׁפֶּט אָנְרוּפֶה",
   "card": {
    "when": "כשמתקשרים לחבר בשעה מאוחרת בלילה.",
    "mem": "spät = מאוחר, sp בהתחלה נשמע שְׁפּ. אחרי dass הפועל anrufe בסוף."
@@ -405,7 +405,7 @@ LH.addItems("de", {
  },
  "p_v_dont_want_to_bother": {
   "t": "Ich will nicht stören",
-  "tr": "אִיח וִיל נִיחְט שְׁטֶרֶן",
+  "tr": "אִישׁ וִיל נִישְׁט שְׁטֶרֶן",
   "card": {
    "when": "כשנכנסים לחדר או מתקשרים ולא רוצים להפריע.",
    "mem": "stören = להפריע. על דלת במלון: Bitte nicht stören."
@@ -413,7 +413,7 @@ LH.addItems("de", {
  },
  "p_v_may_i_use_toilet": {
   "t": "Darf ich mal die Toilette benutzen?",
-  "tr": "דַּארְף אִיח מָאל דִּי טוֹאָלֶטֶה בֶּנוּצֶן?",
+  "tr": "דַּארְף אִישׁ מָאל דִּי טוֹאָלֶטֶה בֶּנוּצֶן?",
   "card": {
    "when": "בבית של מישהו, בבית קפה או בחנות כשצריך שירותים.",
    "mem": "darf ich = מותר לי. mal מרכך את הבקשה. die Toilette נשמע טוֹאָלֶטֶה."
@@ -421,7 +421,7 @@ LH.addItems("de", {
  },
  "p_v_im_from_haifa": {
   "t": "Ich komme aus Haifa",
-  "tr": "אִיח קוֹמֶה אַאוּס הַייפָה",
+  "tr": "אִישׁ קוֹמֶה אַאוּס הַייפָה",
   "card": {
    "when": "כשמציגים את עצמך ואומרים מאיפה אתה בארץ.",
    "mem": "'אני בא מחיפה'. aus = מ (מקום). ai נשמע אַיי, ו-H נשמעת."
@@ -429,15 +429,15 @@ LH.addItems("de", {
  },
  "p_v_im_thirty": {
   "t": "Ich bin dreißig",
-  "tr": "אִיח בִּין דְּרַייסִיח",
+  "tr": "אִישׁ בִּין דְּרַייסִישׁ",
   "card": {
    "when": "כשאומרים בן כמה אתה.",
-   "mem": "ß נשמעת ס, ו-ig בסוף נשמע אִיח. אפשר להוסיף: dreißig Jahre alt."
+   "mem": "ß נשמעת ס, ו-ig בסוף נשמע אִישׁ. אפשר להוסיף: dreißig Jahre alt."
   }
  },
  "p_v_im_engineer": {
   "t": "Ich bin Ingenieur",
-  "tr": "אִיח בִּין אִינְזֶ'נְיֶר",
+  "tr": "אִישׁ בִּין אִינְזֶ'נְיֶר",
   "card": {
    "when": "כשמספרים מה המקצוע שלך.",
    "reg": "אישה אומרת: Ich bin Ingenieurin (אִינְזֶ'נְיֶרִין).",
@@ -446,7 +446,7 @@ LH.addItems("de", {
  },
  "p_v_work_in_bank": {
   "t": "Ich arbeite bei einer Bank",
-  "tr": "אִיח אַרְבַּייטֶה בַּיי אַיינֶר בַּאנְק",
+  "tr": "אִישׁ אַרְבַּייטֶה בַּיי אַיינֶר בַּאנְק",
   "card": {
    "when": "כשמספרים איפה אתה עובד.",
    "mem": "arbeiten = לעבוד. bei + מקום עבודה. die Bank, נקבה, ולכן einer."
@@ -454,7 +454,7 @@ LH.addItems("de", {
  },
  "p_v_work_in_restaurant": {
   "t": "Ich arbeite in einem Restaurant",
-  "tr": "אִיח אַרְבַּייטֶה אִין אַיינֶם רֶסְטוֹרָאנְג",
+  "tr": "אִישׁ אַרְבַּייטֶה אִין אַיינֶם רֶסְטוֹרָאנְג",
   "card": {
    "when": "כשמספרים שאתה עובד במסעדה, כמלצר, טבח או מנהל.",
    "mem": "das Restaurant בא מצרפתית, וגרמנים אומרים בסוף -אנג: רֶסְטוֹרָאנְג."
@@ -462,7 +462,7 @@ LH.addItems("de", {
  },
  "p_v_have_daughter": {
   "t": "Ich habe eine Tochter",
-  "tr": "אִיח הָאבֶּה אַיינֶה טוֹחְטֶר",
+  "tr": "אִישׁ הָאבֶּה אַיינֶה טוֹחְטֶר",
   "card": {
    "when": "כשמספרים לחבר חדש על המשפחה.",
    "mem": "die Tochter = בת, קרוב ל-daughter. ch אחרי o נשמע ח: טוֹחְטֶר."
@@ -470,7 +470,7 @@ LH.addItems("de", {
  },
  "p_v_have_son": {
   "t": "Ich habe einen Sohn",
-  "tr": "אִיח הָאבֶּה אַיינֶן זוֹן",
+  "tr": "אִישׁ הָאבֶּה אַיינֶן זוֹן",
   "card": {
    "when": "כשמספרים לחבר חדש על המשפחה.",
    "mem": "der Sohn = בן, כמו son. einen כי הוא זכר והוא מה ש'יש לי'."
@@ -478,7 +478,7 @@ LH.addItems("de", {
  },
  "p_v_no_children": {
   "t": "Ich habe keine Kinder",
-  "tr": "אִיח הָאבֶּה קַיינֶה קִינְדֶר",
+  "tr": "אִישׁ הָאבֶּה קַיינֶה קִינְדֶר",
   "card": {
    "when": "כששואלים אותך אם יש לך ילדים ואין.",
    "mem": "לפני שם עצם שוללים עם kein, לא עם nicht: keine Kinder."
@@ -486,7 +486,7 @@ LH.addItems("de", {
  },
  "p_v_have_sister": {
   "t": "Ich habe eine Schwester",
-  "tr": "אִיח הָאבֶּה אַיינֶה שְׁוֶסְטֶר",
+  "tr": "אִישׁ הָאבֶּה אַיינֶה שְׁוֶסְטֶר",
   "card": {
    "when": "כשמספרים כמה אחים ואחיות יש לך.",
    "mem": "die Schwester = אחות, כמו sister. sch נשמע שׁ, ו-w נשמעת ו."
@@ -527,7 +527,7 @@ LH.addItems("de", {
  },
  "p_v_speak_arabic": {
   "t": "Ich spreche Arabisch",
-  "tr": "אִיח שְׁפְּרֶחֶה אָרָאבִּישׁ",
+  "tr": "אִישׁ שְׁפְּרֶשֶׁה אָרָאבִּישׁ",
   "card": {
    "when": "כשמספרים אילו שפות אתה יודע.",
    "not": "'מדבר קצת' = Ich spreche ein bisschen Arabisch.",
@@ -536,7 +536,7 @@ LH.addItems("de", {
  },
  "p_v_speak_french": {
   "t": "Ich spreche Französisch",
-  "tr": "אִיח שְׁפְּרֶחֶה פְרַנְצֶזִישׁ",
+  "tr": "אִישׁ שְׁפְּרֶשֶׁה פְרַנְצֶזִישׁ",
   "card": {
    "when": "כשמספרים אילו שפות אתה יודע.",
    "mem": "Französisch = צרפתית. z נשמעת צ, ו-ö נשמעת אֶ עגולה."
@@ -561,7 +561,7 @@ LH.addItems("de", {
  },
  "p_v_here_to_study": {
   "t": "Ich bin zum Studieren hier",
-  "tr": "אִיח בִּין צוּם שְׁטוּדִירֶן הִיר",
+  "tr": "אִישׁ בִּין צוּם שְׁטוּדִירֶן הִיר",
   "card": {
    "when": "כשמספרים למה הגעת לעיר או למדינה.",
    "mem": "st בתחילת מילה נשמע שְׁט: שְׁטוּדִירֶן. hier = פה, כמו here."
@@ -569,7 +569,7 @@ LH.addItems("de", {
  },
  "p_v_lived_here_a_year": {
   "t": "Ich wohne schon seit einem Jahr hier",
-  "tr": "אִיח ווֹנֶה שׁוֹן זַייט אַיינֶם יָאר הִיר",
+  "tr": "אִישׁ ווֹנֶה שׁוֹן זַייט אַיינֶם יָאר הִיר",
   "card": {
    "when": "כשמספרים כמה זמן אתה גר במקום.",
    "mem": "seit + זמן = 'כבר', והפועל בהווה, כמו בעברית. das Jahr = שנה, כמו year."
@@ -586,7 +586,7 @@ LH.addItems("de", {
  },
  "p_v_not_from_here": {
   "t": "Ich bin nicht von hier",
-  "tr": "אִיח בִּין נִיחְט פוֹן הִיר",
+  "tr": "אִישׁ בִּין נִישְׁט פוֹן הִיר",
   "card": {
    "when": "כשאומרים שאתה תייר או זר באזור.",
    "mem": "nicht בא אחרי הפועל, לא לפניו כמו בעברית: bin nicht."
@@ -602,7 +602,7 @@ LH.addItems("de", {
  },
  "p_v_arrived_yesterday": {
   "t": "Ich bin gestern angekommen",
-  "tr": "אִיח בִּין גֶּסְטֶרְן אָנְגֶּקוֹמֶן",
+  "tr": "אִישׁ בִּין גֶּסְטֶרְן אָנְגֶּקוֹמֶן",
   "card": {
    "when": "כשעונים על 'מתי הגעת'.",
    "reg": "אותו משפט לגבר ולאישה, בגרמנית הפועל לא משתנה.",
@@ -611,7 +611,7 @@ LH.addItems("de", {
  },
  "p_v_like_to_cook": {
   "t": "Ich koche gern",
-  "tr": "אִיח קוֹחֶה גֶּרְן",
+  "tr": "אִישׁ קוֹחֶה גֶּרְן",
   "card": {
    "when": "כשמדברים על תחביבים ומה אתה אוהב לעשות.",
    "mem": "gern אחרי הפועל = 'בכיף'. כך אומרים 'אני אוהב לעשות': ich koche gern."
@@ -644,7 +644,7 @@ LH.addItems("de", {
  },
  "p_v_leaving_now": {
   "t": "Ich gehe jetzt los",
-  "tr": "אִיח גֵּיֶה יֶצְט לוֹס",
+  "tr": "אִישׁ גֵּיֶה יֶצְט לוֹס",
   "card": {
    "when": "כשאתה יוצא מהבית או מהמשרד ומודיע על כך.",
    "mem": "losgehen = לצאת לדרך, ו-los נזרק לסוף. jetzt = עכשיו, j נשמעת י."
@@ -652,7 +652,7 @@ LH.addItems("de", {
  },
  "p_v_still_at_work": {
   "t": "Ich bin noch bei der Arbeit",
-  "tr": "אִיח בִּין נוֹח בַּיי דֶּר אַרְבַּייט",
+  "tr": "אִישׁ בִּין נוֹח בַּיי דֶּר אַרְבַּייט",
   "card": {
    "when": "כשמודיעים לחבר או למשפחה שעוד לא סיימת ביום עבודה.",
    "mem": "noch = עדיין, עוד. ch אחרי o נשמע ח: נוֹח."
@@ -677,7 +677,7 @@ LH.addItems("de", {
  },
  "p_v_going_to_sleep": {
   "t": "Ich gehe schlafen",
-  "tr": "אִיח גֵּיֶה שְׁלָאפֶן",
+  "tr": "אִישׁ גֵּיֶה שְׁלָאפֶן",
   "card": {
    "when": "כשמודיעים שאתה הולך לישון.",
    "mem": "schlafen = לישון, כמו sleep. אחרי gehen בא פועל בלי zu."
@@ -709,7 +709,7 @@ LH.addItems("de", {
  },
  "p_v_back_late": {
   "t": "Ich komme spät zurück",
-  "tr": "אִיח קוֹמֶה שְׁפֶּט צוּרִיק",
+  "tr": "אִישׁ קוֹמֶה שְׁפֶּט צוּרִיק",
   "card": {
    "when": "כשמודיעים למשפחה או לשותף שתחזור הביתה מאוחר.",
    "mem": "zurückkommen = לחזור, ו-zurück נזרק לסוף. בגרמנית אומרים בהווה גם על אחר כך."
@@ -717,7 +717,7 @@ LH.addItems("de", {
  },
  "p_v_remind_me": {
   "t": "Erinner mich daran",
-  "tr": "אֶרִינֶר מִיח דָּארָאן",
+  "tr": "אֶרִינֶר מִישׁ דָּארָאן",
   "card": {
    "when": "כשמבקשים מחבר שיזכיר לך משהו חשוב בהמשך.",
    "mem": "erinnern = להזכיר, מ-inner (פנימה). daran = 'על זה'."
@@ -725,7 +725,7 @@ LH.addItems("de", {
  },
  "p_v_i_dont_want": {
   "t": "Ich will nicht",
-  "tr": "אִיח וִיל נִיחְט",
+  "tr": "אִישׁ וִיל נִישְׁט",
   "card": {
    "when": "כשמסרבים להצעה או לבקשה.",
    "not": "בנימוס: Nein, danke.",
@@ -743,7 +743,7 @@ LH.addItems("de", {
  },
  "p_v_want_to_rest": {
   "t": "Ich will mich ausruhen",
-  "tr": "אִיח וִיל מִיח אַאוּסְרוּאֶן",
+  "tr": "אִישׁ וִיל מִישׁ אַאוּסְרוּאֶן",
   "card": {
    "when": "כשאתה עייף ורוצה להפסיק ולנוח.",
    "mem": "sich ausruhen = לנוח, ממש 'להנפיש את עצמי': mich. die Ruhe = שקט."
@@ -792,7 +792,7 @@ LH.addItems("de", {
  },
  "p_v_coming_with_you": {
   "t": "Ich komme mit",
-  "tr": "אִיח קוֹמֶה מִיט",
+  "tr": "אִישׁ קוֹמֶה מִיט",
   "card": {
    "when": "כשמחליטים להצטרף למישהו שהולך למקום.",
    "mem": "mitkommen = לבוא עם. מספיק mit בסוף, בלי 'איתך'."
@@ -808,7 +808,7 @@ LH.addItems("de", {
  },
  "p_v_cant_find_it": {
   "t": "Ich finde es nicht",
-  "tr": "אִיח פִינְדֶה אֶס נִיחְט",
+  "tr": "אִישׁ פִינְדֶה אֶס נִישְׁט",
   "card": {
    "when": "כשמחפשים חפץ או משהו בחנות ולא מוצאים.",
    "mem": "finden = למצוא, כמו find. על דבר זכר: Ich finde ihn nicht."
@@ -816,7 +816,7 @@ LH.addItems("de", {
  },
  "p_v_is_it_ready": {
   "t": "Ist es fertig?",
-  "tr": "אִיסְט אֶס פֶרְטִיח?",
+  "tr": "אִיסְט אֶס פֶרְטִישׁ?",
   "card": {
    "when": "כשמחכים לאוכל, לתיקון או לאדם ושואלים אם זה מוכן.",
    "mem": "fertig = מוכן וגם גמור. Ich bin fertig = סיימתי, או 'אני גמור'."
@@ -824,10 +824,10 @@ LH.addItems("de", {
  },
  "p_v_when_you_finish": {
   "t": "Wann bist du fertig?",
-  "tr": "וָאן בִּיסְט דוּ פֶרְטִיח?",
+  "tr": "וָאן בִּיסְט דוּ פֶרְטִישׁ?",
   "card": {
    "when": "כשמחכים לחבר שיסיים משהו ורוצים לתאם.",
-   "mem": "בגרמנית שואלים 'מתי אתה גמור'. fertig = סיימתי, ig בסוף נשמע אִיח."
+   "mem": "בגרמנית שואלים 'מתי אתה גמור'. fertig = סיימתי, ig בסוף נשמע אִישׁ."
   }
  },
  "p_v_ticket_price": {
@@ -840,7 +840,7 @@ LH.addItems("de", {
  },
  "p_v_want_two": {
   "t": "Ich hätte gern zwei",
-  "tr": "אִיח הֶטֶּה גֶּרְן צְוַויי",
+  "tr": "אִישׁ הֶטֶּה גֶּרְן צְוַויי",
   "card": {
    "when": "כשמזמינים או קונים שני פריטים מאותו דבר.",
    "mem": "Ich hätte gern = 'הייתי רוצה', הדרך המנומסת לקנות. zwei = שתיים, z נשמעת צ."
@@ -856,7 +856,7 @@ LH.addItems("de", {
  },
  "p_v_something_for_headache": {
   "t": "Ich brauche etwas gegen Kopfschmerzen",
-  "tr": "אִיח בְּרַאוּחֶה אֶטְוָאס גֵּיגֶן קוֹפְּפְשְׁמֶרְצֶן",
+  "tr": "אִישׁ בְּרַאוּחֶה אֶטְוָאס גֵּיגֶן קוֹפְּפְשְׁמֶרְצֶן",
   "card": {
    "when": "בבית מרקחת כשכואב הראש ורוצים תרופה.",
    "mem": "Kopf = ראש, Schmerzen = כאבים. gegen = נגד: 'משהו נגד כאבי ראש'."
@@ -889,7 +889,7 @@ LH.addItems("de", {
  },
  "p_v_where_vegetables": {
   "t": "Wo finde ich das Gemüse?",
-  "tr": "ווֹ פִינְדֶה אִיח דָּאס גֶּמִיזֶה?",
+  "tr": "ווֹ פִינְדֶה אִישׁ דָּאס גֶּמִיזֶה?",
   "card": {
    "when": "בסופרמרקט כשמחפשים את מדור הירקות.",
    "mem": "das Gemüse = ירקות, ביחיד בגרמנית. 'איפה אני מוצא' = איפה יש."
@@ -945,7 +945,7 @@ LH.addItems("de", {
  },
  "p_v_can_i_taste": {
   "t": "Darf ich probieren?",
-  "tr": "דַּארְף אִיח פְּרוֹבִּירֶן?",
+  "tr": "דַּארְף אִישׁ פְּרוֹבִּירֶן?",
   "card": {
    "when": "בשוק או בחנות אוכל כשרוצים לטעום לפני שקונים.",
    "mem": "probieren = לטעום וגם לנסות, כמו 'פרובה'. darf ich = מותר לי."
@@ -953,7 +953,7 @@ LH.addItems("de", {
  },
  "p_v_need_charger": {
   "t": "Ich brauche ein Ladegerät für mein Handy",
-  "tr": "אִיח בְּרַאוּחֶה אַיין לָאדֶגֶּרֶט פִיר מַיין הֶנְדִי",
+  "tr": "אִישׁ בְּרַאוּחֶה אַיין לָאדֶגֶּרֶט פִיר מַיין הֶנְדִי",
   "card": {
    "when": "בחנות כשהמטען נשכח או התקלקל.",
    "mem": "laden = לטעון, das Gerät = מכשיר. 'מכשיר טעינה'."
@@ -1058,7 +1058,7 @@ LH.addItems("de", {
  },
  "p_v_want_this_dish": {
   "t": "Ich nehme dieses Gericht",
-  "tr": "אִיח נֵימֶה דִּיזֶס גֶּרִיחְט",
+  "tr": "אִישׁ נֵימֶה דִּיזֶס גֶּרִישְׁט",
   "card": {
    "when": "כשמזמינים במסעדה ומצביעים על מנה בתפריט.",
    "mem": "ich nehme = 'אני לוקח', כך מזמינים. das Gericht = מנה, וגם בית משפט!"
@@ -1066,7 +1066,7 @@ LH.addItems("de", {
  },
  "p_v_knife_please": {
   "t": "Könnte ich ein Messer haben?",
-  "tr": "קֶנְטֶה אִיח אַיין מֶסֶר הָאבֶּן?",
+  "tr": "קֶנְטֶה אִישׁ אַיין מֶסֶר הָאבֶּן?",
   "card": {
    "when": "כשהגיע האוכל ואין סכין על השולחן.",
    "mem": "das Messer = סכין, כמו 'מעסער' ביידיש. könnte = הייתי יכול, מנומס מאוד."
@@ -1106,7 +1106,7 @@ LH.addItems("de", {
  },
  "p_v_more_coffee": {
   "t": "Kann ich noch einen Kaffee haben?",
-  "tr": "קָאן אִיח נוֹח אַיינֶן קָאפֶה הָאבֶּן?",
+  "tr": "קָאן אִישׁ נוֹח אַיינֶן קָאפֶה הָאבֶּן?",
   "card": {
    "when": "כשגמרת את הקפה ורוצה עוד אחד.",
    "mem": "noch einen = עוד אחד. haben קופץ לסוף המשפט."
@@ -1122,7 +1122,7 @@ LH.addItems("de", {
  },
  "p_v_kitchen_closes": {
   "t": "Wann macht die Küche zu?",
-  "tr": "וָאן מָאחְט דִּי קִיחֶה צוּ?",
+  "tr": "וָאן מָאחְט דִּי קִישֶׁה צוּ?",
   "card": {
    "when": "במסעדה כשמגיעים מאוחר ורוצים לדעת עד מתי מגישים.",
    "mem": "zumachen = לסגור, ו-zu נזרק לסוף. die Küche = מטבח, כמו kitchen."
@@ -1130,7 +1130,7 @@ LH.addItems("de", {
  },
  "p_v_dish_price": {
   "t": "Was kostet das Gericht?",
-  "tr": "וָאס קוֹסְטֶט דָּאס גֶּרִיחְט?",
+  "tr": "וָאס קוֹסְטֶט דָּאס גֶּרִישְׁט?",
   "card": {
    "when": "כשהמחיר לא כתוב בתפריט או לא ברור.",
    "mem": "das Gericht = המנה. was kostet = כמה עולה, ממש 'מה עולה'."
@@ -1146,7 +1146,7 @@ LH.addItems("de", {
  },
  "p_v_my_treat": {
   "t": "Ich lade dich ein",
-  "tr": "אִיח לָאדֶה דִּיח אַיין",
+  "tr": "אִישׁ לָאדֶה דִּישׁ אַיין",
   "card": {
    "when": "כשרוצים לשלם על החשבון או על הקפה של החבר.",
    "mem": "einladen = להזמין, ו-ein נזרק לסוף. אפשר גם: Das geht auf mich = 'זה עליי'."
@@ -1170,7 +1170,7 @@ LH.addItems("de", {
  },
  "p_v_enough_for_two": {
   "t": "Reicht das für zwei?",
-  "tr": "רַייחְט דָּאס פִיר צְוַויי?",
+  "tr": "רַיישְׁט דָּאס פִיר צְוַויי?",
   "card": {
    "when": "כשמזמינים מנה גדולה ורוצים לדעת אם היא מספיקה לשניים.",
    "mem": "reichen = להספיק. Das reicht! = די! מספיק!"
@@ -1202,7 +1202,7 @@ LH.addItems("de", {
  },
  "p_v_ordered_half_hour_ago": {
   "t": "Ich habe vor einer halben Stunde bestellt",
-  "tr": "אִיח הָאבֶּה פוֹר אַיינֶר הָאלְבֶּן שְׁטוּנְדֶה בֶּשְׁטֶלְט",
+  "tr": "אִישׁ הָאבֶּה פוֹר אַיינֶר הָאלְבֶּן שְׁטוּנְדֶה בֶּשְׁטֶלְט",
   "card": {
    "when": "כשהאוכל מתעכב ורוצים להתלונן בנימוס.",
    "mem": "vor + זמן = לפני. eine halbe Stunde = חצי שעה. bestellt בסוף."
@@ -1218,7 +1218,7 @@ LH.addItems("de", {
  },
  "p_v_we_share_dish": {
   "t": "Wir teilen uns das Gericht",
-  "tr": "וִיר טַיילֶן אוּנְס דָּאס גֶּרִיחְט",
+  "tr": "וִיר טַיילֶן אוּנְס דָּאס גֶּרִישְׁט",
   "card": {
    "when": "כששניים מזמינים מנה אחת ומתחלקים בה.",
    "mem": "teilen = לחלק, ו-der Teil = חלק. uns = 'בינינו'."
@@ -1274,7 +1274,7 @@ LH.addItems("de", {
  },
  "p_v_second_right": {
   "t": "Die zweite Straße rechts",
-  "tr": "דִּי צְוַויטֶה שְׁטְרָאסֶה רֶחְטְס",
+  "tr": "דִּי צְוַויטֶה שְׁטְרָאסֶה רֶשְׁטְס",
   "card": {
    "when": "כשנותנים כיוון: פונים בפנייה השנייה ימינה.",
    "mem": "rechts = ימין, links = שמאל. zweite = שנייה. ß נשמעת ס."
@@ -1306,7 +1306,7 @@ LH.addItems("de", {
  },
  "p_v_on_right_side": {
   "t": "Auf der rechten Seite",
-  "tr": "אַאוּף דֶּר רֶחְטֶן זַייטֶה",
+  "tr": "אַאוּף דֶּר רֶשְׁטֶן זַייטֶה",
   "card": {
    "when": "כשמסבירים שמשהו בצד ימין של הרחוב.",
    "mem": "die Seite = צד וגם עמוד בספר, s נשמעת ז: זַייטֶה."
@@ -1356,7 +1356,7 @@ LH.addItems("de", {
  },
  "p_v_ill_show_you": {
   "t": "Ich zeig's dir",
-  "tr": "אִיח צַייגְס דִּיר",
+  "tr": "אִישׁ צַייגְס דִּיר",
   "card": {
    "when": "כשמציעים להראות למישהו את הדרך או איך עושים משהו.",
    "mem": "zeigen = להראות. zeig's = zeige es: 'אראה לך את זה'. בגרמנית אומרים בהווה."
@@ -1364,7 +1364,7 @@ LH.addItems("de", {
  },
  "p_v_dont_know_area": {
   "t": "Ich kenne mich hier nicht aus",
-  "tr": "אִיח קֶנֶה מִיח הִיר נִיחְט אַאוּס",
+  "tr": "אִישׁ קֶנֶה מִישׁ הִיר נִישְׁט אַאוּס",
   "card": {
    "when": "כשמישהו שואל אותך על הדרך ואתה לא מקומי.",
    "mem": "sich auskennen = להתמצא, ו-aus בורח לסוף. kennen = להכיר."
@@ -1388,7 +1388,7 @@ LH.addItems("de", {
  },
  "p_v_missed_my_stop": {
   "t": "Ich habe meine Haltestelle verpasst",
-  "tr": "אִיח הָאבֶּה מַיינֶה הָאלְטֶשְׁטֶלֶה פֶרְפָּאסְט",
+  "tr": "אִישׁ הָאבֶּה מַיינֶה הָאלְטֶשְׁטֶלֶה פֶרְפָּאסְט",
   "card": {
    "when": "כשעברת את התחנה שלך באוטובוס או ברכבת.",
    "mem": "halten = לעצור, die Stelle = מקום. verpassen = לפספס, כמו pass."
@@ -1396,7 +1396,7 @@ LH.addItems("de", {
  },
  "p_v_right_street_q": {
   "t": "Ist das die richtige Straße?",
-  "tr": "אִיסְט דָּאס דִּי רִיחְטִיגֶה שְׁטְרָאסֶה?",
+  "tr": "אִיסְט דָּאס דִּי רִישְׁטִיגֶה שְׁטְרָאסֶה?",
   "card": {
    "when": "כשלא בטוחים שאתם ברחוב הנכון.",
    "mem": "richtig = נכון, כמו right. die Straße = רחוב, כמו street."
@@ -1404,7 +1404,7 @@ LH.addItems("de", {
  },
  "p_v_how_get_to_market": {
   "t": "Wie komme ich zum Markt?",
-  "tr": "וִי קוֹמֶה אִיח צוּם מַארְקְט?",
+  "tr": "וִי קוֹמֶה אִישׁ צוּם מַארְקְט?",
   "card": {
    "when": "כשמחפשים את השוק ושואלים עובר אורח.",
    "mem": "'איך אני בא לשוק'. zum = zu dem. der Markt = שוק, כמו market."
@@ -1420,7 +1420,7 @@ LH.addItems("de", {
  },
  "p_v_roundabout_right": {
   "t": "Am Kreisverkehr biegst du rechts ab",
-  "tr": "אָם קְרַייסְפֶרְקֵיר בִּיגְסְט דוּ רֶחְטְס אָפּ",
+  "tr": "אָם קְרַייסְפֶרְקֵיר בִּיגְסְט דוּ רֶשְׁטְס אָפּ",
   "card": {
    "when": "כשנותנים כיוון לנהג: בכיכר פונים ימינה.",
    "not": "לזר: Am Kreisverkehr biegen Sie rechts ab.",
@@ -1455,7 +1455,7 @@ LH.addItems("de", {
  },
  "p_v_earache": {
   "t": "Ich habe Ohrenschmerzen",
-  "tr": "אִיח הָאבֶּה אוֹרֶנְשְׁמֶרְצֶן",
+  "tr": "אִישׁ הָאבֶּה אוֹרֶנְשְׁמֶרְצֶן",
   "card": {
    "when": "כשהאוזן כואבת ורוצים לספר על כך לרופא.",
    "mem": "Ohr = אוזן (כמו ear), Schmerzen = כאבים. בגרמנית מחברים למילה אחת."
@@ -1463,7 +1463,7 @@ LH.addItems("de", {
  },
  "p_v_threw_up": {
   "t": "Ich habe mich übergeben",
-  "tr": "אִיח הָאבֶּה מִיח אִיבֶּרְגֵּיבֶּן",
+  "tr": "אִישׁ הָאבֶּה מִישׁ אִיבֶּרְגֵּיבֶּן",
   "card": {
    "when": "כשמסבירים שהקאת, לרופא או למארח.",
    "mem": "sich übergeben = להקיא, פועל חוזר עם mich. ü נשמע אִי."
@@ -1471,7 +1471,7 @@ LH.addItems("de", {
  },
  "p_v_dont_sleep_well": {
   "t": "Ich schlafe nicht gut",
-  "tr": "אִיח שְׁלָאפֶה נִיחְט גוּט",
+  "tr": "אִישׁ שְׁלָאפֶה נִישְׁט גוּט",
   "card": {
    "when": "כשמספרים שיש לך בעיות שינה.",
    "mem": "schlafen = לישון, כמו sleep. nicht בא אחרי הפועל."
@@ -1479,7 +1479,7 @@ LH.addItems("de", {
  },
  "p_v_need_to_sit": {
   "t": "Ich muss mich setzen",
-  "tr": "אִיח מוּס מִיח זֶצֶן",
+  "tr": "אִישׁ מוּס מִישׁ זֶצֶן",
   "card": {
    "when": "כשמרגישים חלשים או עייפים וצריכים לשבת מיד.",
    "mem": "müssen = חייב. sich setzen = להתיישב, עם mich, והפועל בסוף."
@@ -1487,7 +1487,7 @@ LH.addItems("de", {
  },
  "p_v_need_water": {
   "t": "Ich brauche Wasser",
-  "tr": "אִיח בְּרָאוּחֶה וָאסֶר",
+  "tr": "אִישׁ בְּרָאוּחֶה וָאסֶר",
   "card": {
    "when": "כשצמאים או מרגישים לא טוב וצריכים לשתות.",
    "mem": "brauchen = צריך משהו. Wasser = water, ו-W נשמע ו."
@@ -1504,7 +1504,7 @@ LH.addItems("de", {
  },
  "p_v_exhausted": {
   "t": "Ich bin erschöpft",
-  "tr": "אִיח בִּין אֶרְשֶׁפְט",
+  "tr": "אִישׁ בִּין אֶרְשֶׁפְט",
   "card": {
    "when": "כשסיימת יום ארוך ואין לך כוח לכלום.",
    "reg": "אישה אומרת בדיוק אותו דבר: בגרמנית התואר אחרי bin לא משתנה.",
@@ -1513,7 +1513,7 @@ LH.addItems("de", {
  },
  "p_v_proud_of_myself": {
   "t": "Ich bin stolz auf mich",
-  "tr": "אִיח בִּין שְׁטוֹלְץ אָאוּף מִיח",
+  "tr": "אִישׁ בִּין שְׁטוֹלְץ אָאוּף מִישׁ",
   "card": {
    "when": "כשהשגת משהו ואתה גאה בעצמך.",
    "reg": "אישה אומרת אותו דבר, stolz לא משתנה.",
@@ -1522,7 +1522,7 @@ LH.addItems("de", {
  },
  "p_v_ashamed": {
   "t": "Ich schäme mich",
-  "tr": "אִיח שֶׁמֶה מִיח",
+  "tr": "אִישׁ שֶׁמֶה מִישׁ",
   "card": {
    "when": "כשמרגישים מבוכה או בושה.",
    "mem": "sich schämen = להתבייש, כמו shame באנגלית. ä נשמע אֶ."
@@ -1530,7 +1530,7 @@ LH.addItems("de", {
  },
  "p_v_jealous_of_you": {
   "t": "Ich bin neidisch auf dich",
-  "tr": "אִיח בִּין נַיידִישׁ אָאוּף דִּיח",
+  "tr": "אִישׁ בִּין נַיידִישׁ אָאוּף דִּישׁ",
   "card": {
    "when": "כשחבר השיג משהו ואתה אומר שאתה מקנא, לרוב בהומור.",
    "mem": "Neid = קנאה. מקנאים 'על' מישהו: auf dich."
@@ -1538,7 +1538,7 @@ LH.addItems("de", {
  },
  "p_v_trust_you": {
   "t": "Ich vertraue dir",
-  "tr": "אִיח פֶרְטְרָאוּאֶה דִּיר",
+  "tr": "אִישׁ פֶרְטְרָאוּאֶה דִּיר",
   "card": {
    "when": "כשרוצים להגיד למישהו שאתה סומך עליו.",
    "mem": "trauen דומה ל-trust. dir = לך, כמו בעברית 'סומך עליך'."
@@ -1546,7 +1546,7 @@ LH.addItems("de", {
  },
  "p_v_believe_you": {
   "t": "Ich glaube dir",
-  "tr": "אִיח גְלָאוּבֶּה דִּיר",
+  "tr": "אִישׁ גְלָאוּבֶּה דִּיר",
   "card": {
    "when": "כשמישהו מספר משהו ואתה מאמין לו.",
    "mem": "glauben = להאמין, קרוב ל-believe. dir = לך, בדיוק כמו 'מאמין לך'."
@@ -1562,7 +1562,7 @@ LH.addItems("de", {
  },
  "p_v_dont_cry": {
   "t": "Wein nicht",
-  "tr": "וַיין נִיחְט",
+  "tr": "וַיין נִישְׁט",
   "card": {
    "when": "כשמנחמים ילד או חבר שבוכה.",
    "mem": "weinen = לבכות, כמו whine. השלילה nicht באה בסוף."
@@ -1578,7 +1578,7 @@ LH.addItems("de", {
  },
  "p_v_here_for_you": {
   "t": "Ich bin für dich da",
-  "tr": "אִיח בִּין פִיר דִּיח דָא",
+  "tr": "אִישׁ בִּין פִיר דִּישׁ דָא",
   "card": {
    "when": "כשחבר או בן משפחה במצוקה ואתה רוצה לתמוך.",
    "mem": "für dich = בשבילך. da = פה, ובא בסוף המשפט."
@@ -1603,7 +1603,7 @@ LH.addItems("de", {
  },
  "p_v_got_hurt": {
   "t": "Ich habe mich verletzt",
-  "tr": "אִיח הָאבֶּה מִיח פֶרְלֶצְט",
+  "tr": "אִישׁ הָאבֶּה מִישׁ פֶרְלֶצְט",
   "card": {
    "when": "כשנפגעת או נפלת ורוצים להגיד שכואב.",
    "reg": "אישה אומרת בדיוק אותו דבר.",
@@ -1612,7 +1612,7 @@ LH.addItems("de", {
  },
  "p_v_miss_my_family": {
   "t": "Ich vermisse meine Familie",
-  "tr": "אִיח פֶרְמִיסֶה מַיינֶה פָמִילְיֶה",
+  "tr": "אִישׁ פֶרְמִיסֶה מַיינֶה פָמִילְיֶה",
   "card": {
    "when": "כשאתה רחוק מהבית ומתגעגע.",
    "mem": "vermissen = להתגעגע, כמו miss באנגלית."
@@ -1620,7 +1620,7 @@ LH.addItems("de", {
  },
  "p_v_have_rash": {
   "t": "Ich habe einen Ausschlag",
-  "tr": "אִיח הָאבֶּה אַיינֶן אָאוּסְשְׁלָאג",
+  "tr": "אִישׁ הָאבֶּה אַיינֶן אָאוּסְשְׁלָאג",
   "card": {
    "when": "כשמסבירים לרופא או לרוקח שיש פריחה בעור.",
    "mem": "Ausschlag = 'משהו שפרץ החוצה'. aus = החוצה."
@@ -1628,7 +1628,7 @@ LH.addItems("de", {
  },
  "p_v_twisted_ankle": {
   "t": "Ich habe mir den Knöchel verstaucht",
-  "tr": "אִיח הָאבֶּה מִיר דֵּן קְנֶחֶל פֶרְשְׁטָאוּחְט",
+  "tr": "אִישׁ הָאבֶּה מִיר דֵּן קְנֶשֶׁל פֶרְשְׁטָאוּחְט",
   "card": {
    "when": "אחרי פציעה בקרסול, כשמסבירים לרופא מה קרה.",
    "reg": "אישה אומרת בדיוק אותו דבר.",
@@ -1637,7 +1637,7 @@ LH.addItems("de", {
  },
  "p_v_im_annoyed": {
   "t": "Ich bin genervt",
-  "tr": "אִיח בִּין גֶּנֶרְפְט",
+  "tr": "אִישׁ בִּין גֶּנֶרְפְט",
   "card": {
    "when": "כשאתה עצבני או מתוח מסיבה כלשהי.",
    "reg": "אישה אומרת אותו דבר, בלי שינוי.",
@@ -1752,12 +1752,12 @@ LH.addItems("de", {
  },
  "wv_me_object": {
   "t": "mich",
-  "tr": "מִיח",
+  "tr": "מִישׁ",
   "tip": "Er liebt mich = הוא אוהב אותי. 'לי' זה mir."
  },
  "wv_you_object": {
   "t": "dich",
-  "tr": "דִּיח",
+  "tr": "דִּישׁ",
   "tip": "Ich liebe dich = אני אוהב אותך. 'לך' זה dir."
  },
  "wv_at_my_place": {
@@ -1797,7 +1797,7 @@ LH.addItems("de", {
  },
  "wv_neither": {
   "t": "auch nicht",
-  "tr": "אָאוּח נִיחְט",
+  "tr": "אָאוּח נִישְׁט",
   "tip": "Ich auch nicht = גם אני לא."
  },
  "wv_then": {
@@ -1860,7 +1860,7 @@ LH.addItems("de", {
  },
  "wv_fifty_shekels": {
   "t": "fünfzig Schekel",
-  "tr": "פִינְפְצִיח שֶׁקֶל"
+  "tr": "פִינְפְצִישׁ שֶׁקֶל"
  },
  "wv_one_and_half": {
   "t": "eineinhalb",
@@ -1869,7 +1869,7 @@ LH.addItems("de", {
  },
  "wv_two_hundred_fifty": {
   "t": "zweihundertfünfzig",
-  "tr": "צְוַייהוּנְדֶרְטְפִינְפְצִיח",
+  "tr": "צְוַייהוּנְדֶרְטְפִינְפְצִישׁ",
   "tip": "בגרמנית כותבים את המספר כמילה אחת."
  },
  "wv_apricot": {
@@ -1971,7 +1971,7 @@ LH.addItems("de", {
  },
  "wv_latte": {
   "t": "der Milchkaffee",
-  "tr": "דֶּר מִילְחְקָאפֵה",
+  "tr": "דֶּר מִילְשְׁקָאפֵה",
   "tip": "בבית קפה אומרים גם Latte macchiato. ch אחרי l = ח רכה."
  },
  "wv_iced_tea": {
@@ -2075,12 +2075,12 @@ LH.addItems("de", {
  },
  "wv_reddish": {
   "t": "rötlich",
-  "tr": "רֶטְלִיח",
+  "tr": "רֶטְלִישׁ",
   "tip": "-lich = 'נוטה ל'. rot > rötlich, עם אומלאוט."
  },
  "wv_bluish": {
   "t": "bläulich",
-  "tr": "בְּלוֹילִיח",
+  "tr": "בְּלוֹילִישׁ",
   "tip": "blau > bläulich. äu נשמע אוֹי."
  },
  "wv_matte": {
@@ -2249,7 +2249,7 @@ LH.addItems("de", {
  },
  "wv_paper_towel": {
   "t": "das Küchenpapier",
-  "tr": "דָּאס קִיחֶנְפָּאפִּיר",
+  "tr": "דָּאס קִישֶׁנְפָּאפִּיר",
   "tip": "'נייר מטבח'. Küche = מטבח."
  },
  "wv_dresser": {
@@ -2433,7 +2433,7 @@ LH.addItems("de", {
  },
  "wv_lie_down": {
   "t": "sich hinlegen",
-  "tr": "זִיח הִינְלֵיגֶן",
+  "tr": "זִישׁ הִינְלֵיגֶן",
   "tip": "פועל חוזר: Ich lege mich hin = אני נשכב."
  },
  "wv_watch_tv": {
@@ -2448,7 +2448,7 @@ LH.addItems("de", {
  },
  "wv_undress": {
   "t": "sich ausziehen",
-  "tr": "זִיח אָאוּסְצִיאֶן",
+  "tr": "זִישׁ אָאוּסְצִיאֶן",
   "tip": "פועל חוזר. להתלבש: sich anziehen."
  },
  "wv_write_down": {
@@ -2463,7 +2463,7 @@ LH.addItems("de", {
  },
  "wv_make_it_in_time": {
   "t": "es rechtzeitig schaffen",
-  "tr": "אֶס רֶחְטְצַייטִיח שַׁאפֶן",
+  "tr": "אֶס רֶשְׁטְצַייטִישׁ שַׁאפֶן",
   "tip": "Ich schaffe das = אני אספיק. Das schaffe ich nicht = לא אספיק."
  },
  "wv_be_quiet": {
@@ -2473,7 +2473,7 @@ LH.addItems("de", {
  },
  "wv_move_oneself": {
   "t": "sich bewegen",
-  "tr": "זִיח בֶּוֵיגֶן",
+  "tr": "זִישׁ בֶּוֵיגֶן",
   "tip": "Beweg dich nicht! = אל תזוז!"
  },
  "wv_dial": {
@@ -2483,7 +2483,7 @@ LH.addItems("de", {
  },
  "wv_comb_hair": {
   "t": "sich kämmen",
-  "tr": "זִיח קֶמֶן",
+  "tr": "זִישׁ קֶמֶן",
   "tip": "מסרק: der Kamm."
  },
  "wv_wipe": {
@@ -2503,12 +2503,12 @@ LH.addItems("de", {
  },
  "wv_fat": {
   "t": "übergewichtig",
-  "tr": "אִיבֶּרְגֶּוִיחְטִיח",
+  "tr": "אִיבֶּרְגֶּוִישְׁטִישׁ",
   "tip": "'עודף משקל', המילה המנומסת. בדיבור: dick, אבל על אדם זה פוגע."
  },
  "wv_bald": {
   "t": "glatzköpfig",
-  "tr": "גְלַאצְקֶפִּיח",
+  "tr": "גְלַאצְקֶפִּישׁ",
   "tip": "בדיבור: Er hat eine Glatze = יש לו קרחת."
  },
  "wv_lukewarm": {
@@ -2543,7 +2543,7 @@ LH.addItems("de", {
  },
  "wv_slippery": {
   "t": "rutschig",
-  "tr": "רוּטְשִׁיח",
+  "tr": "רוּטְשִׁישׁ",
   "tip": "rutschen = להחליק. -ig בסוף נשמע כמו -ich."
  },
  "wv_rough": {
@@ -2558,17 +2558,17 @@ LH.addItems("de", {
  },
  "wv_thin_object": {
   "t": "dünn, nicht dick",
-  "tr": "דִּין, נִיחְט דִּיק",
+  "tr": "דִּין, נִישְׁט דִּיק",
   "tip": "ü = אִי עגולה. dick = עבה. אדם רזה: schlank או dünn."
  },
  "wv_tidy": {
   "t": "ordentlich",
-  "tr": "אוֹרְדֶנְטְלִיח",
+  "tr": "אוֹרְדֶנְטְלִישׁ",
   "tip": "גם 'כמו שצריך': ein ordentliches Essen."
  },
  "wv_messy": {
   "t": "unordentlich",
-  "tr": "אוּנְאוֹרְדֶנְטְלִיח",
+  "tr": "אוּנְאוֹרְדֶנְטְלִישׁ",
   "tip": "un- = ההפך. בדיבור על חדר: chaotisch."
  },
  "wv_burnt": {
@@ -2588,17 +2588,17 @@ LH.addItems("de", {
  },
  "wv_greasy": {
   "t": "fettig",
-  "tr": "פֶטִיח",
+  "tr": "פֶטִישׁ",
   "tip": "Fett = שומן. -ig בסוף נשמע ח."
  },
  "wv_scary": {
   "t": "gruselig",
-  "tr": "גְרוּזֶלִיח",
+  "tr": "גְרוּזֶלִישׁ",
   "tip": "ein gruseliger Film = סרט מפחיד. גם: unheimlich."
  },
  "wv_stork": {
   "t": "der Storch",
-  "tr": "דֶּר שְׁטוֹרְח",
+  "tr": "דֶּר שְׁטוֹרְשׁ",
   "tip": "st בהתחלה = שְׁט. ch אחרי r = ח."
  },
  "wv_crow": {
@@ -2805,7 +2805,7 @@ LH.addItems("de", {
  },
  "wv_oak": {
   "t": "die Eiche",
-  "tr": "דִּי אַייחֶה",
+  "tr": "דִּי אַיישֶׁה",
   "tip": "ei = אַיי, ו-ch אחרי i = ח רכה."
  },
  "wv_pine": {
@@ -2845,7 +2845,7 @@ LH.addItems("de", {
  },
  "wv_light": {
   "t": "das Licht",
-  "tr": "דָּאס לִיחְט",
+  "tr": "דָּאס לִישְׁט",
   "tip": "Mach das Licht an = תדליק את האור."
  },
  "wv_central_bus_station": {
@@ -2905,7 +2905,7 @@ LH.addItems("de", {
  },
  "wv_public_toilets": {
   "t": "die öffentlichen Toiletten",
-  "tr": "דִּי אֶפֶנְטְלִיחֶן טוֹאָלֶטֶן",
+  "tr": "דִּי אֶפֶנְטְלִישֶׁן טוֹאָלֶטֶן",
   "tip": "על השלט: WC (וֵה-צֵה)."
  },
  "wv_flower_shop": {
@@ -3055,7 +3055,7 @@ LH.addItems("de", {
  },
  "wv_payslip": {
   "t": "die Gehaltsabrechnung",
-  "tr": "דִּי גֶּהַאלְטְסְאַבְּרֶחְנוּנְג",
+  "tr": "דִּי גֶּהַאלְטְסְאַבְּרֶשְׁנוּנְג",
   "tip": "Gehalt = משכורת. בדיבור: der Lohnzettel."
  },
  "wv_department": {
