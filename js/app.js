@@ -1989,9 +1989,11 @@
         <button class="cat game vivid" data-on="pairs" style="background:linear-gradient(150deg,#20c997,#0ea5a0)"><div class="e">${P('🧩')}</div><div class="t">חבר את הזוגות</div><div class="d">עברית מול ${esc(l.name)} · 5 סיבובים</div><span class="newb">חדש!</span></button>
         <button class="cat game vivid dark" data-on="picsay" style="background:linear-gradient(150deg,#ffc94d,#ff9a3d)"><div class="e">${P('🗣️')}</div><div class="t">אמור את התמונה</div><div class="d">10 תמונות לפי הרמה שלך</div><span class="newb">חדש!</span></button>
         ${LH.STORIES[gl] ? `<button class="cat game vivid" data-on="story" style="background:linear-gradient(150deg,#ec4899,#a855f7)"><div class="e">${P('📖')}</div><div class="t">סיפור קצר</div><div class="d">שומעים 3-4 משפטים ועונים מה הבנת</div><span class="newb">חדש!</span></button>` : ''}
+        ${gl === 'en' ? `<button class="cat game vivid" data-on="heard" style="background:linear-gradient(150deg,#4f8cff,#7b5cff)"><div class="e">${P('👂')}</div><div class="t">מה הוא אמר?</div><div class="d">שומעים משפט ובוחרים מה הפירוש</div><span class="newb">חדש!</span></button>` : ''}
       </div>
     </div>${nav('games')}`, Object.assign({
       picsay: () => go(picSayScreen, picSayNew(gameLang())),
+      heard: () => go(heardScreen, heardNew(gameLang())),
       story: () => go(storyScreen, { code: gameLang(), kind: 'story', it: pickTale(gameLang(), 'story') }),
       pairs: () => go(pairsScreen, { code: gameLang(), round: 0, rounds: 5, miss: 0, used: {} }),
       glang: c => { setGameLang(c); swap(screenGames); },
@@ -2081,6 +2083,60 @@
     });
     sayHe(all ? 'מושלם! הבנת הכל' : 'כל הכבוד!', true);
   }
+
+  // ---------- WHAT DID HE SAY? a sentence is only heard (no text), the learner picks its Hebrew meaning. 10 rounds, by level.
+  function heardPool(code) {
+    // sentence length follows the level: beginner up to 5 words, intermediate 5-8, advanced 8 and more
+    const lv = levelOf(code) || 1, words = id => item(code, id).t.split(' ').length;
+    const all = [1, 2, 3].flatMap(n => conceptIds('s', null, n, code)).filter(id => { const t = item(code, id).t; return t && t.length <= 80 && !/^(sz|sv)_/.test(id); });
+    const pool = all.filter(id => lv === 1 ? words(id) <= 5 : lv === 2 ? words(id) >= 5 && words(id) <= 8 : words(id) >= 8);
+    return pool.length >= 20 ? pool : all;
+  }
+  function heardScreen(S) {
+    const code = S.code, l = L(code);
+    if (S.i >= S.ids.length) return heardEnd(S);
+    const id = S.ids[S.i], it = item(code, id), me = plainHe(C[id].he);
+    const others = shuffle(S.pool.filter(x => x !== id && plainHe(C[x].he) !== me)).slice(0, 3);
+    const opts = shuffle([id].concat(others));
+    let done = false;
+    const say = rate => { LH.hush(); sayItem(code, it, rate); };
+    render(`<div class="scr nonav">
+      <div class="top"><button class="ib" data-on="quit">✕</button><div class="tbar" style="flex:1;margin:0 12px"><i style="width:${Math.round(100 * S.i / S.ids.length)}%;background:#4f8cff"></i></div><div class="pill">${S.i + 1}/${S.ids.length}</div></div>
+      <div class="ttl" style="text-align:center;margin:14px 0 4px;font-size:24px">מה הוא אמר?</div>
+      <div class="mut" style="text-align:center;margin-bottom:16px">${G('הקשב', 'הקשיבי')} ו${G('בחר', 'בחרי')} מה הפירוש בעברית</div>
+      <div style="display:flex;gap:14px;justify-content:center;margin-bottom:22px">
+        <button class="ib" data-on="hear" style="width:84px;height:84px;font-size:38px;border-radius:24px;background:#4f8cff">${P('🔊')}</button>
+        <button class="ib" data-on="slow" style="width:84px;height:84px;font-size:34px;border-radius:24px">${P('🐢')}</button></div>
+      <div class="opts one">${opts.map((x, i) => `<button class="opt" data-on="a" data-arg="${i}">${esc(plainHe(C[x].he))}</button>`).join('')}</div>
+      <div id="hdShow" class="ltr" style="text-align:center;font-size:20px;font-weight:700;margin-top:16px;color:${l.color}"></div>
+    </div>`, {
+      quit: () => { LH.hush(); LH.back(); },
+      hear: () => say(0.95), slow: () => say(0.7),
+      a: i => {
+        if (done) return; done = true;
+        const good = opts[+i] === id;
+        document.querySelectorAll('.opts .opt').forEach((b, j) => b.classList.add(opts[j] === id ? 'ok' : j === +i ? 'no' : 'dim'));
+        document.getElementById('hdShow').textContent = it.t;
+        if (good) S.ok++;
+        say(0.9);
+        setTimeout(() => { S.i++; swap(heardScreen, S); }, good ? 2200 : 3400);
+      }
+    });
+    LH.wait(350).then(() => say(0.95));
+  }
+  function heardEnd(S) {
+    const n = S.ids.length, all = S.ok === n;
+    render(`<div class="scr nonav" style="text-align:center">
+      <div class="top"><button class="ib" data-on="back">✕</button><div class="ttl">${P('👂')} מה הוא אמר?</div><div style="width:40px"></div></div>
+      <div style="margin:40px 0 10px">${P(all ? '🏆' : '⭐', 'onbpic')}</div>
+      <div class="ttl">${S.ok} מתוך ${n} הבנת</div>
+      <div class="mut" style="margin:8px 0 24px">${esc(L(S.code).name)} · ${LEVELS[levelOf(S.code) || 1].he}</div>
+      <button class="btn b1" style="background:linear-gradient(90deg,#4f8cff,#7b5cff);margin-bottom:10px" data-on="again">${P('👂')} עוד סיבוב</button>
+      <button class="btn b2" data-on="back">חזרה למשחקונים</button>
+    </div>`, { back: LH.back, again: () => swap(heardScreen, heardNew(S.code)) });
+    sayHe(all ? 'מושלם!' : 'כל הכבוד!', true);
+  }
+  const heardNew = code => { const pool = heardPool(code); return { code, pool, i: 0, ok: 0, ids: shuffle(pool).slice(0, 10) }; };
 
   // ---------- PAIRS: 4 Hebrew words, 4 words in the language, tap two that belong together. 5 rounds.
   function pairsScreen(G) {
