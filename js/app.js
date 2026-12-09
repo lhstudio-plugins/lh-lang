@@ -76,7 +76,7 @@
     const goal = prefs().minutes || 10, min = Math.floor(todaySecs() / 60), pct = Math.min(100, Math.round(100 * min / goal)), done = min >= goal;
     const fmt = m => m === 1 ? 'דקה אחת' : m + ' דקות';
     const line = done ? (min > goal ? `עברת את היעד! ${P('🎉')}` : `הגעת ליעד! ${P('🎉')}`) : min ? `עוד ${fmt(goal - min)} ליעד` : `היעד: ${fmt(goal)} ביום`;
-    return `<div id="todayMin" class="cat game sq" style="background:linear-gradient(150deg,${done ? '#20c997,#0ea5a0' : '#ff9a3d,#ff5d73'})">
+    return `<div id="todayMin" class="cat game sq" style="background:linear-gradient(150deg,#20c997,#0ea5a0)">
       <div class="e">${P(done ? '🏆' : '⏱️')}</div><div class="t">היום: ${min} מתוך ${goal} דק'</div>
       <div class="d">${line}</div>
       ${bar(pct, '#fff')}</div>`;
@@ -1967,7 +1967,7 @@
     const miss = LH.missList(code).length, due = dueKeys(code).length;
     const what = [miss ? `${miss} טעויות לחזור עליהן` : '', due ? `${due} לחזרה` : '', 'מילים חדשות'].filter(Boolean).join(' · ');
     // a square like the mini-game cards: tap = start, the small chip = change language
-    return `<button class="cat game sq" data-on="daily" title="${esc(what)}" style="background:linear-gradient(150deg,${l.color},${l.color}88)">
+    return `<button class="cat game sq" data-on="daily" title="${esc(what)}" style="background:linear-gradient(150deg,#5b9bff,#4f6fe0)">
       <span class="sqchip" data-on="dailyLang" data-stop="1">${FLAG[code] ? P(FLAG[code]) : 'ع'} החלף</span>
       <div class="e">${P(done ? '✅' : '📅')}</div><div class="t">${done ? 'הושלם! עוד סיבוב' : 'השיעור היומי'}</div>
       <div class="d">${esc(l.name)} · ${prefs().minutes || 10} דקות</div>
