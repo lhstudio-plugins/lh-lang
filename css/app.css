@@ -539,10 +539,12 @@ button.resume.plain { background: var(--card); border: none; box-shadow: none; b
 button.resume.plain, button.resume.plain * { color: var(--ink); }
 button.resume.plain .d { color: var(--mut) !important; }
 button.resume.plain .pill { background: var(--card2); color: var(--ink); }
-.nav button.homebtn { font-size: 13px; font-weight: 800; color: var(--ink); }
-.nav button.homebtn b img.tw { width: 40px; height: 40px; margin-top: -14px; filter: drop-shadow(0 4px 8px #0008); }
-.nav button.homebtn.on { color: var(--gold); }
-.nav button.homebtn, .nav button.homebtn.on { background: none; border-radius: 0; }
-.nav button.homebtn b { width: 60px; height: 60px; border-radius: 50%; margin: -24px auto 2px; display: flex; align-items: center; justify-content: center; background: var(--card2); border: 3px solid #151a30; box-shadow: 0 6px 16px #0008; }
-.nav button.homebtn.on b { background: linear-gradient(135deg, #7b5cff, #4f8cff); }
-.nav button.homebtn b img.tw { width: 34px; height: 34px; margin-top: 0; filter: none; }
+/* bottom bar: every button is a round glowing circle (design 3); home in the middle, a bit bigger */
+.nav button, .nav .on { background: none !important; border-radius: 0; }
+.nav button b { width: 44px; height: 44px; border-radius: 50%; margin: 0 auto 2px; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle, #4f8cff55, #4f8cff11 70%); box-shadow: 0 0 14px #4f8cff66; }
+.nav button b img.tw { width: 26px; height: 26px; }
+.nav button.homebtn { font-weight: 800; color: var(--ink); }
+.nav button.homebtn b { width: 52px; height: 52px; margin-top: -4px; }
+.nav button.homebtn b img.tw { width: 32px; height: 32px; }
+.nav .on b { background: radial-gradient(circle, #4f8cffaa, #4f8cff33 70%); box-shadow: 0 0 20px #4f8cffaa; }
+.nav button.on { color: var(--gold); }
