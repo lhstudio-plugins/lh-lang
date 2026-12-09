@@ -547,4 +547,4 @@ button.resume.plain .pill { background: var(--card2); color: var(--ink); }
 .nav button.homebtn b { width: 52px; height: 52px; margin-top: -4px; }
 .nav button.homebtn b img.tw { width: 32px; height: 32px; }
 .nav .on b { background: radial-gradient(circle, #4f8cffaa, #4f8cff33 70%); box-shadow: 0 0 20px #4f8cffaa; }
-.nav button.on { color: var(--gold); }
+.nav button.on { color: var(--gold); }.nav button, .nav button.on, .nav button.homebtn { color: #ffffff !important; font-weight: 700; }
