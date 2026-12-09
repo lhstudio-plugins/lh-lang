@@ -390,7 +390,7 @@
     if (!a || !L(a.code) || (code && a.code !== code) || !a.steps || a.i >= a.steps.length) return '';
     const l = L(a.code);
     return `<button class="resume" data-on="resume" style="border-color:${l.color}">${P('▶️', 'rp')}<div class="grow">
-      <div class="t">המשך מאיפה שעצרת</div><div class="d">${esc(l.name)} · ${esc(a.title)} · שאלה ${a.i + 1} מתוך ${a.steps.length}</div>
+      <div class="t">המשך מאיפה שעצרת</div>
       ${bar(Math.round(100 * a.i / a.steps.length), l.color)}</div></button>`;
   }
   function resumeLesson() {
