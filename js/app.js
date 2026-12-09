@@ -24,6 +24,30 @@
   // the learner's own order (saved), then any language not in it yet
   const codes = () => { const mine = (LH.S && LH.S.langOrder) || []; return mine.concat(LH.LANG_ORDER.filter(c => mine.indexOf(c) < 0)).filter(c => LH.langs[c]); };
   const L = code => LH.langs[code];
+  // ---------- time in the app today: counted while the app is on screen and was touched in the last 2 minutes
+  const todayKey = () => { const d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); };
+  let lastTouch = Date.now();
+  ['pointerdown', 'keydown', 'touchstart'].forEach(e => document.addEventListener(e, () => { lastTouch = Date.now(); }, { passive: true, capture: true }));
+  setInterval(() => {
+    if (document.hidden || Date.now() - lastTouch > 120000) return;
+    const t = LH.S.timeLog = LH.S.timeLog || {}, k = todayKey();
+    t[k] = (t[k] || 0) + 10;
+    for (const x in t) if (x !== k && Object.keys(t).length > 60) delete t[x];
+    LH.save();
+    const el = document.getElementById('todayMin'); if (el) el.outerHTML = timeCard();
+  }, 10000);
+  const todaySecs = () => ((LH.S.timeLog || {})[todayKey()] || 0);
+  function timeCard() {
+    const goal = prefs().minutes || 10, min = Math.floor(todaySecs() / 60), pct = Math.min(100, Math.round(100 * min / goal)), done = min >= goal;
+    const fmt = m => m === 1 ? 'דקה אחת' : m + ' דקות';
+    const line = done ? (min > goal ? `עברת את היעד! היית ${fmt(min)}, והיעד הוא ${fmt(goal)} ${P('🎉')}` : `הגעת ליעד של ${fmt(goal)} ${P('🎉')}`)
+      : min ? `היית היום ${fmt(min)} מתוך ${fmt(goal)}. עוד ${fmt(goal - min)} ליעד` : `היעד היומי שלך: ${fmt(goal)} בלימוד`;
+    return `<div id="todayMin" class="resume" style="display:block;border-color:${done ? '#20c997' : 'var(--gold)'};cursor:default">
+      <div style="display:flex;align-items:center;gap:12px">${P(done ? '🏆' : '⏱️', 'rp')}<div class="grow">
+        <div class="t" style="font-size:20px">${P('🕒')} היום: <b>${min}</b> דקות מתוך ${goal}</div>
+        <div class="d">${line}</div></div></div>
+      ${bar(pct, done ? '#20c997' : 'var(--gold)')}</div>`;
+  }
   const voiceOf = code => [L(code).tts].concat(L(code).ttsAlt || []);
   // how the app talks to the learner: masculine or feminine Hebrew (settings → "פנייה אליי")
   const G = (m, f) => (LH.S.prefs.me === 'f' ? f : m);
@@ -251,7 +275,7 @@
         <div class="heropics">${P('🌍', 'p1')}${P('💬', 'p2')}${P('🎧', 'p3')}</div></div>
       ${resumeCard()}
       ${dailyCard()}
-      <div class="stats"><div>${P('📚', 'sp')}<b>${learned}</b><span>נלמדו בסך הכל</span></div><div>${P('🎯', 'sp')}<b>${LH.todayCount()}/${prefs().goal}</b><span>יעד יומי</span></div><div>${P('🔁', 'sp')}<b>${codes().reduce((n, c) => n + dueKeys(c).length, 0)}</b><span>לחזרה היום</span></div></div>
+      ${timeCard()}
       <div id="langs">${langs}</div>
       <div class="sec">${P('📖')} עוד דרכים ללמוד</div>
       <div class="cats">
