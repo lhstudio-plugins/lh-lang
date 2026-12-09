@@ -267,7 +267,7 @@
     }).join('');
     if (!langs) langs = `<div class="note">לא נמצאו קבצי שפות.</div>`;
     render(`<div class="scr">
-      <div class="top"><div class="pill">🔥 ${LH.streak()} ימים</div><div style="font-weight:800;font-size:22px">LH</div><div style="display:flex;gap:6px;align-items:center"><div class="pill">⭐ ${LH.S.stats.xp}</div><button class="ib" data-on="gear" title="הגדרות">${P('⚙️')}</button></div></div>
+      <div class="top"><div class="pill">🔥 ${LH.streak()} ימים</div><div style="font-weight:800;font-size:22px">LH</div><div style="display:flex;gap:6px;align-items:center"><button class="ib" data-on="gear" title="הגדרות">${P('⚙️')}</button></div></div>
       <div class="hero"><div class="grow"><div class="hello">${hello} ${P('👋')}</div>
         <div class="big">איזו שפה לומדים היום?</div></div>
         <div class="heropics">${P('🌍', 'p1')}${P('💬', 'p2')}${P('🎧', 'p3')}</div></div>
