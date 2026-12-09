@@ -37,16 +37,20 @@
     const el = document.getElementById('todayMin'); if (el) el.outerHTML = timeCard();
   }, 10000);
   const todaySecs = () => ((LH.S.timeLog || {})[todayKey()] || 0);
+  // the fox on the home screen says one short line about today's goal
+  function mascot() {
+    const goal = prefs().minutes || 10, min = Math.floor(todaySecs() / 60), left = goal - min;
+    const say = min >= goal ? `כל הכבוד! עברת את היעד היום ${'🎉'}` : min === 0 ? `היי! ${goal} דקות ביום וזה עובד. יאללה מתחילים?` : left <= 2 ? `עוד ${left === 1 ? 'דקה אחת' : left + ' דקות'} ו${G('אתה', 'את')} ביעד ${'🔥'} יאללה?` : `כבר ${min} דקות היום, ממשיכים?`;
+    return `<div class="mascot">${P('🦊')}<div class="bub">${esc(say)}</div></div>`;
+  }
   function timeCard() {
     const goal = prefs().minutes || 10, min = Math.floor(todaySecs() / 60), pct = Math.min(100, Math.round(100 * min / goal)), done = min >= goal;
     const fmt = m => m === 1 ? 'דקה אחת' : m + ' דקות';
-    const line = done ? (min > goal ? `עברת את היעד! היית ${fmt(min)}, והיעד הוא ${fmt(goal)} ${P('🎉')}` : `הגעת ליעד של ${fmt(goal)} ${P('🎉')}`)
-      : min ? `היית היום ${fmt(min)} מתוך ${fmt(goal)}. עוד ${fmt(goal - min)} ליעד` : `היעד היומי שלך: ${fmt(goal)} בלימוד`;
-    return `<div id="todayMin" class="resume" style="display:block;border-color:${done ? '#20c997' : 'var(--gold)'};cursor:default">
-      <div style="display:flex;align-items:center;gap:12px">${P(done ? '🏆' : '⏱️', 'rp')}<div class="grow">
-        <div class="t" style="font-size:20px">${P('🕒')} היום: <b>${min}</b> דקות מתוך ${goal}</div>
-        <div class="d">${line}</div></div></div>
-      ${bar(pct, done ? '#20c997' : 'var(--gold)')}</div>`;
+    const line = done ? (min > goal ? `עברת את היעד! ${P('🎉')}` : `הגעת ליעד! ${P('🎉')}`) : min ? `עוד ${fmt(goal - min)} ליעד` : `היעד: ${fmt(goal)} ביום`;
+    return `<div id="todayMin" class="cat game sq" style="background:linear-gradient(150deg,${done ? '#20c997,#0ea5a0' : '#ff9a3d,#ff5d73'})">
+      <div class="e">${P(done ? '🏆' : '⏱️')}</div><div class="t">היום: ${min} מתוך ${goal} דק'</div>
+      <div class="d">${line}</div>
+      ${bar(pct, '#fff')}</div>`;
   }
   const voiceOf = code => [L(code).tts].concat(L(code).ttsAlt || []);
   // how the app talks to the learner: masculine or feminine Hebrew (settings → "פנייה אליי")
@@ -261,7 +265,7 @@
       const l = L(c), p = langPct(c), lt = lettersDone(c), ez = easyDone(c);
       const lv = levelOf(c);
       const where = !lv ? 'עוד לא התחלת' : LEVELS[lv].he;
-      return `<button class="lang" data-on="lang" data-arg="${c}">
+      return `<button class="lang" data-on="lang" data-arg="${c}" style="--lc:${l.color}aa;--lc2:${l.color}40">
         <div class="ic" style="background:${l.color}">${ICON[c] || c.toUpperCase()}${FLAG[c] ? `<span class="flag">${P(FLAG[c])}</span>` : ''}</div>
         <div class="grow"><div class="nm">${esc(l.name)} <span class="mut" style="font-size:14px;font-weight:400">${tx(c, l.native)}</span></div>
         <div class="nt">${esc(where)}</div>${bar(p, l.color)}</div>
@@ -273,9 +277,9 @@
       <div class="hero"><div class="grow"><div class="hello">${hello} ${P('👋')}</div>
         <div class="big">איזו שפה לומדים היום?</div></div>
         <div class="heropics">${P('🌍', 'p1')}${P('💬', 'p2')}${P('🎧', 'p3')}</div></div>
+      ${mascot()}
       ${resumeCard()}
-      ${dailyCard()}
-      ${timeCard()}
+      <div class="cats" style="margin-bottom:14px">${dailyCard()}${timeCard()}</div>
       <div id="langs">${langs}</div>
       <div class="sec">${P('📖')} עוד דרכים ללמוד</div>
       <div class="cats">
@@ -1934,13 +1938,13 @@
     const done = d && d.date === dayStr() && d.code === code && d.done;
     const miss = LH.missList(code).length, due = dueKeys(code).length;
     const what = [miss ? `${miss} טעויות לחזור עליהן` : '', due ? `${due} לחזרה` : '', 'מילים חדשות'].filter(Boolean).join(' · ');
-    return `<div class="daily ${done ? 'done' : ''}" style="background:linear-gradient(135deg,${l.color}55,#1a1f35 75%)">
-      <div class="dh">${P(done ? '✅' : '📅', 'dp')}<div class="grow"><div class="t">${done ? 'השיעור היומי הושלם!' : 'השיעור היומי שלך'}</div>
-        <div class="d">${esc(l.name)} · ${prefs().minutes || 10} דקות · ${done ? 'אפשר לעשות עוד סיבוב' : esc(what)}</div></div>
-        <button class="pill" data-on="dailyLang">החלף שפה</button></div>
-      ${bar(Math.min(100, Math.round(100 * LH.todayCount() / prefs().goal)), l.color)}
-      <button class="btn" style="background:${l.color};color:#071022;margin-top:10px" data-on="daily">${done ? '🔁 עוד סיבוב' : '▶ התחל את השיעור היומי'}</button>
-    </div>`;
+    // a square like the mini-game cards: tap = start, the small chip = change language
+    return `<button class="cat game sq" data-on="daily" title="${esc(what)}" style="background:linear-gradient(150deg,${l.color},${l.color}88)">
+      <span class="sqchip" data-on="dailyLang" data-stop="1">${FLAG[code] ? P(FLAG[code]) : 'ع'} החלף</span>
+      <div class="e">${P(done ? '✅' : '📅')}</div><div class="t">${done ? 'הושלם! עוד סיבוב' : 'השיעור היומי'}</div>
+      <div class="d">${esc(l.name)} · ${prefs().minutes || 10} דקות</div>
+      ${bar(Math.min(100, Math.round(100 * LH.todayCount() / prefs().goal)), '#fff')}
+    </button>`;
   }
   function pickLang(title, cb) {
     modal(`<div class="ttl" style="margin:6px 0 12px">${esc(title)}</div><div class="list">${codes().map(c => `<button class="it" data-on="c" data-arg="${c}"><span class="e">${FLAG[c] ? P(FLAG[c]) : '<b style="color:var(--acc)">ع</b>'}</span><span class="g"><span class="a" style="display:block">${esc(L(c).name)}</span><span class="b">${tx(c, L(c).native)}</span></span></button>`).join('')}</div>`,
@@ -1987,19 +1991,135 @@
       <div class="chips">${codes().map(c => `<button class="chip ${c === gl ? 'on' : ''}" data-on="glang" data-arg="${c}"${c === gl ? ` style="background:${L(c).color};border-color:${L(c).color};color:#fff"` : ''}>${FLAG[c] ? P(FLAG[c]) + ' ' : ''}${esc(L(c).name)}</button>`).join('')}</div>
       <div class="note">כל המשחקונים למטה יהיו ב${esc(l.name)}.</div>
       <div class="cats">
-        <button class="cat game" data-on="speed" style="background:linear-gradient(160deg,#ff8a3d40,var(--card) 65%)"><div class="e">${P('⏱️')}</div><div class="t">משחק מהירות</div><div class="d">10 שניות לכל שאלה · שיא: ${best}</div></button>
-        <button class="cat game" data-on="battle" style="background:linear-gradient(160deg,#ff5d7340,var(--card) 65%)"><div class="e">${P('⚔️')}</div><div class="t">קרב חברים</div><div class="d">שניים על טלפון אחד · עד 10</div></button>
-        <button class="cat game" data-on="pairs" style="background:linear-gradient(160deg,#20c99740,var(--card) 65%)"><div class="e">${P('🧩')}</div><div class="t">חבר את הזוגות</div><div class="d">עברית מול ${esc(l.name)} · 5 סיבובים</div></button>
-        <button class="cat game" data-on="picsay" style="background:linear-gradient(160deg,#ffc94d40,var(--card) 65%)"><div class="e">${P('🗣️')}</div><div class="t">אמור את התמונה</div><div class="d">10 תמונות לפי הרמה שלך</div></button>
+        <button class="cat game vivid" data-on="speed" style="background:linear-gradient(150deg,#ff8a3d,#ff5d73)"><div class="e">${P('⏱️')}</div><div class="t">משחק מהירות</div><div class="d">10 שניות לכל שאלה · שיא: ${best}</div></button>
+        <button class="cat game vivid" data-on="battle" style="background:linear-gradient(150deg,#7b5cff,#4f8cff)"><div class="e">${P('⚔️')}</div><div class="t">קרב חברים</div><div class="d">שניים על טלפון אחד · עד 10</div></button>
+        <button class="cat game vivid" data-on="pairs" style="background:linear-gradient(150deg,#20c997,#0ea5a0)"><div class="e">${P('🧩')}</div><div class="t">חבר את הזוגות</div><div class="d">עברית מול ${esc(l.name)} · 5 סיבובים</div><span class="newb">חדש!</span></button>
+        <button class="cat game vivid dark" data-on="picsay" style="background:linear-gradient(150deg,#ffc94d,#ff9a3d)"><div class="e">${P('🗣️')}</div><div class="t">אמור את התמונה</div><div class="d">10 תמונות לפי הרמה שלך</div><span class="newb">חדש!</span></button>
+        ${LH.STORIES[gl] ? `<button class="cat game vivid" data-on="story" style="background:linear-gradient(150deg,#ec4899,#a855f7)"><div class="e">${P('📖')}</div><div class="t">סיפור קצר</div><div class="d">שומעים 3-4 משפטים ועונים מה הבנת</div><span class="newb">חדש!</span></button>` : ''}
+        ${LH.CLIPS[gl] ? `<button class="cat game vivid" data-on="clip" style="background:linear-gradient(150deg,#0ea5e9,#6366f1)"><div class="e">${P('🎬')}</div><div class="t">סרטון קצר</div><div class="d">צופים בסרטון מונפש ועונים עליו</div><span class="newb">חדש!</span></button>` : ''}
       </div>
     </div>${nav('games')}`, Object.assign({
       picsay: () => go(picSayScreen, picSayNew(gameLang())),
+      story: () => go(storyScreen, { code: gameLang(), kind: 'story', it: pickTale(gameLang(), 'story') }),
+      clip: () => go(clipScreen, { code: gameLang(), kind: 'clip', it: pickTale(gameLang(), 'clip') }),
       pairs: () => go(pairsScreen, { code: gameLang(), round: 0, rounds: 5, miss: 0, used: {} }),
       glang: c => { setGameLang(c); swap(screenGames); },
       speed: () => { speedLang = gameLang(); go(screenSpeedSetup); },
       battle: () => { battle.lang = gameLang(); go(screenBattleSetup); },
       online: () => go(screenOnline)
     }, NAV));
+  }
+
+  // ---------- SHORT STORY / SHORT CLIP: listen (or watch), then answer questions in Hebrew. Data: data/en_stories.js
+  function pickTale(code, kind) {
+    const list = (kind === 'story' ? LH.STORIES : LH.CLIPS)[code] || [], lv = levelOf(code) || 1;
+    const seen = LH.S.taleSeen = LH.S.taleSeen || {};
+    let pool = list.filter(x => x.lv === lv && !seen[x.id]);
+    if (!pool.length) pool = list.filter(x => !seen[x.id]);
+    if (!pool.length) { list.forEach(x => delete seen[x.id]); pool = list.filter(x => x.lv === lv); if (!pool.length) pool = list; }
+    const it = shuffle(pool)[0]; seen[it.id] = 1; LH.save();
+    return it;
+  }
+  function storyScreen(S) {
+    const code = S.code, l = L(code), it = S.it;
+    let slow = false;
+    const play = () => {
+      LH.hush(); const alive = LH.live();
+      let p = LH.wait(250);
+      it.lines.forEach((ln, i) => {
+        p = p.then(() => { if (!alive()) return; document.querySelectorAll('.tale .ln').forEach((e, j) => e.classList.toggle('now', j === i)); return sayT(code, ln[0], slow ? 0.7 : 0.95); }).then(() => alive() && LH.wait(350));
+      });
+      p.then(() => { if (alive()) document.querySelectorAll('.tale .ln').forEach(e => e.classList.remove('now')); });
+    };
+    render(`<div class="scr nonav">
+      <div class="top"><button class="ib" data-on="quit">✕</button><div class="ttl">${P('📖')} סיפור קצר</div><div style="width:40px"></div></div>
+      <div class="tale book">
+        <div class="th">${P(it.e, 'tpic')}<div><div class="tt">${esc(it.title)}</div><div class="mut">${esc(l.name)} · ${LEVELS[it.lv].he}</div></div></div>
+        <div class="${l.dir === 'rtl' ? 'rtl' : 'ltr'} tx">${it.lines.map((ln, i) => `<span class="ln" data-on="line" data-arg="${i}">${esc(ln[0])}</span>`).join(' ')}</div>
+      </div>
+      <div class="note" style="margin:10px 0">${P('🎧')} ${G('הקשב', 'הקשיבי')} לסיפור. אפשר ללחוץ על משפט כדי לשמוע אותו שוב. אחר כך יש שאלות</div>
+      <div style="display:flex;gap:10px;margin-bottom:10px"><button class="btn b2" style="flex:1" data-on="again">${P('🔊')} שוב</button><button class="btn b2" style="flex:1" data-on="slow">${P('🐢')} לאט</button></div>
+      <button class="btn b1" style="background:linear-gradient(90deg,#ec4899,#a855f7)" data-on="quiz">לשאלות ${P('❓')}</button>
+    </div>`, {
+      quit: () => { LH.hush(); LH.back(); },
+      again: () => { slow = false; play(); },
+      slow: () => { slow = true; play(); },
+      line: i => { LH.hush(); sayT(code, it.lines[+i][0], 0.85); },
+      quiz: () => { LH.hush(); swap(taleQuiz, Object.assign(S, { qi: 0, ok: 0, order: null })); }
+    });
+    play();
+  }
+  function clipScreen(S) {
+    const code = S.code, l = L(code), it = S.it;
+    let subs = !!LH.S.clipSubs, cur = -1;
+    const show = (i, end) => {
+      cur = end ? -1 : i;
+      const st = document.getElementById('stage'); if (!st) return;
+      if (end) { st.innerHTML = `<div class="sc fx-zoom">${P('🎬', 'cpic')}</div><div class="cend">הסוף! ${G('מוכן', 'מוכנה')} לשאלות?</div>`; return; }
+      const sc = it.scenes[i];
+      st.innerHTML = `<div class="sc fx-${sc.fx}">${sc.p.map(e => P(e, 'cpic')).join('')}</div>
+        <div class="cdots">${it.scenes.map((_, j) => `<i class="${j <= i ? 'on' : ''}"></i>`).join('')}</div>
+        ${subs ? `<div class="csub ltr">${esc(sc.t)}</div>` : ''}`;
+    };
+    const play = () => {
+      LH.hush(); const alive = LH.live();
+      let p = LH.wait(300);
+      it.scenes.forEach((sc, i) => { p = p.then(() => { if (!alive()) return; show(i); return LH.wait(700).then(() => alive() && sayT(code, sc.t, 0.9)); }).then(() => alive() && LH.wait(900)); });
+      p.then(() => alive() && show(0, true));
+    };
+    render(`<div class="scr nonav">
+      <div class="top"><button class="ib" data-on="quit">✕</button><div class="ttl">${P('🎬')} ${esc(it.title)}</div><div style="width:40px"></div></div>
+      <div id="stage" class="stage" style="background:linear-gradient(135deg,${it.bg[0]},${it.bg[1]})"></div>
+      <div style="display:flex;gap:10px;margin:12px 0"><button class="btn b2" style="flex:1" data-on="again">${P('▶️')} צפה שוב</button><button class="btn b2" style="flex:1" data-on="subs" id="subsBtn">${subs ? 'בלי כתוביות' : 'כתוביות באנגלית'}</button></div>
+      <button class="btn b1" style="background:linear-gradient(90deg,#0ea5e9,#6366f1)" data-on="quiz">לשאלות ${P('❓')}</button>
+    </div>`, {
+      quit: () => { LH.hush(); LH.back(); },
+      again: play,
+      subs: () => { subs = LH.S.clipSubs = !subs; LH.save(); document.getElementById('subsBtn').textContent = subs ? 'בלי כתוביות' : 'כתוביות באנגלית'; const c = document.querySelector('.csub'); if (c && !subs) c.remove(); if (subs && !c && cur >= 0) document.getElementById('stage').insertAdjacentHTML('beforeend', `<div class="csub ltr">${esc(it.scenes[cur].t)}</div>`); },
+      quiz: () => { LH.hush(); swap(taleQuiz, Object.assign(S, { qi: 0, ok: 0, order: null })); }
+    });
+    play();
+  }
+  function taleQuiz(S) {
+    const it = S.it, q = it.qs[S.qi];
+    if (!q) return taleEnd(S);
+    const opts = shuffle(q.o.map((t, i) => ({ t, ok: i === 0 })));
+    let done = false;
+    render(`<div class="scr nonav">
+      <div class="top"><button class="ib" data-on="quit">✕</button><div class="tbar" style="flex:1;margin:0 12px"><i style="width:${Math.round(100 * S.qi / it.qs.length)}%;background:#a855f7"></i></div><div class="pill">${S.qi + 1}/${it.qs.length}</div></div>
+      <div style="text-align:center;margin:18px 0 6px">${P(it.e, 'tpic')}</div>
+      <div class="ttl" style="text-align:center;margin:0 0 22px;font-size:24px">${esc(q.q)}</div>
+      <div class="opts one">${opts.map((o, i) => `<button class="opt" data-on="a" data-arg="${i}">${esc(o.t)}</button>`).join('')}</div>
+      <button class="btn b2" style="margin-top:16px" data-on="back2">${P(S.kind === 'story' ? '📖' : '🎬')} ${S.kind === 'story' ? 'לשמוע שוב את הסיפור' : 'לצפות שוב'}</button>
+    </div>`, {
+      quit: () => { LH.hush(); LH.back(); },
+      back2: () => swap(S.kind === 'story' ? storyScreen : clipScreen, S),
+      a: i => {
+        if (done) return; done = true;
+        const bs = [...document.querySelectorAll('.opts .opt')], good = opts[+i].ok;
+        bs.forEach((b, j) => { if (opts[j].ok) b.classList.add('ok'); else if (j === +i) b.classList.add('no'); else b.classList.add('dim'); });
+        if (good) S.ok++;
+        LH.hush(); sayHe(good ? 'נכון!' : 'לא בדיוק. התשובה הנכונה: ' + q.o[0], true);
+        setTimeout(() => { S.qi++; swap(taleQuiz, S); }, good ? 1100 : 2200);
+      }
+    });
+  }
+  function taleEnd(S) {
+    const it = S.it, n = it.qs.length, all = S.ok === n, lines = it.lines || it.scenes.map(s => [s.t, s.he]);
+    render(`<div class="scr nonav">
+      <div class="top"><button class="ib" data-on="back">✕</button><div class="ttl">${P(S.kind === 'story' ? '📖' : '🎬')} ${esc(it.title)}</div><div style="width:40px"></div></div>
+      <div style="text-align:center;margin:20px 0 6px">${P(all ? '🏆' : '⭐', 'onbpic')}</div>
+      <div class="ttl" style="text-align:center">${S.ok} מתוך ${n} נכון${all ? '! הבנת הכל' : ''}</div>
+      <div class="sec" style="margin-top:18px">${P('📝')} מה ${S.kind === 'story' ? 'היה בסיפור' : 'אמרו בסרטון'}</div>
+      <div class="tale">${lines.map(ln => `<div class="tr2" data-on="say" data-arg="${esc(ln[0])}"><div class="ltr en">${esc(ln[0])} ${P('🔊')}</div><div class="mut">${esc(ln[1])}</div></div>`).join('')}</div>
+      <button class="btn b1" style="margin-top:14px;background:linear-gradient(90deg,#ec4899,#a855f7)" data-on="next">${S.kind === 'story' ? 'סיפור אחר' : 'סרטון אחר'}</button>
+      <button class="btn b2" style="margin-top:10px" data-on="back">חזרה למשחקונים</button>
+    </div>`, {
+      back: LH.back,
+      say: t => { LH.hush(); sayT(S.code, t, 0.9); },
+      next: () => swap(S.kind === 'story' ? storyScreen : clipScreen, { code: S.code, kind: S.kind, it: pickTale(S.code, S.kind) })
+    });
+    sayHe(all ? 'מושלם! הבנת הכל' : 'כל הכבוד!', true);
   }
 
   // ---------- PAIRS: 4 Hebrew words, 4 words in the language, tap two that belong together. 5 rounds.
