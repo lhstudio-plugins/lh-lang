@@ -143,6 +143,9 @@
       }
       if (!synth) { clearTimeout(guard); fin('missing'); return; }
       var v = pickVoice(langs, vkey);
+      // no voice of this language: the browser would read it with its default (English) voice and garble every
+      // word, so say nothing and report it (the app then tells the learner to add the language's voice)
+      if (!v && voices.length) { clearTimeout(guard); fin('missing'); return; }
       var u = new SpeechSynthesisUtterance(String(text));
       // a multilingual voice speaks the language of the text: tell it which one
       if (v) { u.voice = v; u.lang = v._multi ? langs[0] : v.lang; } else { u.lang = langs[0]; LH.voiceStatus[langs[0]] = 'missing'; }

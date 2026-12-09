@@ -47,7 +47,7 @@
 <div id="splash"><div class="orb"><img class="globe" src="img/tw/1f30d.svg" alt=""><div class="ring"></div></div><svg class="arc" viewBox="0 0 400 400"><path id="spArc" d="M 26 200 A 174 174 0 0 1 374 200" fill="none"/><text text-anchor="middle"><textPath href="#spArc" startOffset="50%">לימוד שפות</textPath></text></svg><div class="lh2">LH</div></div>
 <script>
 (function () {
-  var f = ['1f1ec-1f1e7','1f1ea-1f1f8','1f1f9-1f1f7','1f1eb-1f1f7','1f1e7-1f1f7','1f1f2-1f1e6','1f1f7-1f1fa','1f1ee-1f1f9'], r = document.querySelector('#splash .ring'), h = '';
+  var f = ['1f1ec-1f1e7','1f1ea-1f1f8','1f1f9-1f1f7','1f1eb-1f1f7','1f1e7-1f1f7','1f1f2-1f1e6','1f1f7-1f1fa','1f1ee-1f1f9','1f1e9-1f1ea'], r = document.querySelector('#splash .ring'), h = '';
   for (var i = 0; i < f.length; i++) { var a = i / f.length * 2 * Math.PI; h += '<img src="img/tw/' + f[i] + '.svg" style="left:' + (150 + 118 * Math.cos(a)) + 'px;top:' + (150 + 118 * Math.sin(a)) + 'px;animation-delay:0s,' + (0.25 + i * 0.07) + 's" alt="">'; }
   r.innerHTML = h;
   setTimeout(function () { var s = document.getElementById('splash'); s.classList.add('out'); setTimeout(function () { s.remove(); }, 600); }, 2500);
@@ -65,6 +65,7 @@
 <script src="data/ma.js"></script>
 <script src="data/ru.js"></script>
 <script src="data/it.js"></script>
+<script src="data/de.js"></script>
 <script src="data/concepts_23.js"></script>
 <script src="data/en_23.js"></script>
 <script src="data/es_23.js"></script>
@@ -198,20 +199,35 @@
 <script src="data/ru_s2.js"></script>
 <script src="data/ru_s3.js"></script>
 <script src="data/it_23.js"></script>
+<script src="data/de_23.js"></script>
 <script src="data/it_x.js"></script>
+<script src="data/de_x.js"></script>
 <script src="data/it_y.js"></script>
+<script src="data/de_y.js"></script>
 <script src="data/it_zw.js"></script>
+<script src="data/de_zw.js"></script>
 <script src="data/it_zm.js"></script>
+<script src="data/de_zm.js"></script>
 <script src="data/it_zs1.js"></script>
+<script src="data/de_zs1.js"></script>
 <script src="data/it_zs2.js"></script>
+<script src="data/de_zs2.js"></script>
 <script src="data/it_f.js"></script>
+<script src="data/de_f.js"></script>
 <script src="data/it_v1.js"></script>
+<script src="data/de_v1.js"></script>
 <script src="data/it_v2.js"></script>
+<script src="data/de_v2.js"></script>
 <script src="data/it_u1.js"></script>
+<script src="data/de_u1.js"></script>
 <script src="data/it_u2.js"></script>
+<script src="data/de_u2.js"></script>
 <script src="data/it_s1.js"></script>
+<script src="data/de_s1.js"></script>
 <script src="data/it_s2.js"></script>
+<script src="data/de_s2.js"></script>
 <script src="data/it_s3.js"></script>
+<script src="data/de_s3.js"></script>
 <script src="data/concepts_n1.js"></script>
 <script src="data/concepts_n2.js"></script>
 <script src="data/concepts_n3.js"></script>
@@ -240,8 +256,11 @@
 <script src="data/ru_n2.js"></script>
 <script src="data/ru_n3.js"></script>
 <script src="data/it_n1.js"></script>
+<script src="data/de_n1.js"></script>
 <script src="data/it_n2.js"></script>
+<script src="data/de_n2.js"></script>
 <script src="data/it_n3.js"></script>
+<script src="data/de_n3.js"></script>
 <script src="data/en_gloss.js"></script>
 <script src="data/ar_gloss.js"></script>
 <script src="data/fr_gloss.js"></script>
@@ -251,6 +270,7 @@
 <script src="data/ma_gloss.js"></script>
 <script src="data/ru_gloss.js"></script>
 <script src="data/it_gloss.js"></script>
+<script src="data/de_gloss.js"></script>
 <script src="data/en_gloss_n.js"></script>
 <script src="data/en_stories.js"></script>
 <script src="data/stories_tx.js"></script>
@@ -262,6 +282,7 @@
 <script src="data/ma_gloss_n.js"></script>
 <script src="data/ru_gloss_n.js"></script>
 <script src="data/it_gloss_n.js"></script>
+<script src="data/de_gloss_n.js"></script>
 <script src="data/dialogues.js"></script>
 <script src="data/sounds.js"></script>
 <script src="js/emoji.js"></script>
