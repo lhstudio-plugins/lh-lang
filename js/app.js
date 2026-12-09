@@ -2143,7 +2143,7 @@
         <button class="ib" data-on="hear" style="width:84px;height:84px;font-size:38px;border-radius:24px;background:#4f8cff">${P('🔊')}</button>
         <button class="ib" data-on="slow" style="width:84px;height:84px;font-size:34px;border-radius:24px">${P('🐢')}</button></div>
       <div class="opts one">${opts.map((x, i) => `<button class="opt" data-on="a" data-arg="${i}">${esc(plainHe(C[x].he))}</button>`).join('')}</div>
-      <div id="hdShow" class="ltr" style="text-align:center;font-size:20px;font-weight:700;margin-top:16px;color:${l.color}"></div>
+      <div id="hdShow" style="text-align:center;font-size:20px;font-weight:700;margin-top:16px;color:${l.color}"></div>
     </div>`, {
       quit: () => { LH.hush(); LH.back(); },
       hear: () => say(0.95), slow: () => say(0.7),
@@ -2151,10 +2151,14 @@
         if (done) return; done = true;
         const good = opts[+i] === id;
         document.querySelectorAll('.opts .opt').forEach((b, j) => b.classList.add(opts[j] === id ? 'ok' : j === +i ? 'no' : 'dim'));
-        document.getElementById('hdShow').textContent = it.t;
+        // the sentence + word by word in Hebrew (tap a word to hear it), then "next"
+        const box = document.getElementById('hdShow');
+        box.innerHTML = `<div class="${l.dir === 'rtl' ? 'rtl' : 'ltr'}">${esc(it.t)}</div>${glossHtml(code, it)}
+          <button class="btn b1" id="hdNext" style="margin-top:14px;background:linear-gradient(90deg,#4f8cff,#7b5cff)">הבא ←</button>`;
+        box.querySelectorAll('[data-on=pword]').forEach(b => b.onclick = () => { LH.hush(); sayT(code, b.dataset.arg, 0.85); });
+        document.getElementById('hdNext').onclick = () => { LH.hush(); S.i++; swap(heardScreen, S); };
         if (good) S.ok++;
         say(0.9);
-        setTimeout(() => { S.i++; swap(heardScreen, S); }, good ? 2200 : 3400);
       }
     });
     LH.wait(350).then(() => say(0.95));
