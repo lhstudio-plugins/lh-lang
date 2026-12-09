@@ -423,9 +423,9 @@
     const lockNote = n => `ברמה ${LEVELS[n].he} · ${G('לחץ', 'לחצי')} על "שנה רמה"`;
     render(`<div class="scr">
       <div class="top"><button class="ib" data-on="back">→</button><div class="ttl">${esc(l.name)} · ${tx(code, l.native)}</div><button class="ib" data-on="hear">${P('🔊')}</button></div>
-      <button class="resume" data-on="chlv" style="border-color:${l.color}">${P(LEVELS[lv || 1].e, 'rp')}<div class="grow"><div class="t">הרמה שלי: ${lv ? LEVELS[lv].he : 'עוד לא נבחרה'}</div><div class="d">${lv ? LEVELS[lv].d : 'בחר רמה כדי להתחיל'}</div></div><span class="pill">שנה רמה</span></button>
       ${resumeCard(code)}
-      ${miss.length ? `<button class="resume" data-on="miss" style="border-color:var(--bad)">${P('📌', 'rp')}<div class="grow"><div class="t">מילים שטעית בהן: ${miss.length}</div>
+      <button class="resume plain" data-on="chlv">${P(LEVELS[lv || 1].e, 'rp')}<div class="grow"><div class="t">הרמה שלי: ${lv ? LEVELS[lv].he : 'עוד לא נבחרה'}</div><div class="d">${lv ? LEVELS[lv].d : 'בחר רמה כדי להתחיל'}</div></div><span class="pill">שנה רמה</span></button>
+      ${miss.length ? `<button class="resume plain" data-on="miss" style="border-color:var(--bad)">${P('📌', 'rp')}<div class="grow"><div class="t">מילים שטעית בהן: ${miss.length}</div>
         <div class="d">${miss.slice(0, 4).map(id => esc(missLabel(code, id))).join(' · ')}${miss.length > 4 ? ' ...' : ''}</div></div><span class="pill">תרגל ←</span></button>` : ''}
       <div class="sec">${P('🌱')} מתחיל</div>
       ${lvl('🔤', l.color + '33', 'אותיות', `${l.letters.length} אותיות · צליל · דוגמה`, `${lt}/${l.letters.length}`, 'letters')}
@@ -2024,7 +2024,7 @@
         <button class="cat game vivid" data-on="pairs" style="background:linear-gradient(150deg,#20c997,#0ea5a0)"><div class="e">${P('🧩')}</div><div class="t">חבר את הזוגות</div><div class="d">עברית מול ${esc(l.name)} · 5 סיבובים</div><span class="newb">חדש!</span></button>
         <button class="cat game vivid dark" data-on="picsay" style="background:linear-gradient(150deg,#ffc94d,#ff9a3d)"><div class="e">${P('🗣️')}</div><div class="t">אמור את התמונה</div><div class="d">10 תמונות לפי הרמה שלך</div><span class="newb">חדש!</span></button>
         ${LH.STORIES[gl] ? `<button class="cat game vivid" data-on="story" style="background:linear-gradient(150deg,#ec4899,#a855f7)"><div class="e">${P('📖')}</div><div class="t">סיפור קצר</div><div class="d">שומעים 3-4 משפטים ועונים מה הבנת</div><span class="newb">חדש!</span></button>` : ''}
-        ${gl === 'en' ? `<button class="cat game vivid" data-on="heard" style="background:linear-gradient(150deg,#4f8cff,#7b5cff)"><div class="e">${P('👂')}</div><div class="t">מה הוא אמר?</div><div class="d">שומעים משפט ובוחרים מה הפירוש</div><span class="newb">חדש!</span></button>` : ''}
+        <button class="cat game vivid" data-on="heard" style="background:linear-gradient(150deg,#4f8cff,#7b5cff)"><div class="e">${P('👂')}</div><div class="t">מה הוא אמר?</div><div class="d">שומעים משפט ובוחרים מה הפירוש</div><span class="newb">חדש!</span></button>
       </div>
     </div>${nav('games')}`, Object.assign({
       picsay: () => go(picSayScreen, picSayNew(gameLang())),
