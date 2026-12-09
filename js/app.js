@@ -1966,9 +1966,11 @@
         <button class="cat game" data-on="speed" style="background:linear-gradient(160deg,#ff8a3d40,var(--card) 65%)"><div class="e">${P('⏱️')}</div><div class="t">משחק מהירות</div><div class="d">10 שניות לכל שאלה · שיא: ${best}</div></button>
         <button class="cat game" data-on="battle" style="background:linear-gradient(160deg,#ff5d7340,var(--card) 65%)"><div class="e">${P('⚔️')}</div><div class="t">קרב חברים</div><div class="d">שניים על טלפון אחד · עד 10</div></button>
         <button class="cat game wide" data-on="online" style="background:linear-gradient(160deg,#4f8cff40,var(--card) 65%)"><div class="e">${P('🌍')}</div><div class="t">אתגר חבר ברשת</div><div class="d">שולחים קוד בוואטסאפ ומשחקים כל אחד מהבית · רואים את הנקודות בזמן אמת</div></button>
-        ${gl === 'en' ? `<button class="cat game wide" data-on="pairs" style="background:linear-gradient(160deg,#20c99740,var(--card) 65%)"><div class="e">${P('🧩')}</div><div class="t">חבר את הזוגות</div><div class="d">4 מילים בעברית, 4 ב${esc(l.name)}: לוחצים על שתיים ששייכות יחד</div></button>` : ''}
+        ${gl === 'en' ? `<button class="cat game wide" data-on="pairs" style="background:linear-gradient(160deg,#20c99740,var(--card) 65%)"><div class="e">${P('🧩')}</div><div class="t">חבר את הזוגות</div><div class="d">4 מילים בעברית, 4 ב${esc(l.name)}: לוחצים על שתיים ששייכות יחד</div></button>
+        <button class="cat game wide" data-on="picsay" style="background:linear-gradient(160deg,#ffc94d40,var(--card) 65%)"><div class="e">${P('🗣️')}</div><div class="t">אמור את התמונה</div><div class="d">רואים תמונה ומילה ב${esc(l.name)}, שומעים אותה, ואומרים אותה בקול · 6 תמונות</div></button>` : ''}
       </div>
     </div>${nav('games')}`, Object.assign({
+      picsay: () => go(picSayScreen, picSayNew(gameLang())),
       pairs: () => go(pairsScreen, { code: gameLang(), round: 0, rounds: 5, miss: 0, used: {} }),
       glang: c => { setGameLang(c); swap(screenGames); },
       speed: () => { speedLang = gameLang(); go(screenSpeedSetup); },
@@ -2029,6 +2031,64 @@
     </div>`, { back: LH.back, again: () => swap(pairsScreen, { code: G.code, round: 0, rounds: 5, miss: 0, used: {} }) });
     if (n) sayHe(G.miss === 0 ? 'מושלם!' : 'כל הכבוד!', true);
   }
+
+  // ---------- SAY THE PICTURE: a picture + the word, the app says it, the learner says it into the mic. 6 pictures.
+  function picSayPool(code) {
+    return conceptIds('w', null, 1, code).filter(id => (C[id].pic || (/^w_/.test(id) && !PIC_UNCLEAR.has(id))) && LH.emojiParts(C[id].e).length === 1 && item(code, id).t.length <= 20);
+  }
+  function picSayScreen(S) {
+    const code = S.code, l = L(code);
+    if (S.i >= S.ids.length) return picSayEnd(S);
+    const it = item(code, S.ids[S.i]);
+    let busy = false;
+    render(`<div class="scr nonav" style="text-align:center">
+      <div class="top"><button class="ib" data-on="quit">✕</button><div class="tbar" style="flex:1;margin:0 12px"><i style="width:${Math.round(100 * S.i / S.ids.length)}%;background:${l.color}"></i></div><div class="pill">${S.i + 1}/${S.ids.length}</div></div>
+      <div class="ttl" style="margin:14px 0 6px;font-size:24px">${G('אמור', 'אמרי')} בקול מה בתמונה</div>
+      <div class="psimg" style="margin:10px 0">${P(it.e, 'psimg')}</div>
+      <div class="${l.dir === 'rtl' ? 'rtl' : 'ltr'}" style="font-size:34px;font-weight:800;color:${l.color}">${esc(it.t)}</div>
+      <div class="mut" style="margin:4px 0 2px">${esc(it.tr || '')}</div>
+      <div class="mut">${esc(plainHe(it.he))}</div>
+      <button class="ib" data-on="hear" style="margin:14px auto 6px;width:60px;height:60px;font-size:26px">${P('🔊')}</button>
+      <div id="psHeard" class="mut" style="min-height:24px;margin:6px 0"></div>
+      <button class="btn b1" id="psMic" style="background:${l.color};margin-bottom:10px" data-on="mic">${P('🎤')} ${G('לחץ', 'לחצי')} ו${G('אמור', 'אמרי')} את המילה</button>
+      <button class="btn b2" data-on="skip">דלג</button>
+    </div>`, {
+      quit: LH.back,
+      hear: () => { LH.hush(); sayItem(code, it, 0.85); },
+      skip: () => { LH.hush(); S.i++; swap(picSayScreen, S); },
+      mic: () => {
+        if (busy) return; busy = true; LH.hush();
+        const btn = document.getElementById('psMic'), hd = document.getElementById('psHeard');
+        btn.innerHTML = `${P('🎤')} ${G('מקשיב', 'מקשיבה')}... ${G('דבר', 'דברי')} עכשיו`;
+        LH.listen(asrLang(code), p => { hd.textContent = '🎤 ' + p; }).then(r => {
+          busy = false;
+          btn.innerHTML = `${P('🎤')} ${G('נסה', 'נסי')} שוב`;
+          if (r.st !== 'ok') { hd.textContent = r.st === 'nomatch' ? 'לא שמעתי, אפשר לנסות שוב' : 'הזיהוי הקולי לא זמין כאן. אפשר לדלג'; return; }
+          const m = LH.matchSpeech(r.alts, [it.t], code, r.conf);
+          if (m.ok) {
+            S.ok++; hd.innerHTML = `<b style="color:#20c997">✔ מצוין! "${esc(m.heard)}"</b>`;
+            sayHe('מצוין!', true).then(() => { S.i++; swap(picSayScreen, S); });
+          } else {
+            S.miss++; hd.innerHTML = `שמעתי "${esc(m.heard)}". ${G('נסה', 'נסי')} שוב`;
+            sayItem(code, it, 0.8);
+          }
+        });
+      }
+    });
+    LH.wait(300).then(() => sayItem(code, it));
+  }
+  function picSayEnd(S) {
+    const l = L(S.code);
+    render(`<div class="scr nonav" style="text-align:center">
+      <div class="top"><button class="ib" data-on="back">✕</button><div class="ttl">${P('🗣️')} אמור את התמונה</div><div style="width:40px"></div></div>
+      <div style="margin:40px 0 10px">${P(S.ok === S.ids.length ? '🏆' : '⭐', 'onbpic')}</div>
+      <div class="ttl">${S.ok} מתוך ${S.ids.length} נאמרו נכון</div>
+      <div class="mut" style="margin:8px 0 24px">${esc(l.name)}</div>
+      <button class="btn b1" style="background:${l.color};margin-bottom:10px" data-on="again">${P('🗣️')} עוד סיבוב</button>
+      <button class="btn b2" data-on="back">חזרה למשחקונים</button>
+    </div>`, { back: LH.back, again: () => swap(picSayScreen, picSayNew(S.code)) });
+  }
+  const picSayNew = code => ({ code, i: 0, ok: 0, miss: 0, ids: shuffle(picSayPool(code)).slice(0, 6) });
 
   // ---------- SPEED GAME (a countdown on every question)
   function bestAll() { const b = LH.S.best || {}; const v = Object.keys(b).map(k => b[k]); return v.length ? Math.max(...v) : 0; }
