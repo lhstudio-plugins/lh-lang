@@ -33,10 +33,45 @@
     const t = LH.S.timeLog = LH.S.timeLog || {}, k = todayKey();
     t[k] = (t[k] || 0) + 10;
     for (const x in t) if (x !== k && Object.keys(t).length > 60) delete t[x];
+    const u = usage(); u.tot += 10; const lc = curLangUse(); if (lc) u.lang[lc] = (u.lang[lc] || 0) + 10;
     LH.save();
     const el = document.getElementById('todayMin'); if (el) el.outerHTML = timeCard();
   }, 10000);
   const todaySecs = () => ((LH.S.timeLog || {})[todayKey()] || 0);
+  // ---------- anonymous usage report for the app owner (no name, no email: a random id per device).
+  // Sent to the owner's private database; only the owner's admin page (with its secret key) can read it. Off switch in Settings.
+  const STATS_URL = ''; // e.g. https://<project>-default-rtdb.<region>.firebasedatabase.app
+  function usage() {
+    const u = LH.S.usage = LH.S.usage || {};
+    if (!u.id) { u.id = Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4); u.first = Date.now(); }
+    u.tot = u.tot || 0; u.lang = u.lang || {}; u.scr = u.scr || {};
+    return u;
+  }
+  const GAME_SCREENS = /^(pairsScreen|picSayScreen|storyScreen|heardScreen|speedScreen|battleScreen|taleQuiz|screenSpeedSetup|screenBattleSetup)$/;
+  function curLangUse() {
+    const top = stack[stack.length - 1], name = top && top[0].name || '';
+    if (GAME_SCREENS.test(name) || name === 'screenGames') return gameLang();
+    const a = top && top[1] && top[1][0];
+    if (typeof a === 'string' && LH.langs[a]) return a;
+    if (a && a.code && LH.langs[a.code]) return a.code;
+    return LH.S.lastLang || null;
+  }
+  function useScreen(fn) {
+    const n = fn && fn.name; if (!n) return;
+    const u = usage(); u.scr[n] = (u.scr[n] || 0) + 1;
+  }
+  let lastSent = 0;
+  function sendUsage(force) {
+    if (!STATS_URL || prefs().noStats || (!force && Date.now() - lastSent < 180000)) return;
+    lastSent = Date.now();
+    const u = usage(), ua = navigator.userAgent;
+    const body = { tot: u.tot, first: u.first, last: Date.now(), lang: u.lang, scr: u.scr, days: LH.S.timeLog || {},
+      plat: LH.isAndroid ? 'android' : /iPhone|iPad/.test(ua) ? 'iphone' : 'pc', goal: prefs().minutes || 0,
+      lvl: LH.S.level || {}, streak: LH.streak(), langs: codes().slice(0, 3) };
+    try { fetch(STATS_URL + '/u/' + u.id + '.json', { method: 'PUT', body: JSON.stringify(body), keepalive: true }).catch(() => {}); } catch (e) {}
+  }
+  setInterval(() => sendUsage(), 60000);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) sendUsage(true); });
   function timeCard() {
     const goal = prefs().minutes || 10, min = Math.floor(todaySecs() / 60), pct = Math.min(100, Math.round(100 * min / goal)), done = min >= goal;
     const fmt = m => m === 1 ? 'דקה אחת' : m + ' דקות';
@@ -193,7 +228,7 @@
   const stack = [];
   let onLeave = null;
   function leave() { LH.hush(); closeModal(); if (onLeave) { const f = onLeave; onLeave = null; f(); } }
-  function go(fn, ...args) { leave(); stack.push([fn, args]); fn(...args); window.scrollTo(0, 0); }
+  function go(fn, ...args) { leave(); useScreen(fn); stack.push([fn, args]); fn(...args); window.scrollTo(0, 0); }
   function swap(fn, ...args) { leave(); stack[stack.length - 1] = [fn, args]; fn(...args); window.scrollTo(0, 0); }
   function home(fn) { leave(); stack.length = 0; go(fn || screenHome); }
   LH.back = function () {
@@ -2840,11 +2875,14 @@
       <div class="note">${LH.isAndroid ? 'בכל שפה אפשר לבחור קול (לחץ "החלף" ושמע כל אחד). אם שפה לא נשמעת: הגדרות הטלפון ← הקראת טקסט (Google) ← התקנת נתוני קול, ומורידים את השפה.' : 'הקולות הטבעיים הם הכי ברורים. הם עובדים כשיש אינטרנט; בלי אינטרנט המחשב עובר לקול פשוט יותר.'}</div>
       ${voices}
       ${LH.isAndroid ? '<button class="btn b2" style="margin:6px 0 12px" data-on="ttsset">פתח הגדרות קול של הטלפון</button>' : ''}
+      <div class="sec">פרטיות</div>
+      <div class="set"><div class="g"><div class="t">שליחת נתוני שימוש אנונימיים</div><div class="d">כמה זמן לומדים, באילו שפות ובאילו משחקונים. בלי שם ובלי פרטים אישיים, רק כדי לשפר את האפליקציה</div></div><button class="tog ${p.noStats ? '' : 'on'}" data-on="stats"></button></div>
       <div class="sec">התקדמות</div>
       <button class="btn b2" data-on="reset">🗑️ איפוס כל ההתקדמות</button>
       <div class="mut" style="text-align:center;font-size:13px;margin-top:18px">LH · גרסה 1.1 · L.H Studio<br>איורים: Twemoji © Twitter / jdecked, רישיון CC-BY 4.0</div>
     </div>${nav('set')}`, Object.assign({
       tog: k => { p[k] = !p[k]; LH.save(); swap(screenSettings); },
+      stats: () => { p.noStats = !p.noStats; LH.save(); swap(screenSettings); },
       vtest: c => {
         LH.hush();
         const el = document.getElementById('vs_' + c);
