@@ -40,7 +40,7 @@
   const todaySecs = () => ((LH.S.timeLog || {})[todayKey()] || 0);
   // ---------- anonymous usage report for the app owner (no name, no email: a random id per device).
   // Sent to the owner's private database; only the owner's admin page (with its secret key) can read it. Off switch in Settings.
-  const STATS_URL = ''; // e.g. https://<project>-default-rtdb.<region>.firebasedatabase.app
+  const STATS_URL = 'https://lh-lang-default-rtdb.europe-west1.firebasedatabase.app'; // owner's Firebase project lh-lang (free Spark plan)
   function usage() {
     const u = LH.S.usage = LH.S.usage || {};
     if (!u.id) { u.id = Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4); u.first = Date.now(); }
