@@ -548,3 +548,7 @@ button.resume.plain .pill { background: var(--card2); color: var(--ink); }
 .nav button.homebtn b img.tw { width: 32px; height: 32px; }
 .nav .on b { background: radial-gradient(circle, #4f8cffaa, #4f8cff33 70%); box-shadow: 0 0 20px #4f8cffaa; }
 .nav button.on { color: var(--gold); }.nav button, .nav button.on, .nav button.homebtn { color: #ffffff !important; font-weight: 700; }
+.nav button b { width: 48px; height: 48px; background: radial-gradient(circle, #9db8ff66, #4f8cff22 70%); }
+.nav button b img.tw { width: 32px; height: 32px; filter: brightness(1.25) saturate(1.2) drop-shadow(0 0 1.5px #ffffffcc) drop-shadow(0 2px 3px #000a); }
+.nav button.homebtn b { width: 56px; height: 56px; }
+.nav button.homebtn b img.tw { width: 36px; height: 36px; }
