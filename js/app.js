@@ -1527,7 +1527,7 @@
   const CV = [
     ['he', 'עברית', '🇮🇱', 'he-IL', 'iw'], ['en', 'אנגלית', '🇺🇸', 'en-US', 'en'], ['es', 'ספרדית', '🇪🇸', 'es-ES', 'es'],
     ['ar', 'ערבית', '🇯🇴', 'ar-JO', 'ar'], ['tr', 'טורקית', '🇹🇷', 'tr-TR', 'tr'], ['fr', 'צרפתית', '🇫🇷', 'fr-FR', 'fr'],
-    ['pt', 'פורטוגזית', '🇧🇷', 'pt-BR', 'pt'], ['ma', 'מרוקאית', '🇲🇦', 'ar-MA', 'ar'], ['tn', 'תוניסאית', '🇹🇳', 'ar-TN', 'ar'], ['ru', 'רוסית', '🇷🇺', 'ru-RU', 'ru'],
+    ['pt', 'פורטוגזית', '🇧🇷', 'pt-BR', 'pt'], ['ma', 'מרוקאית', '🇲🇦', 'ar-MA', 'ar'], ['ru', 'רוסית', '🇷🇺', 'ru-RU', 'ru'],
     ['it', 'איטלקית', '🇮🇹', 'it-IT', 'it'], ['de', 'גרמנית', '🇩🇪', 'de-DE', 'de'], ['el', 'יוונית', '🇬🇷', 'el-GR', 'el'],
     ['th', 'תאילנדית', '🇹🇭', 'th-TH', 'th'], ['zh', 'סינית', '🇨🇳', 'zh-CN', 'zh-CN'], ['ja', 'יפנית', '🇯🇵', 'ja-JP', 'ja'],
     ['ko', 'קוריאנית', '🇰🇷', 'ko-KR', 'ko'], ['hi', 'הינדי', '🇮🇳', 'hi-IN', 'hi'], ['nl', 'הולנדית', '🇳🇱', 'nl-NL', 'nl'],
@@ -1634,6 +1634,8 @@
   function screenConv() {
     const p = prefs();
     const c = p.conv || (p.conv = { me: 'he', them: codes()[0] && cvL(codes()[0])[0] === codes()[0] ? codes()[0] : 'en', flip: false });
+    if (!CV.some(x => x[0] === c.them)) c.them = 'en';
+    if (!CV.some(x => x[0] === c.me)) c.me = 'he';
     const me = cvL(c.me), th = cvL(c.them);
     const opts = sel => CV.map(x => `<option value="${x[0]}" ${x[0] === sel ? 'selected' : ''}>${x[1]}</option>`).join('');
     const canMic = LH.canListen();
