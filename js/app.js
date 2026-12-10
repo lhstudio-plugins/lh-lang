@@ -1565,7 +1565,7 @@
         <div class="cvout" id="out_${who}" dir="${RTLL[L1[0]] ? 'rtl' : 'ltr'}"><span class="cvhint">${who === 'me' ? 'כאן יופיע מה שהצד השני אמר, מתורגם' : 'Here: what the other side said, translated'}</span></div>
         <button class="cvmic" id="mic_${who}" data-on="talk" data-arg="${who}" ${canMic ? '' : 'disabled'}>${P('🎤')}<span>${who === 'me' ? G('לחץ ודבר', 'לחצי ודברי') : 'לחץ ודבר · ' + L1[1]}</span></button>
       </div>`;
-    const logHtml = cvLog.map((x, i) => `<div class="cvb ${x.who}"><div class="o" dir="auto">${esc(x.src)}</div><div class="t" dir="auto">${esc(x.out)}</div><button class="sp" data-on="again" data-arg="${i}">🔊</button></div>`).reverse().join('');
+    const logHtml = cvLog.map((x, i) => `<div class="cvb ${x.who}" data-i="${i}"><div class="o" dir="auto">${esc(x.src)}</div><div class="t" dir="auto">${esc(x.out)}</div><button class="sp" data-on="again" data-arg="${i}">🔊</button></div>`).reverse().join('');
     const html = (`<div class="scr">
       <div class="hf"><div class="ic">${P('🌐')}</div><div class="tt">נהל שיחה</div><div class="ds">כל אחד מדבר בשפה שלו, והטלפון מתרגם ואומר בקול. ${G('שים', 'שימי')} את הטלפון ביניכם. <b>צריך אינטרנט</b> רק למסך הזה.</div></div>
       <div class="cvlangs">
@@ -1600,25 +1600,45 @@
           mine.innerHTML = why === '' ? '' : `<span class="cvhint">${esc(why || 'זיהוי הדיבור לא עבד. נסו שוב.')}</span>`;
           return;
         }
-        const src = res.alts[0];
-        mine.innerHTML = `<span class="cvsrc">${esc(src)}</span>`;
-        out.innerHTML = `<span class="cvhint">${P('⏳')} מתרגם…</span>`;
-        let tr;
-        try { tr = await cvTranslate(src, from[0], to[0]); }
-        catch (e) { out.innerHTML = `<span class="cvhint">${P('📶')} אין חיבור לתרגום. צריך אינטרנט למסך הזה.</span>`; return; }
-        out.innerHTML = `<span class="cvtr">${esc(tr)}</span>`;
-        cvLog.push({ who, src, out: tr, to: to[0] });
-        const lg = document.getElementById('cvlog');
-        if (lg) {
-          const x = cvLog[cvLog.length - 1], d = document.createElement('div');
-          d.innerHTML = `<div class="cvb ${x.who}"><div class="o" dir="auto">${esc(x.src)}</div><div class="t" dir="auto">${esc(x.out)}</div><button class="sp" data-on="again" data-arg="${cvLog.length - 1}">🔊</button></div>`;
-          const b = d.firstChild; bind(d, H); lg.insertBefore(b, lg.firstChild);
-          document.getElementById('cvwrap').style.display = '';
-        }
-        const st = await LH.say(tr, [to[3]], 1, to[0] === 'he' ? 'he' : null);
-        if (st === 'missing') out.insertAdjacentHTML('beforeend', `<div class="cvhint">אין במכשיר קול ל${esc(to[1])}, אז רק כתוב.</div>`);
+        send(who, res.alts[0], -1);
       }
     }, NAV);
+    // translate what one side said (or typed / corrected), show it on the other side, log it and say it aloud.
+    // idx >= 0: a correction of that log entry, which is replaced
+    async function send(who, src, idx) {
+      const from = who === 'me' ? me : th, to = who === 'me' ? th : me;
+      const mine = document.getElementById('out_' + who), out = document.getElementById('out_' + (who === 'me' ? 'them' : 'me'));
+      LH.hush();
+      out.innerHTML = `<span class="cvhint">${P('⏳')} ${who === 'me' ? 'Translating…' : 'מתרגם…'}</span>`;
+      let tr;
+      try { tr = await cvTranslate(src, from[0], to[0]); }
+      catch (e) { out.innerHTML = `<span class="cvhint">${P('📶')} אין חיבור לתרגום. צריך אינטרנט למסך הזה.</span>`; editBox(who, src, idx); return; }
+      out.innerHTML = `<span class="cvtr">${esc(tr)}</span>`;
+      const x = { who, src, out: tr, to: to[0] };
+      if (idx >= 0 && cvLog[idx]) cvLog[idx] = x; else { cvLog.push(x); idx = cvLog.length - 1; }
+      editBox(who, src, idx);
+      const lg = document.getElementById('cvlog');
+      if (lg) {
+        const d = document.createElement('div');
+        d.innerHTML = `<div class="cvb ${x.who}" data-i="${idx}"><div class="o" dir="auto">${esc(x.src)}</div><div class="t" dir="auto">${esc(x.out)}</div><button class="sp" data-on="again" data-arg="${idx}">🔊</button></div>`;
+        bind(d, H);
+        const old = lg.querySelector(`.cvb[data-i="${idx}"]`);
+        if (old) old.replaceWith(d.firstChild); else lg.insertBefore(d.firstChild, lg.firstChild);
+        document.getElementById('cvwrap').style.display = '';
+      }
+      const st = await LH.say(tr, [to[3]], 1, to[0] === 'he' ? 'he' : null);
+      if (st === 'missing') out.insertAdjacentHTML('beforeend', `<div class="cvhint">אין במכשיר קול ל${esc(to[1])}, אז רק כתוב.</div>`);
+    }
+    // what was heard, as text the speaker can tap and fix with the keyboard, then translate again
+    function editBox(who, src, idx) {
+      const mine = document.getElementById('out_' + who); if (!mine) return;
+      mine.innerHTML = `<textarea class="cvedit" rows="2" dir="auto">${esc(src)}</textarea><button class="cvfix" style="display:none">✔ ${who === 'me' ? 'תרגם מחדש' : 'Translate again'}</button><div class="cvhint cvtap">${P('✏️')} ${who === 'me' ? 'טעות? ' + G('לחץ', 'לחצי') + ' על הטקסט ' + G('ותקן', 'ותקני') : 'Mistake? Tap the text to fix it'}</div>`;
+      const ta = mine.querySelector('textarea'), fix = mine.querySelector('.cvfix'), tap = mine.querySelector('.cvtap');
+      const grow = () => { ta.style.height = 'auto'; ta.style.height = ta.scrollHeight + 'px'; };
+      grow();
+      ta.addEventListener('input', () => { grow(); const ch = ta.value.trim() && ta.value.trim() !== src; fix.style.display = ch ? '' : 'none'; tap.style.display = ch ? 'none' : ''; });
+      fix.addEventListener('click', () => { const v = ta.value.trim(); if (v) { ta.blur(); send(who, v, idx); } });
+    }
     render(html, H);
     document.getElementById('cv_me').onchange = e => { c.me = e.target.value; LH.save(); swap(screenConv); };
     document.getElementById('cv_them').onchange = e => { c.them = e.target.value; LH.save(); swap(screenConv); };

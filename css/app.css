@@ -583,3 +583,7 @@ button.resume.plain .pill { background: var(--card2); color: var(--ink); }
 .cvb .t { font-size: 18px; font-weight: 700; color: #fff; margin-top: 2px; }
 .cvb .sp { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); font-size: 20px; }
 .nav button { font-size: 11px; }
+.cvedit { width: 100%; font: inherit; font-size: 18px; color: #fff; background: transparent; border: 0; border-bottom: 1px dashed #ffffff55; resize: none; outline: none; padding: 2px 0 4px; user-select: text; -webkit-user-select: text; overflow: hidden; }
+.cvedit:focus { border-bottom-color: var(--gold); }
+.cvfix { margin-top: 8px; background: var(--gold); color: #000; font-weight: 800; border-radius: 12px; padding: 8px 14px; font-size: 15px; }
+.cvtap { margin-top: 4px; font-size: 13px; }
