@@ -1561,6 +1561,10 @@
     'نجي': 'آتي', 'نمشي': 'أذهب', 'ناكل': 'آكل', 'نشرب': 'أشرب', 'نعمل': 'أفعل', 'نخدم': 'أعمل', 'نقرا': 'أدرس', 'نرقد': 'أنام', 'نشري': 'أشتري', 'نقعد': 'أبقى', 'نحكي': 'أتكلم', 'نعرف': 'أعرف', 'نفهم': 'أفهم', 'نشوف': 'أرى', 'نستنى': 'أنتظر', 'نخلص': 'أدفع',
     'اقعد': 'اجلس', 'ريّض': 'بهدوء', 'ريض': 'بهدوء', 'رايض': 'بهدوء', 'ساكت': 'بهدوء', 'احكي': 'تكلم', 'ايجا': 'تعال', 'ايجى': 'تعال', 'امشي': 'اذهب', 'عطيني': 'أعطني', 'استنى': 'انتظر', 'شوف': 'انظر', 'ارقد': 'نم', 'اخدم': 'اعمل',
     'كرهبة': 'سيارة', 'الكرهبة': 'السيارة', 'ماكلة': 'طعام', 'الماكلة': 'الطعام', 'فلوس': 'نقود', 'الفلوس': 'النقود', 'الدار': 'البيت', 'دار': 'بيت', 'الضو': 'الكهرباء', 'سوم': 'سعر', 'السوم': 'السعر',
+    'گلس': 'اجلس', 'ڭلس': 'اجلس', 'كلس': 'اجلس', 'تسنى': 'انتظر', 'شوية': 'قليلا', 'شويّة': 'قليلا', 'شوي': 'قليلا', 'الطوموبيل': 'السيارة', 'طوموبيل': 'سيارة',
+    'هادا': 'هذا', 'هادي': 'هذه', 'بغيتي': 'تريد', 'ماكاينش': 'لا يوجد', 'كاينش': 'يوجد', 'سير': 'اذهب', 'أجي': 'تعال', 'اجي': 'تعال',
+    'قديش': 'كم', 'قدّيش': 'كم', 'حقها': 'سعرها', 'حقه': 'سعره', 'حقو': 'سعره', 'بدي': 'أريد', 'بدك': 'تريد', 'شو': 'ماذا', 'هلق': 'الآن', 'هلأ': 'الآن',
+    'كتير': 'كثيرا', 'منيح': 'جيد', 'مش': 'لست', 'فاهم': 'أفهم', 'هيك': 'هكذا', 'ليش': 'لماذا', 'إيمتى': 'متى',
     'هكا': 'هكذا', 'هكاكة': 'هكذا', 'هذاكا': 'ذلك', 'هاذي': 'هذه', 'هاذا': 'هذا', 'بالحق': 'حقا'
   };
   function maghToMsa(s) {
@@ -1573,20 +1577,59 @@
     }).join('').replace(/\s+/g, ' ').trim();
   }
   LH._maghToMsa = maghToMsa;
+  // and back: what the translator writes in standard Arabic -> how a Tunisian / Moroccan says it
+  // ("סגור את הדלת" came out "أغلق الباب"; a Tunisian says "سكّر الباب"). [standard (regex text), Tunisian, Moroccan], longest first
+  const MSA_MAGH = [
+    ['اجلس بهدوء', 'اقعد ريّض', 'گلس بشوية'], ['كيف حالك', 'شنحوالك', 'كيداير'], ['شكرا جزيلا', 'يعيشك برشا', 'شكرا بزاف'],
+    ['تعال [اإ]لى هنا', 'ايجا لهنا', 'أجي لهنا'], ['انتظر (?:دقيقة|لحظة)', 'استنى شويّة', 'تسنى شوية'], ['لا مشكلة', 'ما فمّاش مشكل', 'ماكاينش مشكل'],
+    ['لا يوجد', 'ما فمّاش', 'ماكاينش'], ['لا [أا]فهم|لم [أا]فهم', 'ما فهمتش', 'ما فهمتش'], ['لا [أا]عرف', 'ما نعرفش', 'ما عرفتش'],
+    ['[أا]ريد [أا]ن', 'نحب', 'بغيت'], ['كم يكلف(?: هذا)?|كم سعره|كم الثمن|كم السعر', 'بقدّاش', 'بشحال'], ['ما هذا', 'شنوّة هذا', 'اشنو هادا'],
+    ['هل لديك', 'عندك', 'واش عندك'], ['نراكم غدا|[أا]راك غدا', 'نتلاقاو غدوة', 'نتلاقاو غدا'], ['قم بتشغيل|شغّل|شغل|[أا]شعل', 'شعّل', 'شعل'],
+    ['[اإ]نه|[اإ]نها', '', ''], ['[أا]غلق', 'سكّر', 'سدّ'], ['افتح', 'حلّ', 'حلّ'], ['اجلس', 'اقعد', 'گلس'], ['[أا]ين', 'وين', 'فين'], ['كم', 'قدّاش', 'شحال'],
+    ['[أا]ريد', 'نحب', 'بغيت'], ['تريد', 'تحب', 'بغيتي'], ['شكرا', 'يعيشك', 'شكرا'], ['تعال', 'ايجا', 'أجي'], ['انتظر', 'استنى', 'تسنى'],
+    ['ماذا', 'شنوّة', 'اشنو'], ['لماذا', 'علاش', 'علاش'], ['متى', 'وقتاش', 'إمتى'], ['ستأتي', 'باش تجي', 'غادي تجي'], ['يوجد', 'فمّا', 'كاين'],
+    ['الآن', 'توّا', 'دابا'], ['جيد', 'باهي', 'مزيان'], ['جدا|كثيرا', 'برشا', 'بزاف'], ['قليلا', 'شويّة', 'شوية'], ['[أا]عطني', 'عطيني', 'عطيني'],
+    ['غدا', 'غدوة', 'غدا'], ['[أا]طفئ', 'طفّي', 'طفي'], ['لديك', 'عندك', 'عندك'], ['لدي', 'عندي', 'عندي'], ['هل', '', 'واش'],
+    ['المال', 'الفلوس', 'الفلوس'], ['السيارة', 'الكرهبة', 'الطوموبيل'], ['سيارة', 'كرهبة', 'طوموبيل'], ['النافذة', 'الشبّاك', 'الشرجم'],
+    ['الضوء', 'الضو', 'الضو'], ['بسرعة', 'بالزربة', 'دغيا'], ['افعلها', 'اعملها', 'ديرها'], ['افعل', 'اعمل', 'دير'], ['متعب', 'عيّان', 'عيان'],
+    ['آكل|[أا]كل', 'ناكل', 'ناكل'], ['[أا]شرب', 'نشرب', 'نشرب'], ['[أا]ذهب', 'نمشي', 'نمشي'], ['[أا]نام', 'نرقد', 'نعس'], ['[أا]رى', 'نشوف', 'نشوف'],
+    ['[أا]تكلم', 'نحكي', 'نهضر'], ['[أا]شتري', 'نشري', 'نشري'], ['[أا]عمل', 'نخدم', 'نخدم'], ['[أا]فهم', 'نفهم', 'نفهم'], ['[أا]عرف', 'نعرف', 'نعرف'],
+    ['هيا', 'يلّا', 'يالاه'], ['وداعا', 'بالسلامة', 'بسلامة'], ['اذهب|ابتعد|يبتعد', 'امشي', 'سير'], ['ليس', 'موش', 'ماشي'], ['[أا]نا ذاهب', 'أنا ماشي', 'أنا غادي']
+  ].map(([w, tn, ma]) => [new RegExp('(^|[\\s،؟?!.,])(و|ف)?(?:' + w + ')(?=$|[\\s،؟?!.,])', 'g'), tn, ma]);
+  function msaToMagh(s, v) {
+    s = String(s).replace(/[ًٌٍَُِّْ]/g, '');
+    MSA_MAGH.forEach(([re, tn, ma]) => { const to = v === 'ma' ? ma : tn; s = s.replace(re, (m, a, pre) => a + (to ? (pre || '') + to : '')); });
+    return s.replace(/\s+([،؟?!.,])/g, '$1').replace(/\s+/g, ' ').trim();
+  }
+  LH._msaToMagh = msaToMagh;
+  LH._cvTranslate = (t, f, to) => cvTranslate(t, f, to);
   async function cvTranslate(text, from, to) {
-    if (from === 'tn' || from === 'ma') text = maghToMsa(text);
+    // spoken Arabic (ours is Levantine, plus Tunisian / Moroccan) -> standard Arabic first: the translator knows only that
+    if (from === 'tn' || from === 'ma' || from === 'ar') text = maghToMsa(text);
+    if (to === 'tn' || to === 'ma') return msaToMagh(await cvTranslate0(text, from, 'ar'), to);
+    return cvTranslate0(text, from, to);
+  }
+  async function cvTranslate0(text, from, to) {
     const a = cvL(from), b = cvL(to);
     if (a[4] === b[4]) return text;
-    try {
+    // Google only (MyMemory, the old fallback, answered with random film subtitles: "close the door" -> "you're onto something!").
+    // Two Google addresses, then one more try a second later; if all fail the screen says to try again.
+    const gtx = async () => {
       const r = await fetch(`https://translate.googleapis.com/translate_a/single?client=gtx&dt=t&sl=${a[4]}&tl=${b[4]}`,
         { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' }, body: 'q=' + encodeURIComponent(text) });
-      if (r.ok) { const j = await r.json(); const s = (j[0] || []).map(x => x[0] || '').join('').trim(); if (s) return s; }
-    } catch (e) {}
-    const code = c => c === 'iw' ? 'he' : c === 'zh-CN' ? 'zh' : c;
-    const r2 = await fetch(`https://api.mymemory.translated.net/get?langpair=${code(a[4])}|${code(b[4])}&q=${encodeURIComponent(text)}`);
-    const j2 = await r2.json(); const s2 = j2 && j2.responseData && j2.responseData.translatedText;
-    if (!s2) throw new Error('no translation');
-    return s2;
+      if (!r.ok) return ''; const j = await r.json(); return (j[0] || []).map(x => x[0] || '').join('').trim();
+    };
+    const dict = async () => {
+      const r = await fetch(`https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=${a[4]}&tl=${b[4]}&q=${encodeURIComponent(text)}`);
+      if (!r.ok) return ''; const j = await r.json();
+      const x = Array.isArray(j) ? j[0] : j && j.sentences ? j.sentences.map(s => s.trans || '').join('') : '';
+      return String(Array.isArray(x) ? x[0] : x || '').trim();
+    };
+    for (let k = 0; k < 2; k++) {
+      for (const f of [gtx, dict]) { try { const s = await f(); if (s) return s; } catch (e) {} }
+      await LH.wait(1200);
+    }
+    throw new Error('no translation');
   }
   function screenConv() {
     const p = prefs();
