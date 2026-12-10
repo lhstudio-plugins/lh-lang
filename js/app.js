@@ -1527,7 +1527,7 @@
   const CV = [
     ['he', 'עברית', '🇮🇱', 'he-IL', 'iw'], ['en', 'אנגלית', '🇺🇸', 'en-US', 'en'], ['es', 'ספרדית', '🇪🇸', 'es-ES', 'es'],
     ['ar', 'ערבית', '🇯🇴', 'ar-JO', 'ar'], ['tr', 'טורקית', '🇹🇷', 'tr-TR', 'tr'], ['fr', 'צרפתית', '🇫🇷', 'fr-FR', 'fr'],
-    ['pt', 'פורטוגזית', '🇧🇷', 'pt-BR', 'pt'], ['ma', 'מרוקאית', '🇲🇦', 'ar-MA', 'ar'], ['ru', 'רוסית', '🇷🇺', 'ru-RU', 'ru'],
+    ['pt', 'פורטוגזית', '🇧🇷', 'pt-BR', 'pt'], ['ma', 'מרוקאית', '🇲🇦', 'ar-MA', 'ar'], ['tn', 'תוניסאית', '🇹🇳', 'ar-TN', 'ar'], ['ru', 'רוסית', '🇷🇺', 'ru-RU', 'ru'],
     ['it', 'איטלקית', '🇮🇹', 'it-IT', 'it'], ['de', 'גרמנית', '🇩🇪', 'de-DE', 'de'], ['el', 'יוונית', '🇬🇷', 'el-GR', 'el'],
     ['th', 'תאילנדית', '🇹🇭', 'th-TH', 'th'], ['zh', 'סינית', '🇨🇳', 'zh-CN', 'zh-CN'], ['ja', 'יפנית', '🇯🇵', 'ja-JP', 'ja'],
     ['ko', 'קוריאנית', '🇰🇷', 'ko-KR', 'ko'], ['hi', 'הינדי', '🇮🇳', 'hi-IN', 'hi'], ['nl', 'הולנדית', '🇳🇱', 'nl-NL', 'nl'],
@@ -1537,7 +1537,7 @@
     ['id', 'אינדונזית', '🇮🇩', 'id-ID', 'id'], ['bg', 'בולגרית', '🇧🇬', 'bg-BG', 'bg'], ['ka', 'גאורגית', '🇬🇪', 'ka-GE', 'ka']
   ];
   const cvL = id => CV.find(x => x[0] === id) || CV[0];
-  const RTLL = { he: 1, ar: 1, ma: 1, fa: 1 };
+  const RTLL = { he: 1, ar: 1, ma: 1, tn: 1, fa: 1 };
   let cvLog = [];
   // free translation: Google's public endpoint first, MyMemory if it fails
   async function cvTranslate(text, from, to) {
