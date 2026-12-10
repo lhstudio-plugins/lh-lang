@@ -2022,10 +2022,10 @@
       <div class="cats">
         <button class="cat game vivid" data-on="speed" style="background:linear-gradient(150deg,#ff8a3d,#ff5d73)"><div class="e">${P('⏱️')}</div><div class="t">משחק מהירות</div><div class="d">10 שניות לכל שאלה · שיא: ${best}</div></button>
         <button class="cat game vivid" data-on="battle" style="background:linear-gradient(150deg,#7b5cff,#4f8cff)"><div class="e">${P('⚔️')}</div><div class="t">קרב חברים</div><div class="d">שניים על טלפון אחד · עד 10</div></button>
-        <button class="cat game vivid" data-on="pairs" style="background:linear-gradient(150deg,#20c997,#0ea5a0)"><div class="e">${P('🧩')}</div><div class="t">חבר את הזוגות</div><div class="d">עברית מול ${esc(l.name)} · 5 סיבובים</div><span class="newb">חדש!</span></button>
-        <button class="cat game vivid dark" data-on="picsay" style="background:linear-gradient(150deg,#ffc94d,#ff9a3d)"><div class="e">${P('🗣️')}</div><div class="t">אמור את התמונה</div><div class="d">10 תמונות לפי הרמה שלך</div><span class="newb">חדש!</span></button>
-        ${LH.STORIES[gl] ? `<button class="cat game vivid" data-on="story" style="background:linear-gradient(150deg,#ec4899,#a855f7)"><div class="e">${P('📖')}</div><div class="t">סיפור קצר</div><div class="d">שומעים 3-4 משפטים ועונים מה הבנת</div><span class="newb">חדש!</span></button>` : ''}
-        <button class="cat game vivid" data-on="heard" style="background:linear-gradient(150deg,#4f8cff,#7b5cff)"><div class="e">${P('👂')}</div><div class="t">מה הוא אמר?</div><div class="d">שומעים משפט ובוחרים מה הפירוש</div><span class="newb">חדש!</span></button>
+        <button class="cat game vivid" data-on="pairs" style="background:linear-gradient(150deg,#20c997,#0ea5a0)"><div class="e">${P('🧩')}</div><div class="t">חבר את הזוגות</div><div class="d">עברית מול ${esc(l.name)} · 5 סיבובים</div></button>
+        <button class="cat game vivid dark" data-on="picsay" style="background:linear-gradient(150deg,#ffc94d,#ff9a3d)"><div class="e">${P('🗣️')}</div><div class="t">אמור את התמונה</div><div class="d">10 תמונות לפי הרמה שלך</div></button>
+        ${LH.STORIES[gl] ? `<button class="cat game vivid" data-on="story" style="background:linear-gradient(150deg,#ec4899,#a855f7)"><div class="e">${P('📖')}</div><div class="t">סיפור קצר</div><div class="d">שומעים 3-4 משפטים ועונים מה הבנת</div></button>` : ''}
+        <button class="cat game vivid" data-on="heard" style="background:linear-gradient(150deg,#4f8cff,#7b5cff)"><div class="e">${P('👂')}</div><div class="t">מה הוא אמר?</div><div class="d">שומעים משפט ובוחרים מה הפירוש</div></button>
       </div>
     </div>${nav('games')}`, Object.assign({
       picsay: () => go(picSayScreen, picSayNew(gameLang())),
