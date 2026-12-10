@@ -268,9 +268,9 @@
     const due = codes().reduce((n, c) => n + dueKeys(c).length, 0);
     const b = (id, ic, label) => `<button data-on="nav" data-arg="${id}" class="${on === id ? 'on' : ''}${id === 'home' ? ' homebtn' : ''}"><b>${P(ic)}</b>${label}${id === 'review' && due ? `<span class="badge">${due}</span>` : ''}</button>`;
     // home in the middle, bigger
-    return `<div class="nav">${b('review', '🔁', 'חזרה')}${b('dict', '📚', 'מילון')}${b('home', '🏠', 'בית')}${b('games', '🎮', 'משחקונים')}${b('talk', '🎧', 'מצב שיחה')}</div>`;
+    return `<div class="nav">${b('review', '🔁', 'חזרה')}${b('dict', '📚', 'מילון')}${b('home', '🏠', 'בית')}${b('games', '🎮', 'משחקונים')}${b('talk', '🎧', 'מצב שיחה')}${b('conv', '🌐', 'נהל שיחה')}</div>`;
   }
-  const NAV = { nav: id => home({ home: screenHome, dict: screenDict, review: screenReview, games: screenGames, talk: screenTalk, set: screenSettings }[id]), gear: () => home(screenSettings) };
+  const NAV = { nav: id => home({ home: screenHome, dict: screenDict, review: screenReview, games: screenGames, talk: screenTalk, conv: screenConv, set: screenSettings }[id]), gear: () => home(screenSettings) };
 
   // ---------- progress
   const letterKey = (code, i) => `${code}:L:${i}`;
@@ -1519,6 +1519,109 @@
     });
     if (!heAlts && !tgAlts) { const box = document.getElementById('alllangs'); if (box) box.innerHTML = ''; }
     return best;
+  }
+
+  // ---------- LIVE INTERPRETER ("נהל שיחה"): each side speaks its own language, the phone translates and says it aloud.
+  // Needs internet (free translation); the rest of the app works without it.
+  // [id, Hebrew name, flag, speech locale, translation code]
+  const CV = [
+    ['he', 'עברית', '🇮🇱', 'he-IL', 'iw'], ['en', 'אנגלית', '🇺🇸', 'en-US', 'en'], ['es', 'ספרדית', '🇪🇸', 'es-ES', 'es'],
+    ['ar', 'ערבית', '🇯🇴', 'ar-JO', 'ar'], ['tr', 'טורקית', '🇹🇷', 'tr-TR', 'tr'], ['fr', 'צרפתית', '🇫🇷', 'fr-FR', 'fr'],
+    ['pt', 'פורטוגזית', '🇧🇷', 'pt-BR', 'pt'], ['ma', 'מרוקאית', '🇲🇦', 'ar-MA', 'ar'], ['ru', 'רוסית', '🇷🇺', 'ru-RU', 'ru'],
+    ['it', 'איטלקית', '🇮🇹', 'it-IT', 'it'], ['de', 'גרמנית', '🇩🇪', 'de-DE', 'de'], ['el', 'יוונית', '🇬🇷', 'el-GR', 'el'],
+    ['th', 'תאילנדית', '🇹🇭', 'th-TH', 'th'], ['zh', 'סינית', '🇨🇳', 'zh-CN', 'zh-CN'], ['ja', 'יפנית', '🇯🇵', 'ja-JP', 'ja'],
+    ['ko', 'קוריאנית', '🇰🇷', 'ko-KR', 'ko'], ['hi', 'הינדי', '🇮🇳', 'hi-IN', 'hi'], ['nl', 'הולנדית', '🇳🇱', 'nl-NL', 'nl'],
+    ['pl', 'פולנית', '🇵🇱', 'pl-PL', 'pl'], ['uk', 'אוקראינית', '🇺🇦', 'uk-UA', 'uk'], ['ro', 'רומנית', '🇷🇴', 'ro-RO', 'ro'],
+    ['hu', 'הונגרית', '🇭🇺', 'hu-HU', 'hu'], ['cs', 'צ\'כית', '🇨🇿', 'cs-CZ', 'cs'], ['sv', 'שוודית', '🇸🇪', 'sv-SE', 'sv'],
+    ['am', 'אמהרית', '🇪🇹', 'am-ET', 'am'], ['fa', 'פרסית', '🇮🇷', 'fa-IR', 'fa'], ['vi', 'וייטנאמית', '🇻🇳', 'vi-VN', 'vi'],
+    ['id', 'אינדונזית', '🇮🇩', 'id-ID', 'id'], ['bg', 'בולגרית', '🇧🇬', 'bg-BG', 'bg'], ['ka', 'גאורגית', '🇬🇪', 'ka-GE', 'ka']
+  ];
+  const cvL = id => CV.find(x => x[0] === id) || CV[0];
+  const RTLL = { he: 1, ar: 1, ma: 1, fa: 1 };
+  let cvLog = [];
+  // free translation: Google's public endpoint first, MyMemory if it fails
+  async function cvTranslate(text, from, to) {
+    const a = cvL(from), b = cvL(to);
+    if (a[4] === b[4]) return text;
+    try {
+      const r = await fetch(`https://translate.googleapis.com/translate_a/single?client=gtx&dt=t&sl=${a[4]}&tl=${b[4]}`,
+        { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' }, body: 'q=' + encodeURIComponent(text) });
+      if (r.ok) { const j = await r.json(); const s = (j[0] || []).map(x => x[0] || '').join('').trim(); if (s) return s; }
+    } catch (e) {}
+    const code = c => c === 'iw' ? 'he' : c === 'zh-CN' ? 'zh' : c;
+    const r2 = await fetch(`https://api.mymemory.translated.net/get?langpair=${code(a[4])}|${code(b[4])}&q=${encodeURIComponent(text)}`);
+    const j2 = await r2.json(); const s2 = j2 && j2.responseData && j2.responseData.translatedText;
+    if (!s2) throw new Error('no translation');
+    return s2;
+  }
+  function screenConv() {
+    const p = prefs();
+    const c = p.conv || (p.conv = { me: 'he', them: codes()[0] && cvL(codes()[0])[0] === codes()[0] ? codes()[0] : 'en', flip: false });
+    const me = cvL(c.me), th = cvL(c.them);
+    const opts = sel => CV.map(x => `<option value="${x[0]}" ${x[0] === sel ? 'selected' : ''}>${x[1]}</option>`).join('');
+    const canMic = LH.canListen();
+    const side = (who, L1) => `<div class="cvside ${who} ${who === 'them' && c.flip ? 'flip' : ''}">
+        <div class="cvhead">${who === 'me' ? G('אני מדבר', 'אני מדברת') : 'הצד השני מדבר'}: <b>${P(L1[2])} ${L1[1]}</b></div>
+        <div class="cvout" id="out_${who}" dir="${RTLL[L1[0]] ? 'rtl' : 'ltr'}"><span class="cvhint">${who === 'me' ? 'כאן יופיע מה שהצד השני אמר, מתורגם' : 'Here: what the other side said, translated'}</span></div>
+        <button class="cvmic" id="mic_${who}" data-on="talk" data-arg="${who}" ${canMic ? '' : 'disabled'}>${P('🎤')}<span>${who === 'me' ? G('לחץ ודבר', 'לחצי ודברי') : 'לחץ ודבר · ' + L1[1]}</span></button>
+      </div>`;
+    const logHtml = cvLog.map((x, i) => `<div class="cvb ${x.who}"><div class="o" dir="auto">${esc(x.src)}</div><div class="t" dir="auto">${esc(x.out)}</div><button class="sp" data-on="again" data-arg="${i}">🔊</button></div>`).reverse().join('');
+    const html = (`<div class="scr">
+      <div class="hf"><div class="ic">${P('🌐')}</div><div class="tt">נהל שיחה</div><div class="ds">כל אחד מדבר בשפה שלו, והטלפון מתרגם ואומר בקול. ${G('שים', 'שימי')} את הטלפון ביניכם. <b>צריך אינטרנט</b> רק למסך הזה.</div></div>
+      <div class="cvlangs">
+        <label>${G('אני', 'אני')}<select id="cv_me">${opts(c.me)}</select></label>
+        <button class="ib" data-on="swapl" title="החלף">⇄</button>
+        <label>הצד השני<select id="cv_them">${opts(c.them)}</select></label>
+      </div>
+      ${canMic ? '' : `<div class="note">${P('⚠️')} אין זיהוי דיבור במכשיר הזה.</div>`}
+      ${side('them', th)}
+      ${side('me', me)}
+      <div class="set" style="margin-top:4px"><div class="g"><div class="t">${P('🔄')} להפוך את החלק העליון</div><div class="d">כשהטלפון מונח על השולחן בין שניכם</div></div><button class="tog ${c.flip ? 'on' : ''}" data-on="flip"></button></div>
+      <div id="cvwrap" style="${cvLog.length ? '' : 'display:none'}"><div class="sec">השיחה <button class="cvclr" data-on="clr">ניקוי</button></div><div class="cvlog" id="cvlog">${logHtml}</div></div>
+    </div>${nav('conv')}`);
+    const H = Object.assign({
+      swapl: () => { const t = c.me; c.me = c.them; c.them = t; LH.save(); swap(screenConv); },
+      flip: () => { c.flip = !c.flip; LH.save(); swap(screenConv); },
+      clr: () => { cvLog = []; swap(screenConv); },
+      again: i => { const x = cvLog[+i]; if (x) { LH.hush(); LH.say(x.out, [cvL(x.to)[3]], 1, x.to === 'he' ? 'he' : null); } },
+      talk: async who => {
+        const from = who === 'me' ? me : th, to = who === 'me' ? th : me;
+        const btn = document.getElementById('mic_' + who), out = document.getElementById('out_' + (who === 'me' ? 'them' : 'me'));
+        if (btn.classList.contains('rec')) { LH.stopListen(); return; }
+        LH.hush();
+        document.querySelectorAll('.cvmic').forEach(b => b.classList.remove('rec'));
+        btn.classList.add('rec');
+        const mine = document.getElementById('out_' + who);
+        mine.innerHTML = `<span class="cvhint">${P('👂')} ${who === 'me' ? 'מקשיב…' : 'Listening…'}</span>`;
+        const res = await LH.listen(from[3], t => { mine.innerHTML = `<span class="cvsrc">${esc(t)}</span>`; });
+        btn.classList.remove('rec');
+        if (res.st !== 'ok') {
+          const why = { nomatch: 'לא שמעתי. נסו שוב.', denied: 'צריך לאשר גישה למיקרופון.', nomic: 'לא נמצא מיקרופון.', network: 'אין אינטרנט.', lang: 'המכשיר לא מזהה דיבור בשפה הזו.', stopped: '' }[res.st];
+          mine.innerHTML = why === '' ? '' : `<span class="cvhint">${esc(why || 'זיהוי הדיבור לא עבד. נסו שוב.')}</span>`;
+          return;
+        }
+        const src = res.alts[0];
+        mine.innerHTML = `<span class="cvsrc">${esc(src)}</span>`;
+        out.innerHTML = `<span class="cvhint">${P('⏳')} מתרגם…</span>`;
+        let tr;
+        try { tr = await cvTranslate(src, from[0], to[0]); }
+        catch (e) { out.innerHTML = `<span class="cvhint">${P('📶')} אין חיבור לתרגום. צריך אינטרנט למסך הזה.</span>`; return; }
+        out.innerHTML = `<span class="cvtr">${esc(tr)}</span>`;
+        cvLog.push({ who, src, out: tr, to: to[0] });
+        const lg = document.getElementById('cvlog');
+        if (lg) {
+          const x = cvLog[cvLog.length - 1], d = document.createElement('div');
+          d.innerHTML = `<div class="cvb ${x.who}"><div class="o" dir="auto">${esc(x.src)}</div><div class="t" dir="auto">${esc(x.out)}</div><button class="sp" data-on="again" data-arg="${cvLog.length - 1}">🔊</button></div>`;
+          const b = d.firstChild; bind(d, H); lg.insertBefore(b, lg.firstChild);
+          document.getElementById('cvwrap').style.display = '';
+        }
+        const st = await LH.say(tr, [to[3]], 1, to[0] === 'he' ? 'he' : null);
+        if (st === 'missing') out.insertAdjacentHTML('beforeend', `<div class="cvhint">אין במכשיר קול ל${esc(to[1])}, אז רק כתוב.</div>`);
+      }
+    }, NAV);
+    render(html, H);
+    document.getElementById('cv_me').onchange = e => { c.me = e.target.value; LH.save(); swap(screenConv); };
+    document.getElementById('cv_them').onchange = e => { c.them = e.target.value; LH.save(); swap(screenConv); };
   }
 
   // ---------- CONVERSATION MODE (hands-free)
