@@ -264,11 +264,13 @@
   }
   function closeModal() { document.querySelectorAll('.modal').forEach(m => m.remove()); }
 
+  const CONV_ON = false;
   function nav(on) {
     const due = codes().reduce((n, c) => n + dueKeys(c).length, 0);
     const b = (id, ic, label) => `<button data-on="nav" data-arg="${id}" class="${on === id ? 'on' : ''}${id === 'home' ? ' homebtn' : ''}"><b>${P(ic)}</b>${label}${id === 'review' && due ? `<span class="badge">${due}</span>` : ''}</button>`;
-    // home in the middle, bigger
-    return `<div class="nav">${b('review', '🔁', 'חזרה')}${b('dict', '📚', 'מילון')}${b('home', '🏠', 'בית')}${b('games', '🎮', 'משחקונים')}${b('talk', '🎧', 'מצב שיחה')}${b('conv', '🌐', 'נהל שיחה')}</div>`;
+    // home in the middle, bigger. "נהל שיחה" (screenConv) is hidden at the user's request 2026-12-16, code kept:
+    // set CONV_ON = true to bring the button back
+    return `<div class="nav">${b('review', '🔁', 'חזרה')}${b('dict', '📚', 'מילון')}${b('home', '🏠', 'בית')}${b('games', '🎮', 'משחקונים')}${b('talk', '🎧', 'מצב שיחה')}${CONV_ON ? b('conv', '🌐', 'נהל שיחה') : ''}</div>`;
   }
   const NAV = { nav: id => home({ home: screenHome, dict: screenDict, review: screenReview, games: screenGames, talk: screenTalk, conv: screenConv, set: screenSettings }[id]), gear: () => home(screenSettings) };
 
