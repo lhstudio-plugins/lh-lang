@@ -623,3 +623,7 @@ body.space::before { content: ''; position: fixed; inset: 0; z-index: -1; backgr
 
 /* home: the daily lesson and "today" are full-width strips */
 .cat.sq.wide { min-height: 0; }
+
+/* black signs and dark drawings must be visible on the dark screens (2026-12-22) */
+img.tw.tw-ink { filter: brightness(0) invert(.93); }
+img.tw.tw-edge { filter: drop-shadow(0 0 .7px #fff) drop-shadow(0 0 .7px #fff) drop-shadow(0 0 1px #ffffffb0); }

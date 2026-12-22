@@ -576,7 +576,7 @@
       const it = item(code, id);
       if (lv === 3) { qs.push({ t: 'build', id }); qs.push({ t: Math.random() < 0.5 ? 'listen' : 'read', id }); return; }
       // picture-only question just for words whose picture is unmistakable (a fridge has no picture of its own)
-      if (lv === 2) { qs.push({ t: id[0] === 'w' && !PIC_UNCLEAR.has(id) && (!/^wz_/.test(id) || C[id].pic) ? 'img' : 'pick', id }); qs.push({ t: Math.random() < 0.5 ? 'listen' : 'read', id }); return; }
+      if (lv === 2) { qs.push({ t: id[0] === 'w' && !PIC_UNCLEAR.has(id) && (!/^w[zk]_/.test(id) || C[id].pic) ? 'img' : 'pick', id }); qs.push({ t: Math.random() < 0.5 ? 'listen' : 'read', id }); return; }
       // beginner: only "here is the word (heard / written), which of the 4 is it?" - never "how do you say X?"
       if (lm) { qs.push({ t: 'listen', id }, { t: 'read', id }); return; }
       qs.push({ t: 'pick', id });
