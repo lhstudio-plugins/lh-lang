@@ -9,7 +9,8 @@
   // lvl: 1 = beginner (letters + easy), 2 = intermediate (pictures, short sentences), 3 = advanced (sentences)
   // a 5th field 'pic' marks a big-expansion word (wz_) whose picture clearly shows it (only those get the picture question)
   LH.CONCEPTS.forEach(r => { C[r[0]] = { id: r[0], he: r[1], e: r[2], cat: r[3], lvl: (CAT[r[3]] && CAT[r[3]].lvl) || 1, pic: r[4] === 'pic' }; });
-  const catsOf = lvl => LH.CATS.filter(c => (c.lvl || 1) === lvl);
+  // with a language code: only topics that language already has words for (the w2_w_* topics arrive language by language)
+  const catsOf = (lvl, code) => LH.CATS.filter(c => (c.lvl || 1) === lvl && (!code || LH.CONCEPTS.some(r => r[3] === c.id && L(code).items[r[0]])));
   // transliterations like "ח'ִיר" put the vowel mark after the apostrophe; phone fonts then draw an empty box.
   // Move the marks onto the letter ("חִ'יר"), in every text of every language, once at start.
   const fixMarks = s => s.replace(/(['׳’`])([֑-ׇ]+)/g, '$2$1');
@@ -115,7 +116,7 @@
   }
   // a level is usable in a language once its data file is there
   // (the 2026-10-31 big expansion, ids wz_/mz_/sz_, does not count: a language without it keeps its level open)
-  function levelReady(code, lvl) { return lvl === 1 || LH.CONCEPTS.every(r => C[r[0]].lvl !== lvl || /^(wz|mz|sz|wv|mv|sv|ws|wn|sn)_|^p_n_/.test(r[0]) || /_f$/.test(r[0]) || (L(code).items[r[0]] && L(code).items[r[0]].t)); }
+  function levelReady(code, lvl) { return lvl === 1 || LH.CONCEPTS.every(r => C[r[0]].lvl !== lvl || /^(wz|mz|sz|wv|mv|sv|ws|wn|sn|wk)_|^p_n_/.test(r[0]) || /_f$/.test(r[0]) || (L(code).items[r[0]] && L(code).items[r[0]].t)); }
   const LEVELS = { 1: { he: 'מתחיל', d: 'שומעים ורואים את המילה, ובוחרים מה היא אומרת. בלי "איך אומרים?"', e: '🌱' }, 2: { he: 'בינוני', d: 'מתרגלים את מה שלמדת: איך אומרים? עונים בקול או בוחרים. ועוד מילים עם תמונה', e: '🖼️' }, 3: { he: 'מתקדם', d: 'הכל: משפטים מלאים, בניית משפטים, כתיבה ודו-שיח', e: '🎓' } };
   const levelOf = code => (LH.S.level && LH.S.level[code]) || 0;
   // beginner = learning only (see, hear, say after the voice), no tests; intermediate = practise what was learned
@@ -541,7 +542,7 @@
         <div class="e">${P(c.icon)}</div><div class="peek">${P(peek)}</div>
         <div class="t">${esc(c.he)}</div><div class="d">${d}/${ids.length} ${unit(c)}${d === ids.length ? ' ' + P('✅') : ''}</div>${bar(Math.round(100 * d / ids.length), l.color)}</button>`;
     };
-    const cats = catsOf(lv), all = conceptIds(null, null, lv, code);
+    const cats = catsOf(lv, code), all = conceptIds(null, null, lv, code);
     const title = { 1: 'מתחיל', 2: 'בינוני', 3: 'מתקדם' }[lv];
     const secs = lv === 1 ? [['💬 ביטויים של יום-יום', cats.filter(c => c.kind === 'p')], ['📝 מילים לפי נושא', cats.filter(c => c.kind === 'w')]]
       : lv === 2 ? [['🖼️ מילים עם תמונה', cats.filter(c => c.kind === 'w')], ['💬 משפטים קצרים', cats.filter(c => c.kind !== 'w')]]
@@ -1502,6 +1503,8 @@
     const code = dictLang, q = dictQ.trim().toLowerCase();
     const all = LH.CONCEPTS.map(r => item(code, r[0])).filter(it => it.t);
     let rows = all.filter(it => !q || heNorm(it.he).indexOf(heNorm(q) || '\u0000') >= 0 || String(it.t).toLowerCase().indexOf(q) >= 0 || String(it.tr).indexOf(q) >= 0);
+    // typed search: the word itself first, then the sentences that contain it
+    if (q) { const ex = it => heNorm(plainHe(it.he)) === heNorm(q) || String(it.t).toLowerCase() === q ? 0 : 1; rows.sort((a, b) => ex(a) - ex(b)); }
     let best = null;
     if (heAlts) {
       for (const a of heAlts) {
@@ -1741,7 +1744,7 @@
     if (p.talkMic === undefined) p.talkMic = true;
     const mic = canMic && p.talkMic;
     const chips = codes().map(c => `<button class="chip ${c === talkLang ? 'on' : ''}" data-on="lang" data-arg="${c}">${esc(L(c).name)}</button>`).join('');
-    const srcs = [['learned', '⭐ מה שלמדתי'], ['miss', '📌 הטעויות שלי']].concat(catsOf(levelReady(talkLang, levelOf(talkLang) || 1) ? (levelOf(talkLang) || 1) : 1).map(c => [c.id, c.icon + ' ' + c.he]));
+    const srcs = [['learned', '⭐ מה שלמדתי'], ['miss', '📌 הטעויות שלי']].concat(catsOf(levelReady(talkLang, levelOf(talkLang) || 1) ? (levelOf(talkLang) || 1) : 1, talkLang).map(c => [c.id, c.icon + ' ' + c.he]));
     const schips = srcs.map(s => `<button class="chip ${s[0] === talkSrc ? 'on' : ''}" data-on="src" data-arg="${s[0]}">${esc(s[1])}</button>`).join('');
     render(`<div class="scr">
       <div class="hf"><div class="ic">${P('🎧')}</div><div class="tt">שיחה בלי להסתכל</div><div class="ds">${mic
@@ -2151,15 +2154,15 @@
   // ---------- TOPICS I LIKE: the daily lesson brings their new words first (all levels)
   const TOPICS = [
     { id: 'food', he: 'אוכל ומסעדות', e: '🍽️', cats: ['food', 'drink', 'eat', 'm_food', 'w2_kitchen', 's_shop', 'w2_n_food', 's_b_food'] },
-    { id: 'travel', he: 'טיולים ונסיעות', e: '✈️', cats: ['way', 'transport', 'city', 'm_out', 'w2_travel', 's_travel', 'w2_n_city', 's_b_city'] },
-    { id: 'work', he: 'עבודה ולימודים', e: '💼', cats: ['work', 'w2_jobs', 's_work', 'w2_n_school', 'm_n_work', 'w2_n_tech', 'm_n_tech', 's_b_tech'] },
-    { id: 'family', he: 'משפחה וחברים', e: '👨‍👩‍👧', cats: ['people', 'intro', 'm_people', 's_talk', 's_a_family'] },
+    { id: 'travel', he: 'טיולים ונסיעות', e: '✈️', cats: ['way', 'transport', 'city', 'm_out', 'w2_travel', 's_travel', 'w2_n_city', 's_b_city', 'w2_w_car'] },
+    { id: 'work', he: 'עבודה ולימודים', e: '💼', cats: ['work', 'w2_jobs', 's_work', 'w2_n_school', 'm_n_work', 'w2_n_tech', 'm_n_tech', 's_b_tech', 'w2_w_news', 'w2_w_law'] },
+    { id: 'family', he: 'משפחה וחברים', e: '👨‍👩‍👧', cats: ['people', 'intro', 'm_people', 's_talk', 's_a_family', 'w2_w_faith'] },
     { id: 'shop', he: 'קניות', e: '🛍️', cats: ['shop', 'clothes', 'colors', 'w2_shop', 's_shop', 'w2_n_money', 'm_n_shop'] },
-    { id: 'home', he: 'בית ויום-יום', e: '🏠', cats: ['home', 'daily', 'time', 'num', 'm_routine', 'w2_house', 's_past', 's_future', 'w2_n_time', 'm_n_home', 's_a_home', 's_a_stories'] },
+    { id: 'home', he: 'בית ויום-יום', e: '🏠', cats: ['home', 'daily', 'time', 'num', 'm_routine', 'w2_house', 's_past', 's_future', 'w2_n_time', 'm_n_home', 's_a_home', 's_a_stories', 'w2_w_tools'] },
     { id: 'health', he: 'בריאות וגוף', e: '🩺', cats: ['feel', 'body', 'w2_health', 's_problem', 'm_n_health', 's_b_health'] },
-    { id: 'nature', he: 'טבע וחיות', e: '🌳', cats: ['animals', 'nature', 'w2_nature'] },
-    { id: 'fun', he: 'ספורט ופנאי', e: '⚽', cats: ['w2_sport', 'w2_feel', 's_opinion', 's_a_feelings'] },
-    { id: 'talk', he: 'שיחה ונימוס', e: '💬', cats: ['greet', 'polite', 'qwords', 'verbs', 'adj', 'w2_verbs', 'w2_adj', 'w2_n_mind', 'w2_n_adv'] },
+    { id: 'nature', he: 'טבע וחיות', e: '🌳', cats: ['animals', 'nature', 'w2_nature', 'w2_w_sci'] },
+    { id: 'fun', he: 'ספורט ופנאי', e: '⚽', cats: ['w2_sport', 'w2_feel', 's_opinion', 's_a_feelings', 'w2_w_art'] },
+    { id: 'talk', he: 'שיחה ונימוס', e: '💬', cats: ['greet', 'polite', 'qwords', 'verbs', 'adj', 'w2_verbs', 'w2_adj', 'w2_n_mind', 'w2_n_adv', 'w2_w_char', 'w2_w_life'] },
   ];
   function topicCats() { const s = new Set(); (prefs().topics || []).forEach(t => { const T = TOPICS.find(x => x.id === t); if (T) T.cats.forEach(c => s.add(c)); }); return s; }
   function topicsPicker(again) {
