@@ -240,6 +240,7 @@
   // render html and bind [data-on] handlers: handlers[name](arg, el, event)
   function render(html, handlers, root) {
     root = root || $app;
+    if (root === $app) document.body.classList.toggle('space', /^\s*<div class="scr nonav space"/.test(html)); // lessons have the space look (app.css)
     root.innerHTML = html;
     bind(root, handlers);
   }
@@ -676,7 +677,7 @@
 
     if (s.t === 'lintro') {
       const x = l.letters[s.i];
-      render(`<div class="scr nonav">${head}${letterHtml(code, x)}
+      render(`<div class="scr nonav space">${head}${letterHtml(code, x)}
         <div class="row2"><button data-on="say">🔊 השמע שוב</button></div></div>
         <div class="dock"><button class="btn b1" style="background:${l.color}" data-on="next">הבא ←</button></div>`,
         Object.assign(H, { say: () => { LH.hush(); sayT(code, x.say); }, ex: () => { LH.hush(); sayT(code, x.ex.t); },
@@ -700,12 +701,12 @@
         auto = () => talk(sayT(code, x.say));
         H.replay = auto; H.slow = () => talk(sayT(code, x.say, 0.6));
       } else {
-        body = `<div class="reveal" style="margin-top:0"><div class="glyph ${l.dir === 'rtl' ? 'rtl' : 'ltr'}" style="color:${l.color}">${esc(x.ch)}</div></div><div class="qw">איך האות הזו נשמעת?</div>
+        body = `<div class="reveal" style="margin-top:0"><div class="glyph ${l.dir === 'rtl' ? 'rtl' : 'ltr'}" style="color:var(--word,${l.color})">${esc(x.ch)}</div></div><div class="qw">איך האות הזו נשמעת?</div>
           <div class="opts one">${all.map(j => `<button class="opt" data-on="ans" data-arg="${j}">${esc(l.letters[j].sound)}</button>`).join('')}</div>`;
       }
       after = ok => `<div class="reveal"><div class="tr">${esc(x.ch)} · ${esc(x.name)}</div><div class="he">${esc(x.sound)}</div></div>`;
       H.ans = (arg, el) => answer(Q, arg === correct, el, letterKey(code, s.i), after, () => sayT(code, x.say));
-      render(`<div class="scr nonav">${head}${body}<div id="after"></div></div><div id="dock"></div>`, H);
+      render(`<div class="scr nonav space">${head}${body}<div id="after"></div></div><div id="dock"></div>`, H);
       if (auto) { const live = LH.live(); LH.wait(250).then(() => live() && auto()); }
       return;
     }
@@ -714,7 +715,7 @@
     const key = itemKey(code, s.id);
     // beginner level: learning only, no test. See the picture and the word, hear it, say it after the voice, next.
     if (s.t === 'learn') {
-      render(`<div class="scr nonav">${head}
+      render(`<div class="scr nonav space">${head}
         <div class="note" style="margin-bottom:0">${P('👂')} ${G('תקשיב', 'תקשיבי')}, ${G('תסתכל', 'תסתכלי')} איך זה כתוב, ו${G('תגיד', 'תגידי')} אחריו בקול</div>
         ${revealHtml(code, it, false)}</div>
         <div class="dock"><button class="btn b1" style="background:${l.color}" data-on="next">הבא ←</button></div>`,
@@ -746,9 +747,9 @@
       // no transliteration, no meaning, so the answer is still the learner's to find)
       const qwords = String(it.t).split(/\s+/).filter(w => /[\p{L}\p{N}]/u.test(w));
       const shown = qwords.length > 1
-        ? `<div class="qws ${l.dir === 'rtl' ? 'rtl' : 'ltr'}">${qwords.map(w => `<button class="cw" data-on="qword" data-arg="${esc(w.replace(/^[¡¿"'«(]+|[!?.,،؟;:"'»)]+$/g, ''))}"><b style="color:${l.color}">${esc(w)}</b><small>🔊</small></button>`).join('')}</div>
+        ? `<div class="qws ${l.dir === 'rtl' ? 'rtl' : 'ltr'}">${qwords.map(w => `<button class="cw" data-on="qword" data-arg="${esc(w.replace(/^[¡¿"'«(]+|[!?.,،؟;:"'»)]+$/g, ''))}"><b style="color:var(--word,${l.color})">${esc(w)}</b><small>🔊</small></button>`).join('')}</div>
           <div class="mut" style="text-align:center;font-size:13px;margin-bottom:6px">${G('לחץ', 'לחצי')} על מילה כדי לשמוע אותה לבד</div>`
-        : `<div class="tg lread" style="color:${l.color}">${tx(code, it.t)}</div>`;
+        : `<div class="tg lread" style="color:var(--word,${l.color})">${tx(code, it.t)}</div>`;
       body = orb(s.t === 'intro' ? '✨ חדש! שומעים וקוראים' : 'שומעים וקוראים') + `${shown}<div class="qw">מה שמעת?</div><div class="opts">${all.map(heOpt).join('')}</div>`;
       auto = () => talk(sayItem(code, it));
       H.replay = auto; H.slow = () => talk(sayItem(code, it, 0.6));
@@ -803,7 +804,7 @@
       H.letters = () => { LH.hush(); sayT(code, target.replace(/ /g, '').split('').join('. ') + '.', 0.8); };
       H.hint = () => { if (Q._sp) Q._sp.hint(); };
     } else if (s.t === 'read') {
-      body = `<div class="reveal" style="margin-top:0"><div class="lb">📖 קוראים בלי לשמוע</div><div class="tg" style="color:${l.color}">${tx(code, it.t)}</div></div>
+      body = `<div class="reveal" style="margin-top:0"><div class="lb">📖 קוראים בלי לשמוע</div><div class="tg" style="color:var(--word,${l.color})">${tx(code, it.t)}</div></div>
         <div class="qw">מה כתוב כאן?</div><div class="opts">${all.map(heOpt).join('')}</div>`;
     } else if (s.t === 'sit') {
       body = `<div class="prompt"><div class="e">${P('🎬', 'pp')}</div><div class="tx" style="font-size:18px">${esc(it.sit)}</div><button class="sp" data-on="hehear">🔊</button></div>
@@ -832,7 +833,7 @@
         else if (!document.querySelector('.opts').dataset.done) answer(Q, false, el, key, after, then, it, { said: m });
       });
     };
-    render(`<div class="scr nonav">${head}${s.mini ? `<div class="minibar">${P('🔁')} תרגול קצר: מילים קשורות</div>` : ''}${body}<div id="after"></div></div><div id="dock"></div>`, H);
+    render(`<div class="scr nonav space">${head}${s.mini ? `<div class="minibar">${P('🔁')} תרגול קצר: מילים קשורות</div>` : ''}${body}<div id="after"></div></div><div id="dock"></div>`, H);
     if (s.t === 'build') bindBuild(Q, code, it, key, after, then);
     if (s.t === 'spell') bindSpell(Q, code, it, key, after, then);
     // "ready" = the moment the question has been asked: answering much faster than that is a guess
@@ -1116,7 +1117,7 @@
       ${tooFast ? `<div class="lb" style="color:var(--gold)">${G('ענית מהר מדי, קח עוד שנייה לחשוב', 'ענית מהר מדי, קחי עוד שנייה לחשוב')}</div>` : ''}
       ${why ? `<div class="why">${why}</div>` : ''}
       <div class="lb">${G('תעבוד', 'תעבדי')} על ${it ? 'המילה הזו' : 'האות הזו'}:</div>
-      <div class="w" style="color:${L(code).color}">${tx(code, it ? it.t : x.ch)}</div><div class="tl">${esc(it ? it.tr + ' — ' + it.he : x.name + ' · ' + x.sound)}</div>
+      <div class="w" style="color:var(--word,${L(code).color})">${tx(code, it ? it.t : x.ch)}</div><div class="tl">${esc(it ? it.tr + ' — ' + it.he : x.name + ' · ' + x.sound)}</div>
       ${it && !s.mini && !rev ? `<div class="tl" style="margin-top:6px">${P('🔁')} עכשיו 2 שאלות קצרות על מילים קשורות, ואז ממשיכים</div>` : ''}</div>
       <button class="sp" data-on="slow">${P('🐢')}</button></div>` : '';
     // spelling answered right: still show why the word is written like this
@@ -1169,12 +1170,12 @@
     const row = (k, ok) => {
       if (k.indexOf('L:') === 0) {
         const x = l.letters[+k.slice(2)];
-        return `<button class="it ${ok ? '' : 'bad'}" data-on="say" data-arg="${k}"><span class="e"><b class="${l.dir === 'rtl' ? 'rtl' : 'ltr'}" style="color:${l.color}">${esc(x.ch)}</b></span><span class="g"><span class="a" style="display:block">${esc(x.name)}</span><span class="b">${esc(x.sound)}${ok ? '' : ` · ${Q.res[k].bad} ${Q.res[k].bad === 1 ? 'טעות' : 'טעויות'}`}</span></span><span class="sp">${P('🔊')}</span></button>`;
+        return `<button class="it ${ok ? '' : 'bad'}" data-on="say" data-arg="${k}"><span class="e"><b class="${l.dir === 'rtl' ? 'rtl' : 'ltr'}" style="color:var(--word,${l.color})">${esc(x.ch)}</b></span><span class="g"><span class="a" style="display:block">${esc(x.name)}</span><span class="b">${esc(x.sound)}${ok ? '' : ` · ${Q.res[k].bad} ${Q.res[k].bad === 1 ? 'טעות' : 'טעויות'}`}</span></span><span class="sp">${P('🔊')}</span></button>`;
       }
       const it = item(code, k);
       return `<button class="it ${ok ? '' : 'bad'}" data-on="say" data-arg="${k}"><span class="e">${P(it.e)}</span><span class="g"><span class="a" style="display:block">${tx(code, it.t)}</span><span class="b">${esc(it.tr)} — ${esc(it.he)}${ok ? '' : ` · ${Q.res[k].bad} ${Q.res[k].bad === 1 ? 'טעות' : 'טעויות'}`}</span></span><span class="sp">${P('🔊')}</span></button>`;
     };
-    render(`<div class="scr nonav"><div class="end">
+    render(`<div class="scr nonav space"><div class="end">
       <div class="e">${P(g.e, 'endpic')}</div>
       <div class="gradebig ${g.c}">${g.t}</div>
       <div class="mut">${esc(l.name)} · ${esc(Q.title)}</div>
@@ -1277,10 +1278,10 @@
     return `<div class="reveal">
       <div class="rpic" style="background:radial-gradient(circle,${l.color}33,transparent 70%)">${P(it.e || '✨', 'rp2')}</div>
       <div class="lb">ככה זה כתוב ונשמע</div>
-      ${trw && words.length > 1 ? `<div class="cws ${l.dir === 'rtl' ? 'rtl' : 'ltr'}" id="rwords">${words.map((w, i) => `<button class="cw" data-on="pword" data-arg="${esc(w.replace(/^[¡¿"'«(]+|[!?.,،؟;:"'»)]+$/g, ''))}"><b style="color:${l.color}">${esc(w)}</b><small>${esc(trw[i])}</small></button>`).join('')}</div>
-          <div class="tgfull" style="color:${l.color}">${tx(code, it.t)}</div>
+      ${trw && words.length > 1 ? `<div class="cws ${l.dir === 'rtl' ? 'rtl' : 'ltr'}" id="rwords">${words.map((w, i) => `<button class="cw" data-on="pword" data-arg="${esc(w.replace(/^[¡¿"'«(]+|[!?.,،؟;:"'»)]+$/g, ''))}"><b style="color:var(--word,${l.color})">${esc(w)}</b><small>${esc(trw[i])}</small></button>`).join('')}</div>
+          <div class="tgfull" style="color:var(--word,${l.color})">${tx(code, it.t)}</div>
           <div class="tr trfull">${esc(it.tr)}</div>`
-        : `<div class="tg" style="color:${l.color}">${tx(code, it.t)}</div><div class="tr">${esc(it.tr)}</div>`}
+        : `<div class="tg" style="color:var(--word,${l.color})">${tx(code, it.t)}</div><div class="tr">${esc(it.tr)}</div>`}
       <div class="he">= ${esc(it.he)}</div>
       ${glossHtml(code, it)}
       ${genderPair(code, it)}
@@ -1297,7 +1298,7 @@
     if (!g || g.length < 2) return '';
     const l = L(code);
     return `<div class="lb" style="margin-top:12px">מילה במילה</div><div class="glrow ${l.dir === 'rtl' ? 'rtl' : 'ltr'}">${g.map(c =>
-      `<button class="cw gl" data-on="pword" data-arg="${esc(c[0].replace(/^[¡¿"'«(]+|[!?.,،؟;:"'»)]+$/g, ''))}"><b style="color:${l.color}">${esc(c[0].replace(/[,;:]+$/, ''))}</b><small>${esc(c[1])}</small></button>`).join('')}</div>`;
+      `<button class="cw gl" data-on="pword" data-arg="${esc(c[0].replace(/^[¡¿"'«(]+|[!?.,،؟;:"'»)]+$/g, ''))}"><b style="color:var(--word,${l.color})">${esc(c[0].replace(/[,;:]+$/, ''))}</b><small>${esc(c[1])}</small></button>`).join('')}</div>`;
   }
   // a phrase that changes for a woman: show the man's and the woman's form side by side (everyone learns both)
   function genderPair(code, it) {

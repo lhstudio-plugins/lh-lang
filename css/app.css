@@ -612,3 +612,11 @@ button.resume.plain .pill { background: var(--card2); color: var(--ink); }
   #langs .flag img.tw { width: 88px; height: 88px; }
   #langs .nm { font-size: 25px; } #langs .nm span { font-size: 16px !important; } #langs .nt { font-size: 15.5px; } #langs .pct { font-size: 21px; }
 }
+
+/* lessons: the space look (user's pick, 2026-12-22): stars, navy cards, the word in yellow. body.space is set by render() */
+body.space { --bg:#070a26; --card:#1a1f55; --card2:#262c6e; --line:#3b4292; --ink:#fff; --mut:#c8cdff; --gold:#ffd86b; --word:#ffe27a; background: none; }
+body.space::before { content: ''; position: fixed; inset: 0; z-index: -1; background:
+  radial-gradient(1.5px 1.5px at 20px 30px, #fff, transparent), radial-gradient(1px 1px at 90px 120px, #cfe, transparent), radial-gradient(2px 2px at 150px 60px, #fff, transparent),
+  radial-gradient(1px 1px at 60px 170px, #fff, transparent), radial-gradient(1.5px 1.5px at 190px 200px, #ffd, transparent),
+  radial-gradient(circle at 90% 10%, #7a3bff88, transparent 45%), radial-gradient(circle at 0 70%, #00b3ff55, transparent 45%), #070a26;
+  background-size: 220px 230px, 220px 230px, 220px 230px, 220px 230px, 220px 230px, 100% 100%, 100% 100%, auto; }
