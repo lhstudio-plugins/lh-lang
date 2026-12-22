@@ -587,3 +587,19 @@ button.resume.plain .pill { background: var(--card2); color: var(--ink); }
 .cvedit:focus { border-bottom-color: var(--gold); }
 .cvfix { margin-top: 8px; background: var(--gold); color: #000; font-weight: 800; border-radius: 12px; padding: 8px 14px; font-size: 15px; }
 .cvtap { margin-top: 4px; font-size: 13px; }
+
+/* home screen: the languages are flag cards, two in a row (user's pick, 2026-12-22) */
+#langs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+#langs .lang { flex-direction: column; min-width: 0; margin: 0; padding: 14px 12px 12px; gap: 6px; text-align: center; border: 2px solid var(--c); border-radius: 26px; background: linear-gradient(170deg, var(--c), #141a33 88%); box-shadow: 0 8px 20px #0007; }
+#langs .ic { background: #ffffff2e; width: 78px; height: 78px; border-radius: 50%; font-size: 38px; }
+#langs .ic.hasflag { font-size: 0; }
+#langs .hasflag .flag { position: static; width: 62px; height: 62px; background: none; }
+#langs .flag img.tw { width: 60px; height: 60px; }
+#langs .grow { width: 100%; flex: none; }
+#langs .nm { font-size: 20px; color: #fff; text-shadow: 0 1px 4px #0009; }
+#langs .nm span { display: block; color: #fff; font-size: 13.5px !important; }
+#langs .nt { color: #fff; }
+#langs .bar { background: #ffffff40; }
+#langs .bar i { background: #fff !important; }
+#langs .pct { color: #fff !important; font-size: 17px; }
+#langs .lang.drag { transform: scale(1.06); border-color: #fff; box-shadow: 0 14px 34px #000c, 0 0 0 3px #ffffff66; z-index: 5; position: relative; }

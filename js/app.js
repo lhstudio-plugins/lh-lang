@@ -297,8 +297,8 @@
       const l = L(c), p = langPct(c), lt = lettersDone(c), ez = easyDone(c);
       const lv = levelOf(c);
       const where = !lv ? 'עוד לא התחלת' : LEVELS[lv].he;
-      return `<button class="lang" data-on="lang" data-arg="${c}" style="--lc:${l.color}aa;--lc2:${l.color}40">
-        <div class="ic" style="background:${l.color}">${ICON[c] || c.toUpperCase()}${FLAG[c] ? `<span class="flag">${P(FLAG[c])}</span>` : ''}</div>
+      return `<button class="lang" data-on="lang" data-arg="${c}" style="--c:${l.color}">
+        <div class="ic${FLAG[c] ? ' hasflag' : ''}">${ICON[c] || c.toUpperCase()}${FLAG[c] ? `<span class="flag">${P(FLAG[c])}</span>` : ''}</div>
         <div class="grow"><div class="nm">${esc(l.name)} <span class="mut" style="font-size:14px;font-weight:400">${tx(c, l.native)}</span></div>
         <div class="nt">${esc(where)}</div>${bar(p, l.color)}</div>
         <div class="pct" style="color:${l.color}">${p}%</div></button>`;
@@ -326,37 +326,30 @@
     else remindToday();
   }
 
-  // home screen: press and hold a language card, then drag it up or down. The order is saved (LH.S.langOrder).
+  // home screen: press and hold a language card, then drag it anywhere. The order is saved (LH.S.langOrder).
   function langDrag(box) {
     if (!box) return;
-    let card = null, timer = null, startY = 0, lastY = 0, dragging = false, moved = false;
+    let card = null, timer = null, startX = 0, startY = 0, x = 0, y = 0, dragging = false, scroller = null;
     const cards = () => [...box.querySelectorAll('.lang')];
     const cancel = () => { clearTimeout(timer); timer = null; };
-    box.addEventListener('pointerdown', ev => {
-      const c = ev.target.closest('.lang'); if (!c) return;
-      card = c; startY = lastY = ev.clientY; moved = false;
-      timer = setTimeout(() => {
-        dragging = true; card.classList.add('drag'); box.classList.add('langs-dragging');
-        try { card.setPointerCapture(ev.pointerId); } catch (e) {}
-        if (navigator.vibrate) navigator.vibrate(30);
-      }, 450);
-    });
-    box.addEventListener('pointermove', ev => {
+    // two cards in a row: the dragged card takes the place of the card under the finger
+    const place = () => {
+      const all = cards(), i = all.indexOf(card);
+      const k = all.findIndex(c => { if (c === card) return false; const r = c.getBoundingClientRect(); return x >= r.left && x <= r.right && y >= r.top && y <= r.bottom; });
+      if (k >= 0) box.insertBefore(card, k > i ? all[k].nextElementSibling : all[k]);
+    };
+    const move = ev => {
       if (!card) return;
-      if (!dragging) { if (Math.abs(ev.clientY - startY) > 8) cancel(); return; }
+      x = ev.clientX; y = ev.clientY;
+      if (!dragging) { if (Math.hypot(x - startX, y - startY) > 8) { cancel(); off(); card = null; } return; }
       ev.preventDefault();
-      lastY = ev.clientY; moved = true;
-      card.style.transform = 'translateY(0) scale(1.03)';
-      const others = cards().filter(x => x !== card);
-      const after = others.find(x => { const r = x.getBoundingClientRect(); return lastY < r.top + r.height / 2; });
-      if (after) { if (card.nextElementSibling !== after) box.insertBefore(card, after); }
-      else if (box.lastElementChild !== card) box.appendChild(card);
-    });
+      place();
+    };
     const end = () => {
-      cancel();
+      cancel(); off(); clearInterval(scroller);
       if (dragging) {
-        card.classList.remove('drag'); card.style.transform = ''; box.classList.remove('langs-dragging');
-        LH.S.langOrder = cards().map(x => x.dataset.arg); LH.save();
+        card.classList.remove('drag'); box.classList.remove('langs-dragging');
+        LH.S.langOrder = cards().map(c => c.dataset.arg); LH.save();
         // the release must not open the language
         const stop = e => { e.stopPropagation(); e.preventDefault(); };
         box.addEventListener('click', stop, { capture: true, once: true });
@@ -364,8 +357,21 @@
       }
       card = null; dragging = false;
     };
-    box.addEventListener('pointerup', end);
-    box.addEventListener('pointercancel', end);
+    const on = () => { window.addEventListener('pointermove', move); window.addEventListener('pointerup', end); window.addEventListener('pointercancel', end); };
+    const off = () => { window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', end); window.removeEventListener('pointercancel', end); };
+    box.addEventListener('pointerdown', ev => {
+      const c = ev.target.closest('.lang'); if (!c || card) return;
+      card = c; startX = x = ev.clientX; startY = y = ev.clientY; on();
+      timer = setTimeout(() => {
+        dragging = true; card.classList.add('drag'); box.classList.add('langs-dragging');
+        if (navigator.vibrate) navigator.vibrate(30);
+        // finger near the top or bottom edge: the page scrolls, so a language can go all the way up or down
+        scroller = setInterval(() => {
+          const d = y < 110 ? -9 : y > window.innerHeight - 150 ? 9 : 0;
+          if (d) { window.scrollBy(0, d); place(); }
+        }, 16);
+      }, 450);
+    });
     // while dragging, the page must not scroll
     box.addEventListener('touchmove', e => { if (dragging) e.preventDefault(); }, { passive: false });
     box.addEventListener('contextmenu', e => e.preventDefault());
