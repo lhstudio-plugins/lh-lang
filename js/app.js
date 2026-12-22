@@ -76,7 +76,7 @@
     const goal = prefs().minutes || 10, min = Math.floor(todaySecs() / 60), pct = Math.min(100, Math.round(100 * min / goal)), done = min >= goal;
     const fmt = m => m === 1 ? 'דקה אחת' : m + ' דקות';
     const line = done ? (min > goal ? `עברת את היעד! ${P('🎉')}` : `הגעת ליעד! ${P('🎉')}`) : min ? `עוד ${fmt(goal - min)} ליעד` : `היעד: ${fmt(goal)} ביום`;
-    return `<div id="todayMin" class="cat game sq" style="background:linear-gradient(150deg,#20c997,#0ea5a0)">
+    return `<div id="todayMin" class="cat game sq wide" style="background:linear-gradient(150deg,#20c997,#0ea5a0)">
       <div class="e">${P(done ? '🏆' : '⏱️')}</div><div class="t">היום: ${min} מתוך ${goal} דק'</div>
       <div class="d">${line}</div>
       ${bar(pct, '#fff')}</div>`;
@@ -311,10 +311,11 @@
         <div class="big">איזו שפה לומדים היום?</div></div>
         <div class="heropics">${P('🌍', 'p1')}${P('💬', 'p2')}${P('🎧', 'p3')}</div></div>
       ${resumeCard()}
-      <div class="cats" style="margin-bottom:14px">${dailyCard()}${timeCard()}</div>
+      <div class="cats" style="margin-bottom:14px">${dailyCard()}</div>
       <div id="langs">${langs}</div>
       <div class="sec">${P('📖')} עוד דרכים ללמוד</div>
       <div class="cats">
+        ${timeCard()}
         <button class="cat game wide" data-on="medals" style="background:linear-gradient(160deg,#ffc94d40,var(--card) 65%)"><div class="e">${P('📊')}</div><div class="t">ההתקדמות שלי</div><div class="d">גרף שבועי · ${Object.keys(LH.S.medals || {}).length}/${MEDALS.length} מדליות</div></button>
       </div>
     </div>${nav('home')}`, Object.assign({
@@ -2179,7 +2180,7 @@
     const miss = LH.missList(code).length, due = dueKeys(code).length;
     const what = [miss ? `${miss} טעויות לחזור עליהן` : '', due ? `${due} לחזרה` : '', 'מילים חדשות'].filter(Boolean).join(' · ');
     // a square like the mini-game cards: tap = start, the small chip = change language
-    return `<button class="cat game sq" data-on="daily" title="${esc(what)}" style="background:linear-gradient(150deg,#5b9bff,#4f6fe0)">
+    return `<button class="cat game sq wide" data-on="daily" title="${esc(what)}" style="background:linear-gradient(150deg,#5b9bff,#4f6fe0)">
       <span class="sqchip" data-on="dailyLang" data-stop="1">${FLAG[code] ? P(FLAG[code]) : 'ع'} החלף</span>
       <div class="e">${P(done ? '✅' : '📅')}</div><div class="t">${done ? 'הושלם! עוד סיבוב' : 'השיעור היומי'}</div>
       <div class="d">${esc(l.name)} · ${prefs().minutes || 10} דקות</div>
