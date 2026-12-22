@@ -85,7 +85,8 @@
   const voiceOf = code => [L(code).tts].concat(L(code).ttsAlt || []);
   // how the app talks to the learner: masculine or feminine Hebrew (settings → "פנייה אליי")
   const G = (m, f) => (LH.S.prefs.me === 'f' ? f : m);
-  const PRAISE_M = ['מצוין!', 'יפה מאוד!', 'כל הכבוד!', 'בדיוק ככה!', 'מעולה!', 'אלוף!', 'נהדר, ככה אומרים!'];
+  // no 'מעולה' for a man: it is spelled the same for both and the voices read it as feminine (me'ula)
+  const PRAISE_M = ['מצוין!', 'יפה מאוד!', 'כל הכבוד!', 'בדיוק ככה!', 'מושלם!', 'אלוף!', 'נהדר, ככה אומרים!'];
   const PRAISE_F = ['מצוין!', 'יפה מאוד!', 'כל הכבוד!', 'בדיוק ככה!', 'מעולה!', 'אלופה!', 'נהדר, ככה אומרים!'];
   const PRAISE = new Proxy([], { get: (t, k) => (LH.S.prefs.me === 'f' ? PRAISE_F : PRAISE_M)[k] });
   const praiseHe = () => pick(LH.S.prefs.me === 'f' ? PRAISE_F : PRAISE_M);
@@ -418,7 +419,7 @@
     modal(`<div class="onb">${P('🎯', 'onbpic')}<div class="ttl" style="margin:8px 0 6px">מה הרמה שלך ב${esc(l.name)}?</div>
       <div class="mut" style="text-align:center;margin-bottom:14px">${G('נפתח לך', 'נפתח לך')} את השיעורים של הרמה הזו. אפשר לשנות בכל רגע.</div>
       <div class="list">${[1, 2, 3].map(n => `<button class="it ${cur === n ? 'sel' : ''}" data-on="lv" data-arg="${n}"><span class="e">${P(LEVELS[n].e)}</span><span class="g"><span class="a" style="display:block">${LEVELS[n].he}</span><span class="b">${LEVELS[n].d}${levelReady(code, n) ? '' : ' · (בהכנה)'}</span></span></button>`).join('')}</div></div>`,
-      { lv: n => { LH.S.level = LH.S.level || {}; LH.S.level[code] = +n; LH.save(); closeModal(); sayHe(`מעולה. רמה ${LEVELS[+n].he}`, true); cb(); } });
+      { lv: n => { LH.S.level = LH.S.level || {}; LH.S.level[code] = +n; LH.save(); closeModal(); sayHe(`${G('מצוין', 'מעולה')}. רמה ${LEVELS[+n].he}`, true); cb(); } });
   }
   function screenLang(code) {
     const l = L(code);
@@ -1048,7 +1049,7 @@
   }
   // why it is written like this, also when the answer was right
   function spellRules(want) { return SPELL_RULES.filter(([re]) => re.test(want)).map(r => r[1]).slice(0, 2); }
-  const SAID_OK_M =['כל הכבוד, אמרת נכון!', 'מצוין, ככה אומרים!', 'אלוף, הגייה מעולה!', 'בדיוק ככה!'];
+  const SAID_OK_M =['כל הכבוד, אמרת נכון!', 'מצוין, ככה אומרים!', 'אלוף, הגייה מדויקת!', 'בדיוק ככה!'];
   const SAID_OK_F = ['כל הכבוד, אמרת נכון!', 'מצוין, ככה אומרים!', 'אלופה, הגייה מעולה!', 'בדיוק ככה!'];
 
   function answer(Q, ok, el, key, after, then, it, extra) {
@@ -2148,7 +2149,7 @@
       <div class="mut" style="text-align:center;margin-bottom:14px">לפי זה נבנה לך כל יום שיעור יומי מוכן. אפשר לשנות בהגדרות.</div>
       <div class="list">${MINUTES.map(m => `<button class="it ${p.minutes === m[0] ? 'sel' : ''}" data-on="set" data-arg="${m[0]}"><span class="e">${P(m[2])}</span><span class="g"><span class="a" style="display:block">${m[0] === 60 ? 'שעה' : m[0] + ' דקות'} ביום</span><span class="b">${m[1]} · כ-${goalFor(m[0])} שאלות</span></span></button>`).join('')}</div></div>`,
       { me: v => { p.me = v; LH.save(); onboarding(again); },
-        set: v => { p.minutes = +v; p.goal = goalFor(+v); LH.save(); closeModal(); if (again) swap(screenSettings); else { swap(screenHome); if (!p.topics) topicsPicker(false); sayHe('מעולה! כל יום יחכה לך שיעור יומי של ' + (v == 60 ? 'שעה' : v + ' דקות'), true); } } });
+        set: v => { p.minutes = +v; p.goal = goalFor(+v); LH.save(); closeModal(); if (again) swap(screenSettings); else { swap(screenHome); if (!p.topics) topicsPicker(false); sayHe(G('מצוין', 'מעולה') + '! כל יום יחכה לך שיעור יומי של ' + (v == 60 ? 'שעה' : v + ' דקות'), true); } } });
   }
 
   // ---------- TOPICS I LIKE: the daily lesson brings their new words first (all levels)
