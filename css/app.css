@@ -603,3 +603,12 @@ button.resume.plain .pill { background: var(--card2); color: var(--ink); }
 #langs .bar i { background: #fff !important; }
 #langs .pct { color: #fff !important; font-size: 17px; }
 #langs .lang.drag { transform: scale(1.06); border-color: #fff; box-shadow: 0 14px 34px #000c, 0 0 0 3px #ffffff66; z-index: 5; position: relative; }
+/* PC / open Fold: the cards are wider, so they also grow taller and keep the same tall shape as on the phone */
+#langs .lang { aspect-ratio: 172 / 222; justify-content: center; }
+@media (min-width: 440px) {
+  #langs .lang { gap: 10px; padding: 18px 16px 16px; }
+  #langs .ic { width: 116px; height: 116px; font-size: 54px; }
+  #langs .hasflag .flag { width: 92px; height: 92px; }
+  #langs .flag img.tw { width: 88px; height: 88px; }
+  #langs .nm { font-size: 25px; } #langs .nm span { font-size: 16px !important; } #langs .nt { font-size: 15.5px; } #langs .pct { font-size: 21px; }
+}
